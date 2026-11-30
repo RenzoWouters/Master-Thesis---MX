@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "actual CNN-8, two synthetic examples per split, CPU; no SVHN accuracy",
+  "fixture_root": "/workspace/scratch/56d55813fcd5/work/truncation_train100_runner_validation",
+  "checks": {
+    "explicit_single_arm_no_both_or_CPU_training": true,
+    "two_fresh_interpreters_actual_100_epochs_and_all_LR_boundaries": true,
+    "both_initial_states_and_all_100_RNG_and_order_pairs_match": true,
+    "ten_epoch100_exports_and_actual_A_B_weight_difference": true,
+    "resume_A_49_to_51_exact_CPU_with_all_earlier_evidence": true,
+    "resume_B_99_to_100_exact_CPU_with_all_earlier_evidence": true,
+    "cross_arm_completed_and_pilot_resume_rejected": true,
+    "save_failure_keeps_raw_epoch100_without_false_completion": true
+  }
+}

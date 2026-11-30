@@ -1,0 +1,61 @@
+{
+  "schema": "mx-five-truncation-direct100-reference-v1",
+  "source_feedback_filename": "feedback_bundle(20261115-171901).zip",
+  "source_feedback_sha256": "d63128653faee068782843de6c49e1e8f3f43bb6ad39830a139def5b23be2e6a",
+  "source_run_id": "20261115_145222_257259_train",
+  "source_epoch": 100,
+  "source_type": "user-provided measured SVHN results; historical direct five-format joint training",
+  "selection": "fixed epoch100; not best test epoch",
+  "initialization_state_sha256": "5ae4b7df6183b5034a1e2e709eb300ac91089f7d4137095c5876b0fea9df360e",
+  "files": {
+    "metrics.csv": {
+      "sha256": "3d182b84650a33f8ea5cfceab6e4752e2dbf66721019d61377baafc3b8bc7e7c",
+      "bytes": 146559
+    },
+    "report.json": {
+      "sha256": "c23660d7459508572c5703357db1e7e63eff3e2ec0adf6f897b1d18a4bd49845",
+      "bytes": 25886
+    },
+    "training_history.json": {
+      "sha256": "41f83ed0376524016d9282c7af03559cfa91831a582fe2a0f1a90478ca07f077",
+      "bytes": 1943904
+    }
+  },
+  "epoch100_test": [
+    {
+      "weight_format": "E4M3",
+      "correct1": 24593,
+      "n": 26032,
+      "top1_percent": 94.4721880762139
+    },
+    {
+      "weight_format": "E5M2",
+      "correct1": 24572,
+      "n": 26032,
+      "top1_percent": 94.39151813153042
+    },
+    {
+      "weight_format": "E2M3",
+      "correct1": 24628,
+      "n": 26032,
+      "top1_percent": 94.60663798401967
+    },
+    {
+      "weight_format": "E3M2",
+      "correct1": 24596,
+      "n": 26032,
+      "top1_percent": 94.48371235402581
+    },
+    {
+      "weight_format": "E2M1",
+      "correct1": 24628,
+      "n": 26032,
+      "top1_percent": 94.60663798401967
+    }
+  ],
+  "limitations": [
+    "Historical measured direct reference; not a third new training arm.",
+    "One seed; no across-seed uncertainty estimate.",
+    "Fixed seed does not guarantee bit-identical CUDA execution."
+  ]
+}

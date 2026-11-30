@@ -1,0 +1,10 @@
+RESULTATENMAP: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_probe_v1\20261115_190132_673549_check
+MX-TRUNCATIEPROEF: vijf directe controles, vijf omzettingen, drie volledige ketens; geen training.
+Afhankelijkheden: pip check geslaagd.
+Device: NVIDIA GeForce RTX 5070 Laptop GPU
+NUMERIEK PASS: vijf omzettingen, schaalgrenzen en beide E4M3-ketens gecontroleerd.
+BRON PASS: epoch100-checkpoint, vijf oorspronkelijke exports en referentievoorspellingen gecontroleerd.
+PADEN PASS: beide E4M3-ketens zijn afzonderlijk gemaakt en hebben exact gelijke E2M1-gewichten.
+MODEL PASS: dertien bevroren varianten, doel-BN-banken en synthetische logits gecontroleerd.
+CHECK PASS: dertien modellen met synthetische invoer; geen SVHN-accuracy gemeten.
+EINDSTATUS: PASS

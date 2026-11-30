@@ -1,0 +1,35 @@
+RESULTATENMAP: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_probe_v1\20261115_190203_454370_evaluate
+MX-TRUNCATIEPROEF: vijf directe controles, vijf omzettingen, drie volledige ketens; geen training.
+Afhankelijkheden: pip check geslaagd.
+Device: NVIDIA GeForce RTX 5070 Laptop GPU
+NUMERIEK PASS: vijf omzettingen, schaalgrenzen en beide E4M3-ketens gecontroleerd.
+BRON PASS: epoch100-checkpoint, vijf oorspronkelijke exports en referentievoorspellingen gecontroleerd.
+PADEN PASS: beide E4M3-ketens zijn afzonderlijk gemaakt en hebben exact gelijke E2M1-gewichten.
+MODEL PASS: dertien bevroren varianten, doel-BN-banken en synthetische logits gecontroleerd.
+DATA PASS: 26032 testbeelden; bronhash, labels en transform gecontroleerd.
+WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:48.)
+WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:33.)
+Testbeelden: 128/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 3200/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 6400/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 9600/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 12800/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 16000/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 19200/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 22400/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 25600/26032; dertien afzonderlijke varianten, geen training.
+Testbeelden: 26032/26032; dertien afzonderlijke varianten, geen training.
+direct_E4M3: 24593/26032 = 94.472188% (verschil met direct E4M3: +0.000000 procentpunt)
+direct_E5M2: 24572/26032 = 94.391518% (verschil met direct E5M2: +0.000000 procentpunt)
+direct_E2M3: 24628/26032 = 94.606638% (verschil met direct E2M3: +0.000000 procentpunt)
+direct_E3M2: 24596/26032 = 94.483712% (verschil met direct E3M2: +0.000000 procentpunt)
+direct_E2M1: 24628/26032 = 94.606638% (verschil met direct E2M1: +0.000000 procentpunt)
+single_E4M3_E2M3: 8007/26032 = 30.758297% (verschil met direct E2M3: -63.848341 procentpunt)
+single_E2M3_E2M1: 24370/26032 = 93.615550% (verschil met direct E2M1: -0.991088 procentpunt)
+single_E5M2_E3M2: 7547/26032 = 28.991242% (verschil met direct E3M2: -65.492471 procentpunt)
+single_E4M3_E3M2: 18146/26032 = 69.706515% (verschil met direct E3M2: -24.777197 procentpunt)
+single_E3M2_E2M1: 18558/26032 = 71.289183% (verschil met direct E2M1: -23.317455 procentpunt)
+chain_E4M3_E2M3_E2M1: 8185/26032 = 31.442071% (verschil met direct E2M1: -63.164567 procentpunt)
+chain_E4M3_E3M2_E2M1: 8185/26032 = 31.442071% (verschil met direct E2M1: -63.164567 procentpunt)
+chain_E5M2_E3M2_E2M1: 3578/26032 = 13.744622% (verschil met direct E2M1: -80.862016 procentpunt)
+EINDSTATUS: PASS

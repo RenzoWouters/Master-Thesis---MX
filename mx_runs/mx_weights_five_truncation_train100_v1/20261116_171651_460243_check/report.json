@@ -1,0 +1,1112 @@
+{
+  "schema": "mx-five-truncation-train100-report-v1",
+  "status": "PASS",
+  "command": "check",
+  "package": "mx_weights_five_truncation_train100_v1",
+  "started_at": "2026-11-16T17:16:51.461168+01:00",
+  "output_directory": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261116_171651_460243_check",
+  "completed_epochs": 0,
+  "full_training_completed": false,
+  "warnings": [],
+  "limitations": [
+    "One seed per arm; no estimate of across-seed training variability.",
+    "FP32 numerical MX weight emulator with A32; no native hardware timing or energy measurement.",
+    "Fixed seed and restored RNG do not guarantee bit-identical CUDA runs or resumes.",
+    "Equal five loss coefficients do not imply equal gradient norms."
+  ],
+  "config": {
+    "schema": "mx-five-truncation-train100-protocol-v1",
+    "package": "mx_weights_five_truncation_train100_v1",
+    "mode": "joint",
+    "arm": "A",
+    "routes": {
+      "E4M3": [
+        "E4M3"
+      ],
+      "E5M2": [
+        "E5M2"
+      ],
+      "E2M3": [
+        "E4M3",
+        "E2M3"
+      ],
+      "E3M2": [
+        "E4M3",
+        "E3M2"
+      ],
+      "E2M1": [
+        "E4M3",
+        "E2M3",
+        "E2M1"
+      ]
+    },
+    "weight_formats": [
+      "E4M3",
+      "E5M2",
+      "E2M3",
+      "E3M2",
+      "E2M1"
+    ],
+    "element_bits": {
+      "E4M3": 8,
+      "E5M2": 8,
+      "E2M3": 6,
+      "E3M2": 6,
+      "E2M1": 4
+    },
+    "activation_bits": 32,
+    "mx_block_size": 32,
+    "mx_scale_format": "E8M0",
+    "weight_preprocess": "original G(W)=tanh(W)/max(abs(tanh(W)))*mean(abs(W)).detach(), with zero guard",
+    "quantization_source": "E4M3/E5M2 directly from current G(W); lower formats by fixed integer-code routes",
+    "scale_emax_subtracted": {
+      "E4M3": 8,
+      "E5M2": 15,
+      "E2M3": 2,
+      "E3M2": 4,
+      "E2M1": 2
+    },
+    "scale_rule": "floor(log2(block_amax))-format_emax; clip[-127,127]; zero block exponent0",
+    "scale_grouping": "within Cout over flattened Cin*Kh*Kw; positive zero padding to B32",
+    "rounding": "nearest ties-to-even, finite saturation; reject non-finite input",
+    "fp32_scalar_subnormals": "flush to signed zero; local MX subnormals supported",
+    "truncation": true,
+    "mantissa_truncation": true,
+    "exponent_truncation": true,
+    "shared_scale_compensation": true,
+    "learned_shared_scale": false,
+    "scale_offsets_by_step": {
+      "E4M3->E2M3": 6,
+      "E2M3->E2M1": 0,
+      "E4M3->E3M2": 4,
+      "E5M2->E3M2": 11
+    },
+    "source_scale_rule": "direct root block scale; target inherits source plus fixed step offset; clip[-127,127]; all-zero target block exponent0",
+    "master_dtype": "float32",
+    "gradient_dtype": "float32",
+    "adam_moments_dtype": "float32",
+    "ste_policy": "one identity STE across complete root-encode-and-truncate route; original G(W) derivative retained",
+    "training_mode_order": [
+      "E4M3",
+      "E5M2",
+      "E2M3",
+      "E3M2",
+      "E2M1"
+    ],
+    "test_mode_order": [
+      "E2M1",
+      "E2M3",
+      "E3M2",
+      "E4M3",
+      "E5M2"
+    ],
+    "teacher_formats": {
+      "E4M3": [],
+      "E5M2": [],
+      "E2M3": [
+        "E4M3"
+      ],
+      "E3M2": [
+        "E5M2"
+      ],
+      "E2M1": [
+        "E2M3",
+        "E3M2"
+      ]
+    },
+    "teacher_mixture_weights": {
+      "E2M1": [
+        0.5,
+        0.5
+      ]
+    },
+    "teacher_mixture_domain": "post-softmax probabilities, detached",
+    "temperature": 1.0,
+    "loss_weights": {
+      "E4M3": 1.0,
+      "E5M2": 1.0,
+      "E2M3": 1.0,
+      "E3M2": 1.0,
+      "E2M1": 1.0
+    },
+    "loss_reduction": "sum",
+    "loss_batch_reduction": "mean",
+    "extra_hard_student_loss": false,
+    "passes_per_training_batch": 5,
+    "optimizer_steps_per_training_batch": 1,
+    "extra_FP32_teacher_forward": false,
+    "bn_bank_mapping": {
+      "E4M3": "E4M3",
+      "E5M2": "E5M2",
+      "E2M3": "E2M3",
+      "E3M2": "E3M2",
+      "E2M1": "E2M1"
+    },
+    "bn_original_bank_mapping": {
+      "E4M3": "8",
+      "E5M2": "1",
+      "E2M3": "32",
+      "E3M2": "2",
+      "E2M1": "4"
+    },
+    "legacy_abits_and_wbits": 32,
+    "bn_active_banks_per_layer": 5,
+    "dataset": "svhn",
+    "train_split": "train",
+    "test_split": "test",
+    "extra_used": false,
+    "train_examples": 73257,
+    "test_examples": 26032,
+    "validation_examples": 0,
+    "model": "svhnq",
+    "expand": 2,
+    "parameters": 132954,
+    "initialization_policy": "fresh seed20261009 independently in each arm; only explicit same-arm full100 resume",
+    "seed": 20261009,
+    "planned_epochs": 100,
+    "reference_schedule_epochs": 100,
+    "primary_endpoint": "epoch100, all five formats from one joint checkpoint",
+    "checkpoint_selection_on_test": false,
+    "batch_size": 128,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "scheduler_milestones": [
+      50,
+      75,
+      90
+    ],
+    "scheduler_gamma": 0.1,
+    "workers": 0,
+    "pin_memory": true,
+    "drop_last": false,
+    "train_shuffle": true,
+    "test_shuffle": false,
+    "image_shape": [
+      3,
+      40,
+      40
+    ],
+    "backend_policy": "original cudnn.benchmark=True; no AMP/compile or TF32 override",
+    "rng_policy": "global upstream streams; sequential dropout draws per format",
+    "export_policy": "five route-derived exports at epoch100; all five BN banks retained",
+    "resume_policy": "same full100 package and arm only; completed epochs1..99; no pilot warmstart; new output directory",
+    "scope": "fixed-endpoint weight-only numerical emulation; no native MX or hardware performance claim"
+  },
+  "package_sha256": {
+    "MX_five_truncation_train100_resultaten.ipynb": "46673582b63a15c0f95c442f81de5e2092168877ecaae443c5e17a9356a0de21",
+    "PROTOCOL.md": "1c95aab59313c276cefd09e29ae0a6c8f515eeefcc5947c002b58bde82d551c2",
+    "README.md": "12fa210f7390a1905d1b8c177a7678ca120468d8325f95ed66a06a240c4cf861",
+    "REUSE_MANIFEST.json": "a016067298f1a22c8f84440ac7f334aa67438d86af910580be4d3d31ec9d8e1b",
+    "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+    "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+    "joint_support.py": "2e1d53983a9bc9a8bca11f2bdc0a6048b45248c47d5aaace2c1e10051945d897",
+    "local_validation/VALIDATION.md": "b24164123474913091a72a1773167d15b93a84e03ca6ab4a08fd8a8822ec3d9f",
+    "local_validation/cli_checks.py": "35defb4688724a27ececad19f9d64675f77d74a2fbbe027cfc7cbb34707c13c7",
+    "local_validation/cli_integration_report.json": "45ad8c4200d23e440b3db22ab3aab7e91ac698271f0cb379ac7d87270830f71e",
+    "local_validation/comparison_actual_fixture_report.json": "137b2d817b5f954be71d9ec34b7b2f299c46f22991751e6940a8446ec0e7f55a",
+    "local_validation/comparison_checks.py": "1a69005328487fc26c57bc081554162f95afc06ab5d46199dd1fd57baf253657",
+    "local_validation/comparison_unit_report.json": "f70b611b524a04dd004bdcdb79a95651c87fa43a8cc93f04c0be9a89b027cd56",
+    "local_validation/notebook_test.py": "08e4f2eedb7286a84713be00febcf436a8ece0a04c0e6022bfefe37365ac29c9",
+    "local_validation/notebook_validation_report.json": "16ccf18a729e2a2ee96affe7779fe6df6c0e3537e12fd19f2c8925f4dd35ddcc",
+    "local_validation/runner_checks.py": "c6d234189c80ae4cbb72e1bff16f67a1bbaf9c356a8bc976df02f05bf9c261a7",
+    "local_validation/runner_cpu_report.json": "39c0420510b0a84d0d03f7a1f112961c9db7ef73628195a846e5bc03d9b723ca",
+    "local_validation/runner_static_review.json": "ee814df6c9df9e2e306811184cdc7a8d8408ee05e44c255f2370535a751c2638",
+    "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+    "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+    "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+    "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+    "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+    "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+    "notebook_support.py": "35b56b2d3ac2d9ef280ea1f22ec20b8fb86de1266431060ea3870506fe4ee359",
+    "pair_support.py": "e9567f81d4c089d1b89103028cc2ba6c0bd8d36fec8eb36e228935189549570a",
+    "provenance/direct100_PACKAGE_SHA256.json": "4877579af0f9c1a98e49969b70b84d1e6a786800eac932273b88ab0003ea7ec9",
+    "provenance/direct100_PROTOCOL.md": "41b78b68530103f25507496239157c14c00200c3eaf098403da5f22b8ffe2768",
+    "provenance/direct100_joint_support.py": "f08b1a33e883c628b09aa98de7c3ac1a74494c9b86781d0c08ace51b40ec9095",
+    "provenance/direct100_run_train.py": "ae2c7a0bf1a198a33d28ac445b5415273f1b50eac253c9056a827d4de1909a1e",
+    "provenance/pilot5_PACKAGE_SHA256.json": "ae24ec8618b6b0c6b1f9fe3c4e3e1a9794718d8e2296774de0d30ee0589fd89e",
+    "provenance/pilot5_PROTOCOL.md": "c180ea7ea16a599472a897c3f931f762f6f7ce83325f476257fd9e888458bffe",
+    "provenance/pilot5_joint_support.py": "10e4fdc7042f35882dd0e82b36b2296f15450f1d1d76b0fd03740a80bf338252",
+    "provenance/pilot5_pair_support.py": "1d7fd3c72f8e2689e2c7f084b75f48fa3c8de0dbc2a33f64822ce4c0cb4307b8",
+    "provenance/pilot5_run_train.py": "d1fc6c0cd511b0cada424d8eaddfa12722dfe141052ec4544350fe8d363a849d",
+    "provenance/pilot5_train_arm.py": "116f7b4d2f66a0fdec9dd6b41a0f5a3846667d2c98001a06f3541287a9cd53f7",
+    "reference_direct100/REFERENCE_MANIFEST.json": "fd667676dad459ed220e52fac3a3ecb966d2f130685427f5911f95029654f1d2",
+    "reference_direct100/metrics.csv": "3d182b84650a33f8ea5cfceab6e4752e2dbf66721019d61377baafc3b8bc7e7c",
+    "reference_direct100/report.json": "c23660d7459508572c5703357db1e7e63eff3e2ec0adf6f897b1d18a4bd49845",
+    "reference_direct100/training_history.json": "41f83ed0376524016d9282c7af03559cfa91831a582fe2a0f1a90478ca07f077",
+    "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+    "run_train.py": "7a5b0b63d47c8de3297febcbd0afa6d86941eb707d573d3b222baae23096bb05",
+    "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+    "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+    "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+    "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+    "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+    "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+    "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+    "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+  },
+  "source_reuse": {
+    "schema": "mx-five-truncation-train100-source-reuse-v1",
+    "sources": {
+      "truncation_pilot5": {
+        "filename": "mx_weights_five_truncation_pilot5_v1.zip",
+        "sha256": "57c1166117314f53ef5be3b1623eb656b53ac610294e45d9d313c535f69c3037"
+      },
+      "direct100_runner_reference": {
+        "filename": "mx_weights_five_direct_reference100_v1.zip",
+        "sha256": "54d453070e889a1f25ff0aceaed10f858b8f79df8a06a85727547d5a9dc54827"
+      }
+    },
+    "byte_identical_files": {
+      "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+      "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+      "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+      "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+      "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+      "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+      "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+      "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+      "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+      "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+      "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+      "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+      "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+      "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+      "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+      "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+      "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+    },
+    "original_files_preserved": true,
+    "training_functions": "All joint_support functions AST-identical to truncation pilot5 except phase progress endpoint parameter. Loss and update math unchanged.",
+    "changes": [
+      "Two separately launched 100-epoch arms; mandatory --arm A or B, no automatic second training.",
+      "Preserved 50/75/90 learning-rate schedule with explicit per-epoch validation.",
+      "Optional same-arm full100 epoch-boundary resume; pilot/wrong-arm checkpoints rejected.",
+      "Independent offline comparison after both runs; new compact feedback retains final state and prediction evidence.",
+      "Historical direct100 reference; fixed epoch100 comparison."
+    ]
+  },
+  "interpreter": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+  "dependencies": {
+    "pip_freeze": "PASS",
+    "pip_check": "PASS"
+  },
+  "source": {
+    "archive_sha256": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c",
+    "changed_files": [
+      "utils.py"
+    ],
+    "original_files_sha256": {
+      ".gitignore": "a2f92eb59974c1605df2501ceacc66896df99a2885cd420bb5e8c7c8e4c27145",
+      "LICENSE.md": "ed7f81684b6ae7dac8dee5ebf8c351d7fbc0d9e8ebc8b99c478e189c55892b1a",
+      "README.md": "afe588b940b5f23cbe94f1e0242d50831af4b95bc6c1917bff2966814b16c062",
+      "datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "datasets/cifar10.py": "56979cc6302135dc21c66483726ce0a54f22d47e0aceeba3c51c0c84bc06125b",
+      "datasets/data.py": "f73ff03f5000de51e70fd69f2e27dd3dabfec8cb2fbdc799d6cfe10e6cbff225",
+      "datasets/svhn.py": "8b46eaa0a0b9fc4107f37f30a47fbbb30ab90a1260839eb86c7db3b945094ba4",
+      "models/__init__.py": "06ea472819fe3cbee7a7202ea0b19dd84d2aa33ca58dcf1c6c64820799915bad",
+      "models/losses.py": "70183b8a7e8ddd25eb86a5f3486abcce96a8407cd73851d0e5ea98772a2d70ba",
+      "models/quan_ops.py": "86fc8f68e3060f98913cb7f1b33f698f43bf8d2b6d85a3ad92c30f6e19a70f71",
+      "models/resnet_quan.py": "52160abb9d19b988ec8fb1cf59ad904761cd09c397ec591d4aa0fd6a0b6e16dc",
+      "models/svhn_quan.py": "c891da23c7d2934cd65e3c596c3e47b47de8987385bc8d06eab22de7d2d02e74",
+      "optimizer.py": "3437457c8ed07f77d1a6832743c568afa2edf0592004a839e7028609aff1eff1",
+      "train.py": "318ef0c73b80634e9a4de0cf7dbf7caff2c0761abfa8d48c78b08a9a8d266b5b",
+      "train_cifar10.sh": "6a93ce2a5738848aa7eee5c1fcf5e8a3d64802aeaa8a7b663c87f36f07ebbf46",
+      "train_imagenet.py": "01863e2aeeaa71bddad413841b7271155e47a4b3d7bf8d92657a824615e6587e",
+      "train_imagenet.sh": "964f73ae00c73b369b5d5bf92ec85e9fbf79c7d6fd7c3474c11f437cd77a92ae",
+      "train_svhn.sh": "fc34cc420007cc5aa82cc9c6e4ffad94897151b87bef8c56f5f254cf0c8609a8",
+      "utils.py": "8c7d2685082d35113162d8b78363b29ef9bbabc8995c334fee7a397f0a751bf9"
+    },
+    "workcopy_files_sha256": {
+      ".gitignore": "a2f92eb59974c1605df2501ceacc66896df99a2885cd420bb5e8c7c8e4c27145",
+      "LICENSE.md": "ed7f81684b6ae7dac8dee5ebf8c351d7fbc0d9e8ebc8b99c478e189c55892b1a",
+      "README.md": "afe588b940b5f23cbe94f1e0242d50831af4b95bc6c1917bff2966814b16c062",
+      "datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "datasets/cifar10.py": "56979cc6302135dc21c66483726ce0a54f22d47e0aceeba3c51c0c84bc06125b",
+      "datasets/data.py": "f73ff03f5000de51e70fd69f2e27dd3dabfec8cb2fbdc799d6cfe10e6cbff225",
+      "datasets/svhn.py": "8b46eaa0a0b9fc4107f37f30a47fbbb30ab90a1260839eb86c7db3b945094ba4",
+      "models/__init__.py": "06ea472819fe3cbee7a7202ea0b19dd84d2aa33ca58dcf1c6c64820799915bad",
+      "models/losses.py": "70183b8a7e8ddd25eb86a5f3486abcce96a8407cd73851d0e5ea98772a2d70ba",
+      "models/quan_ops.py": "86fc8f68e3060f98913cb7f1b33f698f43bf8d2b6d85a3ad92c30f6e19a70f71",
+      "models/resnet_quan.py": "52160abb9d19b988ec8fb1cf59ad904761cd09c397ec591d4aa0fd6a0b6e16dc",
+      "models/svhn_quan.py": "c891da23c7d2934cd65e3c596c3e47b47de8987385bc8d06eab22de7d2d02e74",
+      "optimizer.py": "3437457c8ed07f77d1a6832743c568afa2edf0592004a839e7028609aff1eff1",
+      "train.py": "318ef0c73b80634e9a4de0cf7dbf7caff2c0761abfa8d48c78b08a9a8d266b5b",
+      "train_cifar10.sh": "6a93ce2a5738848aa7eee5c1fcf5e8a3d64802aeaa8a7b663c87f36f07ebbf46",
+      "train_imagenet.py": "01863e2aeeaa71bddad413841b7271155e47a4b3d7bf8d92657a824615e6587e",
+      "train_imagenet.sh": "964f73ae00c73b369b5d5bf92ec85e9fbf79c7d6fd7c3474c11f437cd77a92ae",
+      "train_svhn.sh": "fc34cc420007cc5aa82cc9c6e4ffad94897151b87bef8c56f5f254cf0c8609a8",
+      "utils.py": "e4e88bd05ee5edc5bad59cb56d7842a024231f0495c5e2cf5d616ef642fb5524"
+    }
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "numpy": "2.5.2",
+    "scipy": "1.17.0",
+    "pillow": "12.3.0",
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "execution_settings": {
+    "seed": 20261009,
+    "seed_source": "explicit local seed, not reported by authors",
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false,
+    "torch_num_threads": 16,
+    "matmul_fp32_precision": "none",
+    "cudnn_conv_fp32_precision": "tf32",
+    "precision_backend_policy": "installed PyTorch defaults; no TF32 override",
+    "AMP": false,
+    "torch_compile": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "exact_cuda_resume_guaranteed": false
+  },
+  "local_cpu_validation_only": false,
+  "synthetic_checks_only": true,
+  "dataset_downloaded": false,
+  "svhn_accuracy_measured": false,
+  "numerical_checks": {
+    "status": "PASS",
+    "scope": "exhaustive numerical encoding tests; no dataset or accuracy",
+    "device": "cuda:0",
+    "torch_version": "2.10.0+cu128",
+    "oracle": "independent bit-string slicing and exact Fraction decoding",
+    "tests": [
+      {
+        "source_format": "E4M3",
+        "target_format": "E2M3",
+        "scale_exponent_delta": 6,
+        "finite_source_codes": 254,
+        "valid_E8M0_scales": 255,
+        "code_scale_pairs": 64770,
+        "exact_oracle_codes_scales_values": "PASS",
+        "source_unchanged": true,
+        "signed_zero_and_padding": "PASS",
+        "packed_roundtrip": "PASS",
+        "finite_FP32_decodes_checked": 63826,
+        "valid_MX_pairs_outside_finite_FP32": 944,
+        "FP32_overflow_rejection": "PASS",
+        "clamp_and_zero_canonicalization_counts": "PASS"
+      },
+      {
+        "source_format": "E2M3",
+        "target_format": "E2M1",
+        "scale_exponent_delta": 0,
+        "finite_source_codes": 64,
+        "valid_E8M0_scales": 255,
+        "code_scale_pairs": 16320,
+        "exact_oracle_codes_scales_values": "PASS",
+        "source_unchanged": true,
+        "signed_zero_and_padding": "PASS",
+        "packed_roundtrip": "PASS",
+        "finite_FP32_decodes_checked": 16272,
+        "valid_MX_pairs_outside_finite_FP32": 48,
+        "FP32_overflow_rejection": "PASS",
+        "clamp_and_zero_canonicalization_counts": "PASS"
+      },
+      {
+        "source_format": "E5M2",
+        "target_format": "E3M2",
+        "scale_exponent_delta": 11,
+        "finite_source_codes": 248,
+        "valid_E8M0_scales": 255,
+        "code_scale_pairs": 63240,
+        "exact_oracle_codes_scales_values": "PASS",
+        "source_unchanged": true,
+        "signed_zero_and_padding": "PASS",
+        "packed_roundtrip": "PASS",
+        "finite_FP32_decodes_checked": 61632,
+        "valid_MX_pairs_outside_finite_FP32": 1608,
+        "FP32_overflow_rejection": "PASS",
+        "clamp_and_zero_canonicalization_counts": "PASS"
+      },
+      {
+        "source_format": "E4M3",
+        "target_format": "E3M2",
+        "scale_exponent_delta": 4,
+        "finite_source_codes": 254,
+        "valid_E8M0_scales": 255,
+        "code_scale_pairs": 64770,
+        "exact_oracle_codes_scales_values": "PASS",
+        "source_unchanged": true,
+        "signed_zero_and_padding": "PASS",
+        "packed_roundtrip": "PASS",
+        "finite_FP32_decodes_checked": 63954,
+        "valid_MX_pairs_outside_finite_FP32": 816,
+        "FP32_overflow_rejection": "PASS",
+        "clamp_and_zero_canonicalization_counts": "PASS"
+      },
+      {
+        "source_format": "E3M2",
+        "target_format": "E2M1",
+        "scale_exponent_delta": 2,
+        "finite_source_codes": 64,
+        "valid_E8M0_scales": 255,
+        "code_scale_pairs": 16320,
+        "exact_oracle_codes_scales_values": "PASS",
+        "source_unchanged": true,
+        "signed_zero_and_padding": "PASS",
+        "packed_roundtrip": "PASS",
+        "finite_FP32_decodes_checked": 16208,
+        "valid_MX_pairs_outside_finite_FP32": 112,
+        "FP32_overflow_rejection": "PASS",
+        "clamp_and_zero_canonicalization_counts": "PASS"
+      }
+    ],
+    "chain_checks": {
+      "E4M3_routes_exactly_equal": true,
+      "E4M3_equality_code_scale_pairs": 64770,
+      "all_three_chains": [
+        {
+          "route": [
+            "E4M3",
+            "E2M3",
+            "E2M1"
+          ],
+          "code_scale_pairs": 64770,
+          "independent_sequential_oracle": "PASS"
+        },
+        {
+          "route": [
+            "E4M3",
+            "E3M2",
+            "E2M1"
+          ],
+          "code_scale_pairs": 64770,
+          "independent_sequential_oracle": "PASS"
+        },
+        {
+          "route": [
+            "E5M2",
+            "E3M2",
+            "E2M1"
+          ],
+          "code_scale_pairs": 63240,
+          "independent_sequential_oracle": "PASS"
+        }
+      ]
+    },
+    "mixed_blocks_padding_direct_identity": "PASS",
+    "malformed_inputs_rejected": 25,
+    "exhaustive_single_step_code_scale_pairs": 225420,
+    "scalar_mapping_rows": 884,
+    "elapsed_seconds": 10.078977499972098
+  },
+  "synthetic_training_checks": {
+    "pair_difference": {
+      "format_comparisons": {
+        "E4M3": {
+          "same_codes_and_scales_at_fixed_masters": true
+        },
+        "E5M2": {
+          "same_codes_and_scales_at_fixed_masters": true
+        },
+        "E2M3": {
+          "same_codes_and_scales_at_fixed_masters": true
+        },
+        "E3M2": {
+          "same_codes_and_scales_at_fixed_masters": false
+        },
+        "E2M1": {
+          "same_codes_and_scales_at_fixed_masters": true
+        }
+      },
+      "E3M2_teacher_is_E5M2_in_both_arms": true,
+      "E2M1_has_one_canonical_route_and_one_loss": true
+    },
+    "arms": {
+      "A": {
+        "initialization": {
+          "all_original_values_preserved_after_BN_key_rename": true,
+          "same_initialization_RNG": true,
+          "parameter_count": 132954,
+          "state_sha256": "5ae4b7df6183b5034a1e2e709eb300ac91089f7d4137095c5876b0fea9df360e",
+          "BN_layers": 5,
+          "active_BN_banks_per_layer": 5,
+          "one_FP32_master_per_MX_layer": true,
+          "MX_layers": [
+            "layers.3",
+            "layers.6",
+            "layers.10",
+            "layers.13",
+            "layers.16",
+            "layers.20"
+          ]
+        },
+        "route_quantization_and_STE": {
+          "formats": {
+            "E4M3": {
+              "route": [
+                "E4M3"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": false
+            },
+            "E5M2": {
+              "route": [
+                "E5M2"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": false
+            },
+            "E2M3": {
+              "route": [
+                "E4M3",
+                "E2M3"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": true
+            },
+            "E3M2": {
+              "route": [
+                "E4M3",
+                "E3M2"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": true
+            },
+            "E2M1": {
+              "route": [
+                "E4M3",
+                "E2M3",
+                "E2M1"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": true
+            }
+          },
+          "invalid_selectors_rejected": true
+        },
+        "independent_training_comparison": {
+          "updates_per_model": 2,
+          "passes_per_update": 5,
+          "CPU_exact": false,
+          "CUDA_rtol": 0.0001,
+          "CUDA_atol": 1e-05,
+          "records": [
+            {
+              "step": 1,
+              "zero_grad_calls": 1,
+              "optimizer_steps": 1,
+              "forward_order": [
+                "E4M3",
+                "E5M2",
+                "E2M3",
+                "E3M2",
+                "E2M1"
+              ],
+              "teacher_targets_detached": true,
+              "probability_mixture_50_50_exact": true,
+              "dropout_RNG_matches": true,
+              "loss_absolute_differences": {
+                "E4M3": 0.0,
+                "E5M2": 0.0,
+                "E2M3": 0.0,
+                "E3M2": 0.0,
+                "E2M1": 0.0
+              },
+              "model_comparison": {
+                "checked_tensors": 135,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "optimizer_comparison": {
+                "checked_parameter_states": 60,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "BN": {
+                "all_counters_correct": true,
+                "counts": {
+                  "layers.4.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E2M1.num_batches_tracked": 1
+                },
+                "active_banks_per_layer": 5
+              },
+              "Adam": {
+                "all_active_adam_steps_correct": true,
+                "moments_fp32_finite": true,
+                "active_parameter_tensors": 60
+              }
+            },
+            {
+              "step": 2,
+              "zero_grad_calls": 1,
+              "optimizer_steps": 1,
+              "forward_order": [
+                "E4M3",
+                "E5M2",
+                "E2M3",
+                "E3M2",
+                "E2M1"
+              ],
+              "teacher_targets_detached": true,
+              "probability_mixture_50_50_exact": true,
+              "dropout_RNG_matches": true,
+              "loss_absolute_differences": {
+                "E4M3": 0.0,
+                "E5M2": 0.0,
+                "E2M3": 0.0,
+                "E3M2": 0.0,
+                "E2M1": 0.0
+              },
+              "model_comparison": {
+                "checked_tensors": 135,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "optimizer_comparison": {
+                "checked_parameter_states": 60,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "BN": {
+                "all_counters_correct": true,
+                "counts": {
+                  "layers.4.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E2M1.num_batches_tracked": 2
+                },
+                "active_banks_per_layer": 5
+              },
+              "Adam": {
+                "all_active_adam_steps_correct": true,
+                "moments_fp32_finite": true,
+                "active_parameter_tensors": 60
+              }
+            }
+          ]
+        },
+        "evaluation_and_exports": {
+          "evaluation_preserves_BN_and_all_state": true,
+          "hard_label_CE_all_formats": true,
+          "evaluation_order": [
+            "E2M1",
+            "E2M3",
+            "E3M2",
+            "E4M3",
+            "E5M2"
+          ],
+          "exports": {
+            "E4M3": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E5M2": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E2M3": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E3M2": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E2M1": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            }
+          }
+        }
+      },
+      "B": {
+        "initialization": {
+          "all_original_values_preserved_after_BN_key_rename": true,
+          "same_initialization_RNG": true,
+          "parameter_count": 132954,
+          "state_sha256": "5ae4b7df6183b5034a1e2e709eb300ac91089f7d4137095c5876b0fea9df360e",
+          "BN_layers": 5,
+          "active_BN_banks_per_layer": 5,
+          "one_FP32_master_per_MX_layer": true,
+          "MX_layers": [
+            "layers.3",
+            "layers.6",
+            "layers.10",
+            "layers.13",
+            "layers.16",
+            "layers.20"
+          ]
+        },
+        "route_quantization_and_STE": {
+          "formats": {
+            "E4M3": {
+              "route": [
+                "E4M3"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": false
+            },
+            "E5M2": {
+              "route": [
+                "E5M2"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": false
+            },
+            "E2M3": {
+              "route": [
+                "E4M3",
+                "E2M3"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": true
+            },
+            "E3M2": {
+              "route": [
+                "E5M2",
+                "E3M2"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": true
+            },
+            "E2M1": {
+              "route": [
+                "E4M3",
+                "E2M3",
+                "E2M1"
+              ],
+              "integer_route_exact": true,
+              "identity_STE_exact": true,
+              "original_G_derivative_exact": true,
+              "master_unchanged_by_forward": true,
+              "fresh_after_master_change": true,
+              "no_target_FP32_encoder": true
+            }
+          },
+          "invalid_selectors_rejected": true
+        },
+        "independent_training_comparison": {
+          "updates_per_model": 2,
+          "passes_per_update": 5,
+          "CPU_exact": false,
+          "CUDA_rtol": 0.0001,
+          "CUDA_atol": 1e-05,
+          "records": [
+            {
+              "step": 1,
+              "zero_grad_calls": 1,
+              "optimizer_steps": 1,
+              "forward_order": [
+                "E4M3",
+                "E5M2",
+                "E2M3",
+                "E3M2",
+                "E2M1"
+              ],
+              "teacher_targets_detached": true,
+              "probability_mixture_50_50_exact": true,
+              "dropout_RNG_matches": true,
+              "loss_absolute_differences": {
+                "E4M3": 0.0,
+                "E5M2": 0.0,
+                "E2M3": 0.0,
+                "E3M2": 0.0,
+                "E2M1": 0.0
+              },
+              "model_comparison": {
+                "checked_tensors": 135,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "optimizer_comparison": {
+                "checked_parameter_states": 60,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "BN": {
+                "all_counters_correct": true,
+                "counts": {
+                  "layers.4.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.4.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.7.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.11.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.14.bn_dict.E2M1.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E4M3.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E5M2.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E2M3.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E3M2.num_batches_tracked": 1,
+                  "layers.17.bn_dict.E2M1.num_batches_tracked": 1
+                },
+                "active_banks_per_layer": 5
+              },
+              "Adam": {
+                "all_active_adam_steps_correct": true,
+                "moments_fp32_finite": true,
+                "active_parameter_tensors": 60
+              }
+            },
+            {
+              "step": 2,
+              "zero_grad_calls": 1,
+              "optimizer_steps": 1,
+              "forward_order": [
+                "E4M3",
+                "E5M2",
+                "E2M3",
+                "E3M2",
+                "E2M1"
+              ],
+              "teacher_targets_detached": true,
+              "probability_mixture_50_50_exact": true,
+              "dropout_RNG_matches": true,
+              "loss_absolute_differences": {
+                "E4M3": 0.0,
+                "E5M2": 0.0,
+                "E2M3": 0.0,
+                "E3M2": 0.0,
+                "E2M1": 0.0
+              },
+              "model_comparison": {
+                "checked_tensors": 135,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "optimizer_comparison": {
+                "checked_parameter_states": 60,
+                "all_exact": true,
+                "max_abs_difference": 0.0
+              },
+              "BN": {
+                "all_counters_correct": true,
+                "counts": {
+                  "layers.4.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.4.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.7.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.11.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.14.bn_dict.E2M1.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E4M3.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E5M2.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E2M3.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E3M2.num_batches_tracked": 2,
+                  "layers.17.bn_dict.E2M1.num_batches_tracked": 2
+                },
+                "active_banks_per_layer": 5
+              },
+              "Adam": {
+                "all_active_adam_steps_correct": true,
+                "moments_fp32_finite": true,
+                "active_parameter_tensors": 60
+              }
+            }
+          ]
+        },
+        "evaluation_and_exports": {
+          "evaluation_preserves_BN_and_all_state": true,
+          "hard_label_CE_all_formats": true,
+          "evaluation_order": [
+            "E2M1",
+            "E2M3",
+            "E3M2",
+            "E4M3",
+            "E5M2"
+          ],
+          "exports": {
+            "E4M3": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E5M2": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E2M3": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E3M2": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            },
+            "E2M1": {
+              "exact": true,
+              "max_abs_difference": 0.0,
+              "rtol": 1e-05,
+              "atol": 1e-06,
+              "MX_masters_absent": true,
+              "decoded_weights_exact": true,
+              "MX_layers": 6
+            }
+          }
+        }
+      }
+    },
+    "status": "PASS",
+    "backend_policy_restored": true,
+    "no_SVHN_data": true,
+    "synthetic_checks_only": true,
+    "no_research_accuracy_measured": true,
+    "same_A_B_initialization": true,
+    "all_global_RNG_streams_restored": true
+  },
+  "source_and_package_unchanged": true,
+  "checked_arms": [
+    "A",
+    "B"
+  ],
+  "ended_at": "2026-11-16T17:17:26.164914+01:00",
+  "session_wall_seconds": 34.703521899995394
+}

@@ -1,0 +1,89 @@
+{
+  "epoch": 78,
+  "lr_used": 1e-05,
+  "rng_start_sha256": "a9c781bc429bc5a788375784a8d43ccad343a9354acf3ed21938e3d0afc66d8e",
+  "rng_end_sha256": "c26c7d82ab163f39d53b3d63b71b4aba4c8c8666d3cf5765d4e26e3a0510628b",
+  "train_seconds": 101.4205493000336,
+  "test_seconds": 32.02433479996398,
+  "epoch_seconds": 133.44488409999758,
+  "optimizer_steps_total": 44694,
+  "train_audit": {
+    "optimizer_steps_in_phase": 573,
+    "finite_gradient_checks": 573,
+    "detached_teacher_target_checks": 1719,
+    "gradient_l2_min": 0.5974984765052795,
+    "gradient_l2_max": 4.5934624671936035,
+    "forward_calls": {
+      "E4M3": 573,
+      "E5M2": 573,
+      "E2M3": 573,
+      "E3M2": 573,
+      "E2M1": 573
+    },
+    "no_extra_FP32_teacher": true
+  },
+  "test_audit": {
+    "optimizer_steps_in_phase": 0,
+    "finite_gradient_checks": 0,
+    "detached_teacher_target_checks": 0,
+    "gradient_l2_min": null,
+    "gradient_l2_max": null,
+    "forward_calls": {
+      "E4M3": 204,
+      "E5M2": 204,
+      "E2M3": 204,
+      "E3M2": 204,
+      "E2M1": 204
+    },
+    "no_extra_FP32_teacher": true
+  },
+  "train_coverage": {
+    "n": 73257,
+    "order_sha256": "46b32f16a8630835c374237284926c7b9a822686794095883980ce29e967f82d",
+    "order_file": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261116_171747_502469_train_A\\train_order_epoch_00078.npy",
+    "complete_once": true
+  },
+  "test_coverage": {
+    "n": 26032,
+    "order_sha256": "3071b6b27f317301adf97a6f783586442d0c68d62d030a2f023bfe6c1d97f091",
+    "order_file": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261116_171747_502469_train_A\\test_order_epoch_00078.npy",
+    "complete_once": true
+  },
+  "bn_audit": {
+    "all_counters_correct": true,
+    "counts": {
+      "layers.4.bn_dict.E4M3.num_batches_tracked": 44694,
+      "layers.4.bn_dict.E5M2.num_batches_tracked": 44694,
+      "layers.4.bn_dict.E2M3.num_batches_tracked": 44694,
+      "layers.4.bn_dict.E3M2.num_batches_tracked": 44694,
+      "layers.4.bn_dict.E2M1.num_batches_tracked": 44694,
+      "layers.7.bn_dict.E4M3.num_batches_tracked": 44694,
+      "layers.7.bn_dict.E5M2.num_batches_tracked": 44694,
+      "layers.7.bn_dict.E2M3.num_batches_tracked": 44694,
+      "layers.7.bn_dict.E3M2.num_batches_tracked": 44694,
+      "layers.7.bn_dict.E2M1.num_batches_tracked": 44694,
+      "layers.11.bn_dict.E4M3.num_batches_tracked": 44694,
+      "layers.11.bn_dict.E5M2.num_batches_tracked": 44694,
+      "layers.11.bn_dict.E2M3.num_batches_tracked": 44694,
+      "layers.11.bn_dict.E3M2.num_batches_tracked": 44694,
+      "layers.11.bn_dict.E2M1.num_batches_tracked": 44694,
+      "layers.14.bn_dict.E4M3.num_batches_tracked": 44694,
+      "layers.14.bn_dict.E5M2.num_batches_tracked": 44694,
+      "layers.14.bn_dict.E2M3.num_batches_tracked": 44694,
+      "layers.14.bn_dict.E3M2.num_batches_tracked": 44694,
+      "layers.14.bn_dict.E2M1.num_batches_tracked": 44694,
+      "layers.17.bn_dict.E4M3.num_batches_tracked": 44694,
+      "layers.17.bn_dict.E5M2.num_batches_tracked": 44694,
+      "layers.17.bn_dict.E2M3.num_batches_tracked": 44694,
+      "layers.17.bn_dict.E3M2.num_batches_tracked": 44694,
+      "layers.17.bn_dict.E2M1.num_batches_tracked": 44694
+    },
+    "active_banks_per_layer": 5
+  },
+  "adam_audit": {
+    "all_active_adam_steps_correct": true,
+    "moments_fp32_finite": true,
+    "active_parameter_tensors": 60
+  },
+  "checkpoint_relative": "checkpoints/epoch_00078.pt"
+}

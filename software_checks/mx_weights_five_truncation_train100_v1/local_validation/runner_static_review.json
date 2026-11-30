@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "static code provenance comparison; no new research measurements",
+  "all_non_phase_training_functions_AST_unchanged": {
+    "weight_format": true,
+    "build_model": true,
+    "assert_policy": true,
+    "soft_cross_entropy": true,
+    "validate_gradients": true,
+    "validate_bn": true,
+    "validate_adam_state": true,
+    "_record": true,
+    "train_batch": true,
+    "evaluate_batch": true,
+    "layer_snapshot": true,
+    "layer_updates": true
+  },
+  "phase_only_progress_label_parameter_changed": true,
+  "truncation_adapter_byte_identical": true,
+  "public_runner_has_no_training_subprocess": true
+}

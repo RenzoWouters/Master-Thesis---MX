@@ -1,0 +1,139 @@
+{
+  "schema": "mx-five-truncation-pilot5-report-v1",
+  "status": "PASS",
+  "package": "mx_weights_five_truncation_pilot5_v1",
+  "command": "train",
+  "started_at": "2026-11-15T19:31:31.153495+01:00",
+  "output_directory": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_pilot5_v1\\20261115_193131_153014_train",
+  "interpreter": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+  "arms": {
+    "A": {
+      "exit_code": 0,
+      "status": "PASS",
+      "completed_epochs": 5,
+      "report": "arms/A/report.json"
+    },
+    "B": {
+      "exit_code": 0,
+      "status": "PASS",
+      "completed_epochs": 5,
+      "report": "arms/B/report.json"
+    }
+  },
+  "warnings": [],
+  "limitations": [
+    "Two fresh five-epoch arms, one fixed seed; an exploratory pilot.",
+    "Historical direct5 reference is not a third new training arm.",
+    "Same RNG streams do not guarantee bit-identical CUDA results.",
+    "FP32 numerical MX emulator with A32; no measured native MX performance."
+  ],
+  "package_sha256": {
+    "MX_five_truncation_pilot5_resultaten.ipynb": "64b1b382104bdcc9460b813e380e16b31a01d827b3113ffa5f10230ac016984c",
+    "PROTOCOL.md": "c180ea7ea16a599472a897c3f931f762f6f7ce83325f476257fd9e888458bffe",
+    "README.md": "3a720434422298e6d7b020b6671418dffea8cad024010e8aacd255953aae6745",
+    "REUSE_MANIFEST.json": "20c1ce61a0a30be503fa8b78f6b3fff30676d96099bc78cac280b1cd778b976b",
+    "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+    "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+    "joint_support.py": "10e4fdc7042f35882dd0e82b36b2296f15450f1d1d76b0fd03740a80bf338252",
+    "local_validation/VALIDATION.md": "89048b6a6f798a4ad421113adfd67e928be4849e11cc8c88fd03e0fb19585736",
+    "local_validation/adapter_check.py": "82e632a60e318da97529e1c86700201c78265b5723a9e4526d4e92779dbca01c",
+    "local_validation/adapter_cpu_report.json": "22f0b423c8da6392ac649ba134cdadeac2be1ee2384d4122ea456b311fe5149a",
+    "local_validation/cli_integration_report.json": "892169beda1ea2d03dec1196749ec74d38cea21654024afee45f5c0982d1c51f",
+    "local_validation/independent_evidence_audit.json": "60431097af05c82219ba70fc76553b64f8f3e12f0e5522c81002b040a069ab18",
+    "local_validation/notebook_test.py": "30637f7caeb386e594960621ef19ee638c70acc573a550f33a92cb1dc00c8dd3",
+    "local_validation/notebook_validation_report.json": "ada5775d54726e796016fcfe649e13f0488eaa3273bd9fc08353ed4b5ec2eb31",
+    "local_validation/numeric_cpu_report.json": "d6b48df81c2e23ec7b80b174c22ecae3cb7e80f47f677f4be4dd3a49b0d9280a",
+    "local_validation/runner_checks.py": "a086e384849ac6cec9e4e4811c24e57c698bd775ae9935cfb3ea8ae03d0e7d72",
+    "local_validation/runner_cpu_report.json": "baad8927d10df3a817c0ba5fc8a76f6b5eea9a865b355a5997af9193d15112d3",
+    "local_validation/test_package_cli.py": "0a900382caf7177e8fb0e1b0ef95b89d5a62ac4031be13a9682897cbff228d8c",
+    "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+    "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+    "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+    "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+    "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+    "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+    "notebook_support.py": "89fdcd89bd17f630625d37e25e9350cafcaeaf073e395ba840111a7ba85379d6",
+    "pair_support.py": "1d7fd3c72f8e2689e2c7f084b75f48fa3c8de0dbc2a33f64822ce4c0cb4307b8",
+    "provenance/five_direct_PACKAGE_SHA256.json": "08cd44adf0c432a0c7d4a63a01939151bfac53ce761360fee541775a1720dd6c",
+    "provenance/five_direct_PROTOCOL.md": "1598026262c28040834bf71768f18095eae217f641c025fb8257f0a6cdd1f50d",
+    "provenance/five_direct_joint_support.py": "48a854c32f937e67aa0013e783025c6e4cfc93cf0ac4e05c095a3ff6961c701b",
+    "provenance/five_direct_run_train.py": "9f2c4efa4c638092c2fcd83b4205eed08d4c7ca44380a12627e77c92ad4ca904",
+    "provenance/five_direct_test_joint.py": "94a6edacd9be020bce9c4cfe3ee1b0844b132ddc8ad20f6149d64e71180c5814",
+    "provenance/posthoc_PACKAGE_SHA256.json": "33074c74778a29e095901263bdcba42ec5d53993ebd9b3c46081ff5b00ea3752",
+    "provenance/posthoc_PROTOCOL.md": "2c9fdf454a7bf71991d2219dd2c070346cbaed4d10f18117db6e29b83ed6e45f",
+    "provenance/posthoc_truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+    "reference_direct5/REFERENCE_MANIFEST.json": "4e34545e19a5091257fb1c49a91f5119112ae7cf78fe180f320178872950c970",
+    "reference_direct5/metrics.csv": "9f1ced71a234747b992d1296ed73618fbc0112923e908c0be1d8a496220d50d2",
+    "reference_direct5/report.json": "6fa3d9e8cbab7e95299e1ee7e6919dc7764561f3f7f5e9bec1c5747e22a0a270",
+    "reference_direct5/training_history.json": "d5f1758329267bb91cf2f7fbca12c8c7d3e6e0a3271de1789f77ebde02d182f0",
+    "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+    "run_train.py": "d1fc6c0cd511b0cada424d8eaddfa12722dfe141052ec4544350fe8d363a849d",
+    "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+    "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+    "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+    "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+    "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+    "train_arm.py": "116f7b4d2f66a0fdec9dd6b41a0f5a3846667d2c98001a06f3541287a9cd53f7",
+    "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+    "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+    "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+  },
+  "source_reuse": {
+    "schema": "mx-five-truncation-pilot5-source-reuse-v1",
+    "sources": {
+      "direct5_package": {
+        "filename": "mx_weights_five_direct_pilot5_v1.zip",
+        "sha256": "0f7b0834fa67c6ef73764516582500e9fa9d08c1f8f35915adf0c21b7740ba21"
+      },
+      "numeric_posthoc_package": {
+        "filename": "mx_weights_five_truncation_probe_v1.zip",
+        "sha256": "c2e24b75f1c22883d66f1dfaa6a8e4d7121469c6c60ddbd7d33964f4aa07f1e1"
+      }
+    },
+    "byte_identical_files": {
+      "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+      "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+      "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+      "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+      "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+      "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+      "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+      "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+      "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+      "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+      "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+      "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+      "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c",
+      "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+      "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c"
+    },
+    "original_files_preserved": true,
+    "training_initial_state": "fresh original initialization for each arm; no previous checkpoint or trained export loaded",
+    "changes": [
+      "New truncation-aware QAT adapter using unchanged integer code conversion.",
+      "Separate A/B runs differ only in E3M2 source route; five-format losses and teachers retained.",
+      "Parent pairing audits initialization, data order and settings; fixed epoch5 endpoint.",
+      "New paired feedback and notebook compare with immutable measured direct5 reference."
+    ]
+  },
+  "completed_epochs_per_arm": 5,
+  "synthetic_checks_only": false,
+  "svhn_accuracy_measured": true,
+  "pairing_checks": {
+    "arm_labels_correct": true,
+    "both_arms_completed": true,
+    "same_initialization_state": true,
+    "same_initial_rng": true,
+    "same_protocol_except_E3M2_route": true,
+    "same_environment": true,
+    "same_execution_settings": true,
+    "same_dataset": true,
+    "same_transforms": true,
+    "same_source": true,
+    "expected_routes": true,
+    "same_train_test_orders": true,
+    "same_epoch_rng_states": true
+  },
+  "ended_at": "2026-11-15T19:54:09.799565+01:00",
+  "session_wall_seconds": 1358.6458757999935
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "CPU CLI integration; no SVHN data or accuracy",
+  "temporary_output_root": "/tmp/mx_truncation_pilot_cli_an67zwcd",
+  "cases": {
+    "synthetic_check": {
+      "exit_code": 0,
+      "last_line": "GLOBAAL RESULTAAT: PASS",
+      "bundle_members_verified": 33,
+      "report_recognized_as_parent": true,
+      "numeric_code_scale_pairs": 225420,
+      "both_QAT_arms_checked": true
+    },
+    "missing_dependencies": {
+      "exit_code": 1,
+      "last_line": "GLOBAAL RESULTAAT: FAIL",
+      "bundle_members_verified": 31,
+      "report_recognized_as_parent": true,
+      "missing_dependency_reported": true
+    },
+    "reject_CPU_training": {
+      "exit_code": 2,
+      "last_line": "GLOBAAL RESULTAAT: FAIL"
+    }
+  }
+}

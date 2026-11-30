@@ -1,0 +1,25 @@
+{
+  "schema": "mx-five-truncation-train100-compact-comparison-v1",
+  "compact": true,
+  "new_training_performed": false,
+  "new_SVHN_inference_performed": false,
+  "contains": [
+    "both complete metric histories",
+    "all saved test predictions and train/test sample orders",
+    "all epoch audits and per-epoch metric/layer-update tables",
+    "five compact exports per arm",
+    "final epoch100 checkpoint and checksum per arm",
+    "source code workcopies and provenance",
+    "one immutable direct100 reference"
+  ],
+  "omits": [
+    "checkpoints1..99",
+    "per-minibatch JSONL logs",
+    "nested feedback ZIPs",
+    "duplicate reference/notebooks"
+  ],
+  "omission_hashes": "comparison_sources.json",
+  "derived_notebook_policy": "Only the generated root result notebook may differ or be missing; original and observed hashes are recorded. It is not executed or used for scores.",
+  "not_a_resume_source": true,
+  "keep_original_arm_folders_and_feedback_bundles": true
+}

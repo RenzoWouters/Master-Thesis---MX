@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "scope": "synthetic CPU CLI and failure-path checks; no SVHN training",
+  "temporary_output_root": "/tmp/mx_truncation100_cli_xtklr0x9",
+  "cases": {
+    "synthetic_check": {
+      "exit_code": 0,
+      "last_line": "GLOBAAL RESULTAAT: PASS",
+      "verified_feedback_members": 33,
+      "numeric_code_scale_pairs": 225420
+    },
+    "missing_dependencies": {
+      "exit_code": 1,
+      "last_line": "GLOBAAL RESULTAAT: FAIL",
+      "verified_feedback_members": 31
+    },
+    "require_explicit_arm": {
+      "exit_code": 2,
+      "last_line": "GLOBAAL RESULTAAT: FAIL"
+    },
+    "reject_automatic_both": {
+      "exit_code": 2,
+      "last_line": "GLOBAAL RESULTAAT: FAIL"
+    },
+    "reject_CPU_training": {
+      "exit_code": 2,
+      "last_line": "GLOBAAL RESULTAAT: FAIL"
+    },
+    "compare_without_training_data": {
+      "exit_code": 1,
+      "last_line": "GLOBAAL RESULTAAT: FAIL",
+      "verified_feedback_members": 11,
+      "comparison_requires_no_third_party_runtime": true
+    }
+  }
+}

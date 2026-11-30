@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "synthetic notebook fixtures; no new SVHN data or training",
+  "checks": {
+    "complete_pair_fixed_epoch100_and_exact_pp_differences": true,
+    "historical_context_difference_displayed_without_invalidating_pair": true,
+    "separate_panels_categorical_dots_percentages_and_100_epoch_curves": true,
+    "new_analysis_folder_without_overwriting_raw_reference": true,
+    "standalone_A_and_B_without_other_arm_or_fabricated_pair": true,
+    "paused_run_keeps_curves_and_blocks_epoch100": true,
+    "check_and_failed_dependency_report_without_training_open": true,
+    "failure_after_epoch100_blocks_primary_endpoint": true,
+    "empty_interrupted_metric_file_remains_empty": true,
+    "additional_pair_evidence_failure_blocks_primary_endpoint": true,
+    "incorrect_accuracy_counts_rejected": true,
+    "off_by_one_learningrate_boundary_rejected": true,
+    "changed_historical_reference_hash_rejected": true,
+    "unexecuted_portable_notebook_and_immutable_reference": true
+  },
+  "visual_review": {
+    "endpoint_figure": "PASS",
+    "100_epoch_curves": "PASS",
+    "fixture_images_outside_package": true,
+    "new_AB_values_are_synthetic": true
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schema": "mx-five-truncation-pilot5-pair-v1",
+  "status": "PASS",
+  "arms": {
+    "A": {
+      "status": "PASS",
+      "completed_epochs": 5,
+      "initialization_state_sha256": "5ae4b7df6183b5034a1e2e709eb300ac91089f7d4137095c5876b0fea9df360e",
+      "initial_rng_sha256": "21a4e10500b1e83df18c544d39b00a9865eeb22789681940e88070bf15cf6227"
+    },
+    "B": {
+      "status": "PASS",
+      "completed_epochs": 5,
+      "initialization_state_sha256": "5ae4b7df6183b5034a1e2e709eb300ac91089f7d4137095c5876b0fea9df360e",
+      "initial_rng_sha256": "21a4e10500b1e83df18c544d39b00a9865eeb22789681940e88070bf15cf6227"
+    }
+  },
+  "checks": {
+    "arm_labels_correct": true,
+    "both_arms_completed": true,
+    "same_initialization_state": true,
+    "same_initial_rng": true,
+    "same_protocol_except_E3M2_route": true,
+    "same_environment": true,
+    "same_execution_settings": true,
+    "same_dataset": true,
+    "same_transforms": true,
+    "same_source": true,
+    "expected_routes": true,
+    "same_train_test_orders": true,
+    "same_epoch_rng_states": true
+  },
+  "epoch_pairs": [
+    {
+      "epoch": 1,
+      "train_order_match": true,
+      "test_order_match": true,
+      "rng_start_match": true,
+      "rng_end_match": true
+    },
+    {
+      "epoch": 2,
+      "train_order_match": true,
+      "test_order_match": true,
+      "rng_start_match": true,
+      "rng_end_match": true
+    },
+    {
+      "epoch": 3,
+      "train_order_match": true,
+      "test_order_match": true,
+      "rng_start_match": true,
+      "rng_end_match": true
+    },
+    {
+      "epoch": 4,
+      "train_order_match": true,
+      "test_order_match": true,
+      "rng_start_match": true,
+      "rng_end_match": true
+    },
+    {
+      "epoch": 5,
+      "train_order_match": true,
+      "test_order_match": true,
+      "rng_start_match": true,
+      "rng_end_match": true
+    }
+  ],
+  "historical_reference_compatibility": {
+    "role": "historical direct five-format reference; not a third new training arm",
+    "same_initialization_state": true,
+    "same_environment": true,
+    "same_execution_settings": true,
+    "same_dataset_selection": true,
+    "same_transforms": true,
+    "same_accuracy_denominators": true,
+    "same_train_test_orders": true,
+    "note": "Historical differences are displayed and do not invalidate the controlled A/B pairing."
+  },
+  "comparison": [
+    {
+      "weight_format": "E4M3",
+      "epoch": 5,
+      "n": 26032,
+      "direct5_correct1": 24286,
+      "direct5_top1_percent": 93.29287031346036,
+      "A_correct1": 24243,
+      "A_top1_percent": 93.12768899815612,
+      "B_correct1": 24173,
+      "B_top1_percent": 92.85878918254456,
+      "A_minus_direct5_pp": -0.1651813153042383,
+      "B_minus_direct5_pp": -0.4340811309157999,
+      "B_minus_A_pp": -0.2688998156115616
+    },
+    {
+      "weight_format": "E5M2",
+      "epoch": 5,
+      "n": 26032,
+      "direct5_correct1": 24310,
+      "direct5_top1_percent": 93.38506453595575,
+      "A_correct1": 24234,
+      "A_top1_percent": 93.09311616472034,
+      "B_correct1": 24143,
+      "B_top1_percent": 92.74354640442532,
+      "A_minus_direct5_pp": -0.2919483712354065,
+      "B_minus_direct5_pp": -0.6415181315304324,
+      "B_minus_A_pp": -0.34956976029502584
+    },
+    {
+      "weight_format": "E2M3",
+      "epoch": 5,
+      "n": 26032,
+      "direct5_correct1": 24292,
+      "direct5_top1_percent": 93.3159188690842,
+      "A_correct1": 23821,
+      "A_top1_percent": 91.50660725261217,
+      "B_correct1": 23830,
+      "B_top1_percent": 91.54118008604794,
+      "A_minus_direct5_pp": -1.80931161647203,
+      "B_minus_direct5_pp": -1.7747387830362555,
+      "B_minus_A_pp": 0.03457283343577444
+    },
+    {
+      "weight_format": "E3M2",
+      "epoch": 5,
+      "n": 26032,
+      "direct5_correct1": 24316,
+      "direct5_top1_percent": 93.4081130915796,
+      "A_correct1": 24141,
+      "A_top1_percent": 92.73586355255071,
+      "B_correct1": 23929,
+      "B_top1_percent": 91.92148125384142,
+      "A_minus_direct5_pp": -0.6722495390288827,
+      "B_minus_direct5_pp": -1.486631837738173,
+      "B_minus_A_pp": -0.8143822987092904
+    },
+    {
+      "weight_format": "E2M1",
+      "epoch": 5,
+      "n": 26032,
+      "direct5_correct1": 24278,
+      "direct5_top1_percent": 93.26213890596189,
+      "A_correct1": 23753,
+      "A_top1_percent": 91.24539028887523,
+      "B_correct1": 23885,
+      "B_top1_percent": 91.75245851259987,
+      "A_minus_direct5_pp": -2.0167486170866624,
+      "B_minus_direct5_pp": -1.509680393362018,
+      "B_minus_A_pp": 0.5070682237246444
+    }
+  ],
+  "limitations": [
+    "One seed, five epochs; pilot evidence only.",
+    "Same RNG streams do not guarantee bit-identical CUDA numerical results.",
+    "Only E3M2 routing is changed directly; shared gradients can affect all five formats."
+  ]
+}

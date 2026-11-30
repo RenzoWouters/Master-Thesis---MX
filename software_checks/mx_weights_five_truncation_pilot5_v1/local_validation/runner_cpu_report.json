@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "synthetic CPU; no SVHN accuracy",
+  "both_fresh_interpreters_five_epochs": true,
+  "pair_initial_state_rng_orders_protocol": {
+    "arm_labels_correct": true,
+    "both_arms_completed": true,
+    "same_initialization_state": true,
+    "same_initial_rng": true,
+    "same_protocol_except_E3M2_route": true,
+    "same_environment": true,
+    "same_execution_settings": true,
+    "same_dataset": true,
+    "same_transforms": true,
+    "same_source": true,
+    "expected_routes": true,
+    "same_train_test_orders": true,
+    "same_epoch_rng_states": true
+  },
+  "actual_A_B_trained_weights_differ": true,
+  "ten_route_exports_exact_decoded_weights": true,
+  "save_failure_preserves_raw_epoch5_without_false_completion": true,
+  "teacher_protocol_difference_not_ignored": true,
+  "saved_order_file_hashes_match_epoch_trace": true,
+  "final_worker_revisions": "Ctrl+C handler removed; no numerical training change; parent arm-tag removal; UTF8 child stdout",
+  "fixture_initialization_state_sha256": "955f6ce96b550718d5e79ef19a9bd553f2bed402f0649bd2db9c2b4620c8f780"
+}

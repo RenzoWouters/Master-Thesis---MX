@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Real source checkpoint; two synthetic batches, three examples, all13 separately evaluated; no SVHN measurement",
+  "metric_rows": 13,
+  "all_thirteen_independent_forward_passes": true,
+  "path_equality": {
+    "status": "PASS",
+    "variants": [
+      "chain_E4M3_E2M3_E2M1",
+      "chain_E4M3_E3M2_E2M1"
+    ],
+    "separate_forward_passes": true,
+    "predictions_exact": true,
+    "logits_close": true,
+    "logit_atol": 1e-06,
+    "logit_rtol": 1e-05,
+    "max_abs_logit_difference": 0.0
+  },
+  "frozen_model_state": "PASS",
+  "svhn_accuracy_measured": false
+}

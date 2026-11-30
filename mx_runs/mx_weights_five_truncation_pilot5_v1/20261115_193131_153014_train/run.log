@@ -1,0 +1,515 @@
+RESULTATENMAP: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train
+GEPAARDE PROEF: arm A gevolgd door arm B; elk volledig vanaf nul, elk vijf epochs.
+START ARM A: nieuwe interpreter, nieuwe initialisatie, epochs 1 tot en met 5.
+[ARM A] RESULTATENMAP ARM A: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A
+[ARM A] ARM A: vijf truncatiebewuste epochs, volledig nieuwe initialisatie.
+[ARM A] Afhankelijkheden: pip check geslaagd.
+[ARM A] Device: NVIDIA GeForce RTX 5070 Laptop GPU
+[ARM A] DATA bestaand en correct: train_32x32.mat
+[ARM A] DATA bestaand en correct: test_32x32.mat
+[ARM A] DATA PASS: 73257 trainbeelden en 26032 testbeelden; geen extra-split.
+[ARM A] Per epoch: 573 optimizerupdates; vijf gewichtsmodi per minibatch.
+[ARM A] WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:48.)
+[ARM A] WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:33.)
+[ARM A] Epoch 1/5 train: minibatch 1/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 20/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 40/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 60/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 80/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 100/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 120/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 140/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 160/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 180/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 200/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 220/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 240/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 260/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 280/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 300/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 320/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 340/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 360/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 380/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 400/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 420/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 440/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 460/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 480/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 500/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 520/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 540/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 560/573; vijf formaten.
+[ARM A] Epoch 1/5 train: minibatch 573/573; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 1/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 20/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 40/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 60/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 80/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 100/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 120/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 140/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 160/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 180/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 200/204; vijf formaten.
+[ARM A] Epoch 1/5 test: minibatch 204/204; vijf formaten.
+[ARM A] Epoch 1/5 E4M3: 22922/26032 = 88.053165%
+[ARM A] Epoch 1/5 E5M2: 22964/26032 = 88.214505%
+[ARM A] Epoch 1/5 E2M3: 22519/26032 = 86.505071%
+[ARM A] Epoch 1/5 E3M2: 22766/26032 = 87.453903%
+[ARM A] Epoch 1/5 E2M1: 22449/26032 = 86.236171%
+[ARM A] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00001.pt
+[ARM A] Epoch 2/5 train: minibatch 1/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 20/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 40/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 60/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 80/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 100/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 120/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 140/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 160/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 180/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 200/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 220/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 240/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 260/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 280/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 300/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 320/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 340/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 360/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 380/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 400/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 420/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 440/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 460/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 480/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 500/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 520/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 540/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 560/573; vijf formaten.
+[ARM A] Epoch 2/5 train: minibatch 573/573; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 1/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 20/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 40/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 60/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 80/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 100/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 120/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 140/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 160/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 180/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 200/204; vijf formaten.
+[ARM A] Epoch 2/5 test: minibatch 204/204; vijf formaten.
+[ARM A] Epoch 2/5 E4M3: 23580/26032 = 90.580824%
+[ARM A] Epoch 2/5 E5M2: 23596/26032 = 90.642286%
+[ARM A] Epoch 2/5 E2M3: 23140/26032 = 88.890596%
+[ARM A] Epoch 2/5 E3M2: 23500/26032 = 90.273510%
+[ARM A] Epoch 2/5 E2M1: 23025/26032 = 88.448832%
+[ARM A] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00002.pt
+[ARM A] Epoch 3/5 train: minibatch 1/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 20/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 40/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 60/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 80/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 100/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 120/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 140/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 160/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 180/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 200/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 220/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 240/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 260/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 280/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 300/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 320/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 340/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 360/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 380/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 400/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 420/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 440/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 460/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 480/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 500/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 520/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 540/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 560/573; vijf formaten.
+[ARM A] Epoch 3/5 train: minibatch 573/573; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 1/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 20/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 40/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 60/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 80/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 100/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 120/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 140/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 160/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 180/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 200/204; vijf formaten.
+[ARM A] Epoch 3/5 test: minibatch 204/204; vijf formaten.
+[ARM A] Epoch 3/5 E4M3: 23985/26032 = 92.136601%
+[ARM A] Epoch 3/5 E5M2: 24005/26032 = 92.213430%
+[ARM A] Epoch 3/5 E2M3: 23598/26032 = 90.649969%
+[ARM A] Epoch 3/5 E3M2: 23895/26032 = 91.790873%
+[ARM A] Epoch 3/5 E2M1: 23555/26032 = 90.484788%
+[ARM A] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00003.pt
+[ARM A] Epoch 4/5 train: minibatch 1/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 20/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 40/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 60/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 80/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 100/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 120/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 140/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 160/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 180/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 200/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 220/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 240/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 260/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 280/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 300/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 320/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 340/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 360/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 380/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 400/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 420/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 440/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 460/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 480/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 500/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 520/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 540/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 560/573; vijf formaten.
+[ARM A] Epoch 4/5 train: minibatch 573/573; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 1/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 20/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 40/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 60/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 80/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 100/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 120/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 140/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 160/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 180/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 200/204; vijf formaten.
+[ARM A] Epoch 4/5 test: minibatch 204/204; vijf formaten.
+[ARM A] Epoch 4/5 E4M3: 24117/26032 = 92.643669%
+[ARM A] Epoch 4/5 E5M2: 24111/26032 = 92.620621%
+[ARM A] Epoch 4/5 E2M3: 23679/26032 = 90.961125%
+[ARM A] Epoch 4/5 E3M2: 23986/26032 = 92.140443%
+[ARM A] Epoch 4/5 E2M1: 23696/26032 = 91.026429%
+[ARM A] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00004.pt
+[ARM A] Epoch 5/5 train: minibatch 1/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 20/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 40/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 60/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 80/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 100/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 120/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 140/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 160/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 180/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 200/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 220/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 240/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 260/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 280/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 300/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 320/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 340/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 360/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 380/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 400/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 420/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 440/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 460/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 480/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 500/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 520/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 540/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 560/573; vijf formaten.
+[ARM A] Epoch 5/5 train: minibatch 573/573; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 1/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 20/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 40/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 60/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 80/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 100/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 120/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 140/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 160/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 180/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 200/204; vijf formaten.
+[ARM A] Epoch 5/5 test: minibatch 204/204; vijf formaten.
+[ARM A] Epoch 5/5 E4M3: 24243/26032 = 93.127689%
+[ARM A] Epoch 5/5 E5M2: 24234/26032 = 93.093116%
+[ARM A] Epoch 5/5 E2M3: 23821/26032 = 91.506607%
+[ARM A] Epoch 5/5 E3M2: 24141/26032 = 92.735864%
+[ARM A] Epoch 5/5 E2M1: 23753/26032 = 91.245390%
+[ARM A] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00005.pt
+[ARM A] EXPORT PASS: vijf afzonderlijke compacte modellen; gewichten exact gecontroleerd en synthetische logits vergeleken.
+[ARM A] EINDSTATUS ARM A: PASS
+START ARM B: nieuwe interpreter, nieuwe initialisatie, epochs 1 tot en met 5.
+[ARM B] RESULTATENMAP ARM B: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\B
+[ARM B] ARM B: vijf truncatiebewuste epochs, volledig nieuwe initialisatie.
+[ARM B] Afhankelijkheden: pip check geslaagd.
+[ARM B] Device: NVIDIA GeForce RTX 5070 Laptop GPU
+[ARM B] DATA bestaand en correct: train_32x32.mat
+[ARM B] DATA bestaand en correct: test_32x32.mat
+[ARM B] DATA PASS: 73257 trainbeelden en 26032 testbeelden; geen extra-split.
+[ARM B] Per epoch: 573 optimizerupdates; vijf gewichtsmodi per minibatch.
+[ARM B] WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:48.)
+[ARM B] WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:33.)
+[ARM B] Epoch 1/5 train: minibatch 1/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 20/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 40/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 60/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 80/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 100/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 120/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 140/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 160/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 180/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 200/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 220/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 240/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 260/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 280/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 300/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 320/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 340/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 360/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 380/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 400/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 420/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 440/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 460/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 480/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 500/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 520/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 540/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 560/573; vijf formaten.
+[ARM B] Epoch 1/5 train: minibatch 573/573; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 1/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 20/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 40/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 60/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 80/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 100/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 120/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 140/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 160/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 180/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 200/204; vijf formaten.
+[ARM B] Epoch 1/5 test: minibatch 204/204; vijf formaten.
+[ARM B] Epoch 1/5 E4M3: 23009/26032 = 88.387369%
+[ARM B] Epoch 1/5 E5M2: 22961/26032 = 88.202981%
+[ARM B] Epoch 1/5 E2M3: 22273/26032 = 85.560080%
+[ARM B] Epoch 1/5 E3M2: 22675/26032 = 87.104333%
+[ARM B] Epoch 1/5 E2M1: 22368/26032 = 85.925015%
+[ARM B] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\B\checkpoints\epoch_00001.pt
+[ARM B] Epoch 2/5 train: minibatch 1/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 20/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 40/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 60/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 80/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 100/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 120/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 140/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 160/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 180/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 200/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 220/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 240/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 260/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 280/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 300/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 320/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 340/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 360/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 380/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 400/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 420/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 440/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 460/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 480/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 500/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 520/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 540/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 560/573; vijf formaten.
+[ARM B] Epoch 2/5 train: minibatch 573/573; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 1/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 20/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 40/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 60/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 80/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 100/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 120/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 140/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 160/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 180/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 200/204; vijf formaten.
+[ARM B] Epoch 2/5 test: minibatch 204/204; vijf formaten.
+[ARM B] Epoch 2/5 E4M3: 23652/26032 = 90.857406%
+[ARM B] Epoch 2/5 E5M2: 23664/26032 = 90.903503%
+[ARM B] Epoch 2/5 E2M3: 23363/26032 = 89.747234%
+[ARM B] Epoch 2/5 E3M2: 23383/26032 = 89.824063%
+[ARM B] Epoch 2/5 E2M1: 23373/26032 = 89.785648%
+[ARM B] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\B\checkpoints\epoch_00002.pt
+[ARM B] Epoch 3/5 train: minibatch 1/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 20/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 40/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 60/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 80/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 100/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 120/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 140/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 160/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 180/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 200/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 220/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 240/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 260/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 280/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 300/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 320/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 340/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 360/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 380/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 400/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 420/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 440/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 460/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 480/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 500/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 520/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 540/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 560/573; vijf formaten.
+[ARM B] Epoch 3/5 train: minibatch 573/573; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 1/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 20/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 40/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 60/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 80/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 100/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 120/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 140/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 160/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 180/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 200/204; vijf formaten.
+[ARM B] Epoch 3/5 test: minibatch 204/204; vijf formaten.
+[ARM B] Epoch 3/5 E4M3: 24079/26032 = 92.497695%
+[ARM B] Epoch 3/5 E5M2: 24066/26032 = 92.447757%
+[ARM B] Epoch 3/5 E2M3: 23738/26032 = 91.187769%
+[ARM B] Epoch 3/5 E3M2: 23806/26032 = 91.448986%
+[ARM B] Epoch 3/5 E2M1: 23592/26032 = 90.626921%
+[ARM B] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\B\checkpoints\epoch_00003.pt
+[ARM B] Epoch 4/5 train: minibatch 1/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 20/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 40/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 60/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 80/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 100/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 120/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 140/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 160/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 180/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 200/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 220/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 240/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 260/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 280/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 300/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 320/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 340/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 360/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 380/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 400/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 420/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 440/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 460/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 480/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 500/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 520/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 540/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 560/573; vijf formaten.
+[ARM B] Epoch 4/5 train: minibatch 573/573; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 1/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 20/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 40/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 60/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 80/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 100/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 120/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 140/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 160/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 180/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 200/204; vijf formaten.
+[ARM B] Epoch 4/5 test: minibatch 204/204; vijf formaten.
+[ARM B] Epoch 4/5 E4M3: 24113/26032 = 92.628304%
+[ARM B] Epoch 4/5 E5M2: 24106/26032 = 92.601414%
+[ARM B] Epoch 4/5 E2M3: 23691/26032 = 91.007222%
+[ARM B] Epoch 4/5 E3M2: 23810/26032 = 91.464352%
+[ARM B] Epoch 4/5 E2M1: 23649/26032 = 90.845882%
+[ARM B] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\B\checkpoints\epoch_00004.pt
+[ARM B] Epoch 5/5 train: minibatch 1/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 20/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 40/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 60/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 80/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 100/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 120/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 140/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 160/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 180/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 200/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 220/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 240/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 260/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 280/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 300/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 320/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 340/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 360/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 380/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 400/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 420/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 440/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 460/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 480/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 500/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 520/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 540/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 560/573; vijf formaten.
+[ARM B] Epoch 5/5 train: minibatch 573/573; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 1/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 20/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 40/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 60/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 80/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 100/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 120/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 140/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 160/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 180/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 200/204; vijf formaten.
+[ARM B] Epoch 5/5 test: minibatch 204/204; vijf formaten.
+[ARM B] Epoch 5/5 E4M3: 24173/26032 = 92.858789%
+[ARM B] Epoch 5/5 E5M2: 24143/26032 = 92.743546%
+[ARM B] Epoch 5/5 E2M3: 23830/26032 = 91.541180%
+[ARM B] Epoch 5/5 E3M2: 23929/26032 = 91.921481%
+[ARM B] Epoch 5/5 E2M1: 23885/26032 = 91.752459%
+[ARM B] CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\B\checkpoints\epoch_00005.pt
+[ARM B] EXPORT PASS: vijf afzonderlijke compacte modellen; gewichten exact gecontroleerd en synthetische logits vergeleken.
+[ARM B] EINDSTATUS ARM B: PASS
+KOPPELCONTROLE PASS: dezelfde initialisatie, RNG-stromen, datasetvolgorden en overige instellingen.
+Epoch 5 E4M3: A 93.127689% | B 92.858789% | direct5 93.292870%
+Epoch 5 E5M2: A 93.093116% | B 92.743546% | direct5 93.385065%
+Epoch 5 E2M3: A 91.506607% | B 91.541180% | direct5 93.315919%
+Epoch 5 E3M2: A 92.735864% | B 91.921481% | direct5 93.408113%
+Epoch 5 E2M1: A 91.245390% | B 91.752459% | direct5 93.262139%
+EINDSTATUS GEPAARDE PROEF: PASS

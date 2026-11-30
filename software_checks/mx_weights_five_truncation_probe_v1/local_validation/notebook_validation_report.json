@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "scope": "Synthetic NEW-probe fixtures; real source identity and source controls; no new SVHN accuracy.",
+  "checks": [
+    {
+      "case": "all13_including_three_chains_and_zero_accuracy",
+      "status": "PASS"
+    },
+    {
+      "case": "check_only",
+      "status": "PASS"
+    },
+    {
+      "case": "partial_examples",
+      "status": "PASS"
+    },
+    {
+      "case": "missing_third_chain",
+      "status": "PASS"
+    },
+    {
+      "case": "failed_direct_control",
+      "status": "PASS"
+    },
+    {
+      "case": "missing_frozen_check",
+      "status": "PASS"
+    },
+    {
+      "case": "duplicate_rows",
+      "status": "PASS_expected_rejection",
+      "error": "Dubbele varianten in metrics.csv."
+    },
+    {
+      "case": "incorrect_accuracy",
+      "status": "PASS_expected_rejection",
+      "error": "Top-1-accuracy wijkt af van de tellingen."
+    },
+    {
+      "case": "incorrect_delta",
+      "status": "PASS_expected_rejection",
+      "error": "Verschil met directe doelreferentie klopt niet: single_E4M3_E2M3"
+    },
+    {
+      "case": "incorrect_route",
+      "status": "PASS_expected_rejection",
+      "error": "Afwijkende conversieketen: single_E4M3_E2M3"
+    },
+    {
+      "case": "different_E4_chain_counts",
+      "status": "PASS_expected_rejection",
+      "error": "De twee E4M3-ketens hebben verschillende correcte aantallen."
+    },
+    {
+      "case": "nonfinite_value",
+      "status": "PASS_expected_rejection",
+      "error": "Niet-eindige metricwaarde: hard_ce"
+    },
+    {
+      "case": "tampered_reference",
+      "status": "PASS_expected_rejection",
+      "error": "De bronreferentie wijkt af van haar opgeslagen hash: metrics_epoch_00100.csv"
+    },
+    {
+      "case": "missing_reference",
+      "status": "PASS"
+    }
+  ],
+  "fixture_directory": "/tmp/mx_five_truncation_notebook_lwnge81s",
+  "checks_total": 14
+}

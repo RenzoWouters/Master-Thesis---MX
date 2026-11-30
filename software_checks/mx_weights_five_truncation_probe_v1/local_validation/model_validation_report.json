@@ -1,0 +1,300 @@
+{
+  "status": "PASS",
+  "scope": "Real epoch100 sources; numerical and synthetic CPU validation only, no new SVHN evaluation",
+  "source": {
+    "status": "PASS",
+    "source_run_id": "20261115_145222_257259_train",
+    "epoch": 100,
+    "source_feedback_sha256": "d63128653faee068782843de6c49e1e8f3f43bb6ad39830a139def5b23be2e6a",
+    "source_files_verified": 13,
+    "checkpoint_optimizer_steps": 57300,
+    "direct_exports_verified": [
+      {
+        "weight_format": "E4M3",
+        "layer": "layers.3",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E4M3",
+        "layer": "layers.6",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E4M3",
+        "layer": "layers.10",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E4M3",
+        "layer": "layers.13",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E4M3",
+        "layer": "layers.16",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E4M3",
+        "layer": "layers.20",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E5M2",
+        "layer": "layers.3",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E5M2",
+        "layer": "layers.6",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E5M2",
+        "layer": "layers.10",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E5M2",
+        "layer": "layers.13",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E5M2",
+        "layer": "layers.16",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E5M2",
+        "layer": "layers.20",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M3",
+        "layer": "layers.3",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M3",
+        "layer": "layers.6",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M3",
+        "layer": "layers.10",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M3",
+        "layer": "layers.13",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M3",
+        "layer": "layers.16",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M3",
+        "layer": "layers.20",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E3M2",
+        "layer": "layers.3",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E3M2",
+        "layer": "layers.6",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E3M2",
+        "layer": "layers.10",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E3M2",
+        "layer": "layers.13",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E3M2",
+        "layer": "layers.16",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E3M2",
+        "layer": "layers.20",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M1",
+        "layer": "layers.3",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M1",
+        "layer": "layers.6",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M1",
+        "layer": "layers.10",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M1",
+        "layer": "layers.13",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M1",
+        "layer": "layers.16",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      },
+      {
+        "weight_format": "E2M1",
+        "layer": "layers.20",
+        "codes_exact": true,
+        "scales_exact": true,
+        "decoded_weights_exact": true
+      }
+    ],
+    "original_direct_predictions_recounted": 130160,
+    "truncation_inputs": "Original source MX codes and E8M0 scales only; no FP32 re-encoding.",
+    "target_BN_banks_frozen": true,
+    "training_performed": false,
+    "source_fp32_master_use": "direct-export verification and numerical error diagnostics only"
+  },
+  "models": {
+    "status": "PASS",
+    "variants_checked": 13,
+    "synthetic_examples_per_variant": 3,
+    "direct_logits_vs_original_max_abs_difference": {
+      "E4M3": 0.0,
+      "E5M2": 0.0,
+      "E2M3": 0.0,
+      "E3M2": 0.0,
+      "E2M1": 0.0
+    },
+    "E4_chain_max_abs_logit_difference": 0.0,
+    "all_models_and_BN_unchanged": true,
+    "target_BN_banks_checked": true,
+    "svhn_accuracy_measured": false
+  },
+  "immutability": {
+    "status": "PASS",
+    "source_inputs_unchanged": true,
+    "frozen_models_unchanged": true,
+    "variants_checked": 13
+  },
+  "weight_diagnostic_rows": 78,
+  "storage_rows": 13,
+  "conversion_rows": 66,
+  "path_equivalence": {
+    "status": "PASS",
+    "first_variant": "chain_E4M3_E2M3_E2M1",
+    "second_variant": "chain_E4M3_E3M2_E2M1",
+    "scope": "Both complete E4M3 chains are generated independently; all six layers compared.",
+    "both_variants_evaluated_separately": true,
+    "layers": [
+      {
+        "layer": "layers.3",
+        "codes_equal": true,
+        "scales_equal": true,
+        "decoded_weights_equal": true
+      },
+      {
+        "layer": "layers.6",
+        "codes_equal": true,
+        "scales_equal": true,
+        "decoded_weights_equal": true
+      },
+      {
+        "layer": "layers.10",
+        "codes_equal": true,
+        "scales_equal": true,
+        "decoded_weights_equal": true
+      },
+      {
+        "layer": "layers.13",
+        "codes_equal": true,
+        "scales_equal": true,
+        "decoded_weights_equal": true
+      },
+      {
+        "layer": "layers.16",
+        "codes_equal": true,
+        "scales_equal": true,
+        "decoded_weights_equal": true
+      },
+      {
+        "layer": "layers.20",
+        "codes_equal": true,
+        "scales_equal": true,
+        "decoded_weights_equal": true
+      }
+    ],
+    "independent_research_replications": false
+  }
+}

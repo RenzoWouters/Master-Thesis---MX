@@ -1,0 +1,47 @@
+{
+  "E4M3": {
+    "file": "epoch00005_E4M3.pt",
+    "sha256": "3cd83f8f007e0fd52396a192bcb431ca6616c5b57f2bbfa3d3d5c5e82e3c09ba",
+    "bytes": 197093,
+    "decoded_weights_exact": true,
+    "synthetic_logits_close": true,
+    "max_abs_logit_difference": 0.0,
+    "full_test_from_export_measured": false
+  },
+  "E5M2": {
+    "file": "epoch00005_E5M2.pt",
+    "sha256": "285fd8734db33571343e0086b256958100224733786bd1bb0e174e4bf4b4c7f8",
+    "bytes": 197093,
+    "decoded_weights_exact": true,
+    "synthetic_logits_close": true,
+    "max_abs_logit_difference": 0.0,
+    "full_test_from_export_measured": false
+  },
+  "E2M3": {
+    "file": "epoch00005_E2M3.pt",
+    "sha256": "07275a5180a02ca2d5045f53e0d72cddda239a370909023e9b8f2999ad277ff7",
+    "bytes": 165413,
+    "decoded_weights_exact": true,
+    "synthetic_logits_close": true,
+    "max_abs_logit_difference": 0.0,
+    "full_test_from_export_measured": false
+  },
+  "E3M2": {
+    "file": "epoch00005_E3M2.pt",
+    "sha256": "df762cb5e008edb73559ca5a1706d5ae2288574d3c680a5d8dd0796021978c39",
+    "bytes": 165413,
+    "decoded_weights_exact": true,
+    "synthetic_logits_close": true,
+    "max_abs_logit_difference": 0.0,
+    "full_test_from_export_measured": false
+  },
+  "E2M1": {
+    "file": "epoch00005_E2M1.pt",
+    "sha256": "d946e717ac435929ea3a40f0d5bdf691e0db2616a45eb0ce80413136aa79b7f2",
+    "bytes": 133221,
+    "decoded_weights_exact": true,
+    "synthetic_logits_close": true,
+    "max_abs_logit_difference": 0.0,
+    "full_test_from_export_measured": false
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema": "mx-five-truncation-train100-report-v1",
+  "status": "PASS",
+  "command": "compare",
+  "package": "mx_weights_five_truncation_train100_v1",
+  "started_at": "2026-11-19T12:49:02.650293+01:00",
+  "output_directory": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261119_124902_649727_compare",
+  "completed_epochs": 0,
+  "full_training_completed": false,
+  "warnings": [],
+  "limitations": [
+    "One seed per arm; no estimate of across-seed training variability.",
+    "FP32 numerical MX weight emulator with A32; no native hardware timing or energy measurement.",
+    "Fixed seed and restored RNG do not guarantee bit-identical CUDA runs or resumes.",
+    "Equal five loss coefficients do not imply equal gradient norms."
+  ],
+  "package_sha256": {
+    "MX_five_truncation_train100_resultaten.ipynb": "46673582b63a15c0f95c442f81de5e2092168877ecaae443c5e17a9356a0de21",
+    "PROTOCOL.md": "1c95aab59313c276cefd09e29ae0a6c8f515eeefcc5947c002b58bde82d551c2",
+    "README.md": "12fa210f7390a1905d1b8c177a7678ca120468d8325f95ed66a06a240c4cf861",
+    "REUSE_MANIFEST.json": "a016067298f1a22c8f84440ac7f334aa67438d86af910580be4d3d31ec9d8e1b",
+    "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+    "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+    "joint_support.py": "2e1d53983a9bc9a8bca11f2bdc0a6048b45248c47d5aaace2c1e10051945d897",
+    "local_validation/VALIDATION.md": "b24164123474913091a72a1773167d15b93a84e03ca6ab4a08fd8a8822ec3d9f",
+    "local_validation/cli_checks.py": "35defb4688724a27ececad19f9d64675f77d74a2fbbe027cfc7cbb34707c13c7",
+    "local_validation/cli_integration_report.json": "45ad8c4200d23e440b3db22ab3aab7e91ac698271f0cb379ac7d87270830f71e",
+    "local_validation/comparison_actual_fixture_report.json": "137b2d817b5f954be71d9ec34b7b2f299c46f22991751e6940a8446ec0e7f55a",
+    "local_validation/comparison_checks.py": "1a69005328487fc26c57bc081554162f95afc06ab5d46199dd1fd57baf253657",
+    "local_validation/comparison_unit_report.json": "f70b611b524a04dd004bdcdb79a95651c87fa43a8cc93f04c0be9a89b027cd56",
+    "local_validation/notebook_test.py": "08e4f2eedb7286a84713be00febcf436a8ece0a04c0e6022bfefe37365ac29c9",
+    "local_validation/notebook_validation_report.json": "16ccf18a729e2a2ee96affe7779fe6df6c0e3537e12fd19f2c8925f4dd35ddcc",
+    "local_validation/runner_checks.py": "c6d234189c80ae4cbb72e1bff16f67a1bbaf9c356a8bc976df02f05bf9c261a7",
+    "local_validation/runner_cpu_report.json": "39c0420510b0a84d0d03f7a1f112961c9db7ef73628195a846e5bc03d9b723ca",
+    "local_validation/runner_static_review.json": "ee814df6c9df9e2e306811184cdc7a8d8408ee05e44c255f2370535a751c2638",
+    "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+    "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+    "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+    "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+    "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+    "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+    "notebook_support.py": "35b56b2d3ac2d9ef280ea1f22ec20b8fb86de1266431060ea3870506fe4ee359",
+    "pair_support.py": "e9567f81d4c089d1b89103028cc2ba6c0bd8d36fec8eb36e228935189549570a",
+    "provenance/direct100_PACKAGE_SHA256.json": "4877579af0f9c1a98e49969b70b84d1e6a786800eac932273b88ab0003ea7ec9",
+    "provenance/direct100_PROTOCOL.md": "41b78b68530103f25507496239157c14c00200c3eaf098403da5f22b8ffe2768",
+    "provenance/direct100_joint_support.py": "f08b1a33e883c628b09aa98de7c3ac1a74494c9b86781d0c08ace51b40ec9095",
+    "provenance/direct100_run_train.py": "ae2c7a0bf1a198a33d28ac445b5415273f1b50eac253c9056a827d4de1909a1e",
+    "provenance/pilot5_PACKAGE_SHA256.json": "ae24ec8618b6b0c6b1f9fe3c4e3e1a9794718d8e2296774de0d30ee0589fd89e",
+    "provenance/pilot5_PROTOCOL.md": "c180ea7ea16a599472a897c3f931f762f6f7ce83325f476257fd9e888458bffe",
+    "provenance/pilot5_joint_support.py": "10e4fdc7042f35882dd0e82b36b2296f15450f1d1d76b0fd03740a80bf338252",
+    "provenance/pilot5_pair_support.py": "1d7fd3c72f8e2689e2c7f084b75f48fa3c8de0dbc2a33f64822ce4c0cb4307b8",
+    "provenance/pilot5_run_train.py": "d1fc6c0cd511b0cada424d8eaddfa12722dfe141052ec4544350fe8d363a849d",
+    "provenance/pilot5_train_arm.py": "116f7b4d2f66a0fdec9dd6b41a0f5a3846667d2c98001a06f3541287a9cd53f7",
+    "reference_direct100/REFERENCE_MANIFEST.json": "fd667676dad459ed220e52fac3a3ecb966d2f130685427f5911f95029654f1d2",
+    "reference_direct100/metrics.csv": "3d182b84650a33f8ea5cfceab6e4752e2dbf66721019d61377baafc3b8bc7e7c",
+    "reference_direct100/report.json": "c23660d7459508572c5703357db1e7e63eff3e2ec0adf6f897b1d18a4bd49845",
+    "reference_direct100/training_history.json": "41f83ed0376524016d9282c7af03559cfa91831a582fe2a0f1a90478ca07f077",
+    "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+    "run_train.py": "7a5b0b63d47c8de3297febcbd0afa6d86941eb707d573d3b222baae23096bb05",
+    "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+    "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+    "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+    "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+    "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+    "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+    "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+    "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+  },
+  "source_reuse": {
+    "schema": "mx-five-truncation-train100-source-reuse-v1",
+    "sources": {
+      "truncation_pilot5": {
+        "filename": "mx_weights_five_truncation_pilot5_v1.zip",
+        "sha256": "57c1166117314f53ef5be3b1623eb656b53ac610294e45d9d313c535f69c3037"
+      },
+      "direct100_runner_reference": {
+        "filename": "mx_weights_five_direct_reference100_v1.zip",
+        "sha256": "54d453070e889a1f25ff0aceaed10f858b8f79df8a06a85727547d5a9dc54827"
+      }
+    },
+    "byte_identical_files": {
+      "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+      "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+      "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+      "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+      "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+      "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+      "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+      "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+      "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+      "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+      "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+      "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+      "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+      "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+      "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+      "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+      "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+    },
+    "original_files_preserved": true,
+    "training_functions": "All joint_support functions AST-identical to truncation pilot5 except phase progress endpoint parameter. Loss and update math unchanged.",
+    "changes": [
+      "Two separately launched 100-epoch arms; mandatory --arm A or B, no automatic second training.",
+      "Preserved 50/75/90 learning-rate schedule with explicit per-epoch validation.",
+      "Optional same-arm full100 epoch-boundary resume; pilot/wrong-arm checkpoints rejected.",
+      "Independent offline comparison after both runs; new compact feedback retains final state and prediction evidence.",
+      "Historical direct100 reference; fixed epoch100 comparison."
+    ]
+  },
+  "interpreter": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+  "source_runs": {
+    "A": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261116_171747_502469_train_A",
+    "B": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261118_170103_248578_train_B"
+  },
+  "completed_epochs_per_arm": 100,
+  "pairing_checks": {
+    "arm_labels_correct": true,
+    "both_arms_completed": true,
+    "same_initialization_state": true,
+    "same_initial_rng": true,
+    "same_protocol_except_E3M2_route": true,
+    "same_environment": true,
+    "same_execution_settings": true,
+    "same_dataset": true,
+    "same_transforms": true,
+    "same_source": true,
+    "expected_routes": true,
+    "same_package": true,
+    "expected_training_protocol": true,
+    "full_epoch_evidence_verified": true,
+    "metric_history_agreement": true,
+    "expected_training_counts_lr_schedule": true,
+    "same_train_test_orders": true,
+    "same_epoch_rng_states": true
+  },
+  "comparison_only": true,
+  "new_training_performed": false,
+  "svhn_accuracy_measured": false,
+  "stored_SVHN_accuracy_compared": true,
+  "compact_comparison_bundle": true,
+  "source_warning_groups": {
+    "A": [
+      {
+        "category": "DeprecationWarning",
+        "message": "The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\aten\\src\\ATen\\native\\Memory.cpp:48.)",
+        "file": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Lib\\site-packages\\torch\\utils\\data\\_utils\\pin_memory.py",
+        "line": 57,
+        "count": 233100
+      },
+      {
+        "category": "DeprecationWarning",
+        "message": "The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\aten\\src\\ATen\\native\\Memory.cpp:33.)",
+        "file": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Lib\\site-packages\\torch\\utils\\data\\_utils\\pin_memory.py",
+        "line": 57,
+        "count": 233100
+      }
+    ],
+    "B": [
+      {
+        "category": "DeprecationWarning",
+        "message": "The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\aten\\src\\ATen\\native\\Memory.cpp:48.)",
+        "file": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Lib\\site-packages\\torch\\utils\\data\\_utils\\pin_memory.py",
+        "line": 57,
+        "count": 233100
+      },
+      {
+        "category": "DeprecationWarning",
+        "message": "The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\aten\\src\\ATen\\native\\Memory.cpp:33.)",
+        "file": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Lib\\site-packages\\torch\\utils\\data\\_utils\\pin_memory.py",
+        "line": 57,
+        "count": 233100
+      }
+    ]
+  },
+  "ended_at": "2026-11-19T12:49:34.497671+01:00",
+  "session_wall_seconds": 31.846858200000014
+}

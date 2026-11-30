@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "Five synthetic images on CPU; no SVHN results or training.",
+  "python": "3.12.14",
+  "torch": "2.10.0+cpu",
+  "checks": [
+    {
+      "case": "thirteen_independent_variants_complete_metrics_and_predictions",
+      "status": "PASS"
+    },
+    {
+      "case": "historical_mismatch_fails_and_preserves_complete_measurements",
+      "status": "PASS"
+    },
+    {
+      "case": "nan_preserves_only_complete_batches_and_failure_location",
+      "status": "PASS"
+    },
+    {
+      "case": "unequal_e4_chains_rejected_before_batch_commit",
+      "status": "PASS"
+    },
+    {
+      "case": "changed_frozen_buffer_rejected",
+      "status": "PASS"
+    },
+    {
+      "case": "incomplete_loader_not_reported_as_complete",
+      "status": "PASS"
+    },
+    {
+      "case": "changed_sample_order_rejected",
+      "status": "PASS"
+    },
+    {
+      "case": "four_invalid_cli_requests_end_with_global_fail",
+      "status": "PASS"
+    }
+  ],
+  "full_svhn_evaluation_executed": false,
+  "cuda_evaluation_executed": false
+}

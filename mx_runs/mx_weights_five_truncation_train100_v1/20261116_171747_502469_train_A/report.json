@@ -1,0 +1,610 @@
+{
+  "schema": "mx-five-truncation-train100-report-v1",
+  "status": "PASS",
+  "command": "train",
+  "package": "mx_weights_five_truncation_train100_v1",
+  "started_at": "2026-11-16T17:17:47.502983+01:00",
+  "output_directory": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\mx_weights_five_truncation_train100_v1\\20261116_171747_502469_train_A",
+  "completed_epochs": 100,
+  "full_training_completed": true,
+  "warnings": [
+    {
+      "category": "DeprecationWarning",
+      "message": "The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\aten\\src\\ATen\\native\\Memory.cpp:48.)",
+      "file": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Lib\\site-packages\\torch\\utils\\data\\_utils\\pin_memory.py",
+      "line": 57,
+      "count": 233100
+    },
+    {
+      "category": "DeprecationWarning",
+      "message": "The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\aten\\src\\ATen\\native\\Memory.cpp:33.)",
+      "file": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Lib\\site-packages\\torch\\utils\\data\\_utils\\pin_memory.py",
+      "line": 57,
+      "count": 233100
+    }
+  ],
+  "limitations": [
+    "One seed per arm; no estimate of across-seed training variability.",
+    "FP32 numerical MX weight emulator with A32; no native hardware timing or energy measurement.",
+    "Fixed seed and restored RNG do not guarantee bit-identical CUDA runs or resumes.",
+    "Equal five loss coefficients do not imply equal gradient norms."
+  ],
+  "arm": "A",
+  "config": {
+    "schema": "mx-five-truncation-train100-protocol-v1",
+    "package": "mx_weights_five_truncation_train100_v1",
+    "mode": "joint",
+    "arm": "A",
+    "routes": {
+      "E4M3": [
+        "E4M3"
+      ],
+      "E5M2": [
+        "E5M2"
+      ],
+      "E2M3": [
+        "E4M3",
+        "E2M3"
+      ],
+      "E3M2": [
+        "E4M3",
+        "E3M2"
+      ],
+      "E2M1": [
+        "E4M3",
+        "E2M3",
+        "E2M1"
+      ]
+    },
+    "weight_formats": [
+      "E4M3",
+      "E5M2",
+      "E2M3",
+      "E3M2",
+      "E2M1"
+    ],
+    "element_bits": {
+      "E4M3": 8,
+      "E5M2": 8,
+      "E2M3": 6,
+      "E3M2": 6,
+      "E2M1": 4
+    },
+    "activation_bits": 32,
+    "mx_block_size": 32,
+    "mx_scale_format": "E8M0",
+    "weight_preprocess": "original G(W)=tanh(W)/max(abs(tanh(W)))*mean(abs(W)).detach(), with zero guard",
+    "quantization_source": "E4M3/E5M2 directly from current G(W); lower formats by fixed integer-code routes",
+    "scale_emax_subtracted": {
+      "E4M3": 8,
+      "E5M2": 15,
+      "E2M3": 2,
+      "E3M2": 4,
+      "E2M1": 2
+    },
+    "scale_rule": "floor(log2(block_amax))-format_emax; clip[-127,127]; zero block exponent0",
+    "scale_grouping": "within Cout over flattened Cin*Kh*Kw; positive zero padding to B32",
+    "rounding": "nearest ties-to-even, finite saturation; reject non-finite input",
+    "fp32_scalar_subnormals": "flush to signed zero; local MX subnormals supported",
+    "truncation": true,
+    "mantissa_truncation": true,
+    "exponent_truncation": true,
+    "shared_scale_compensation": true,
+    "learned_shared_scale": false,
+    "scale_offsets_by_step": {
+      "E4M3->E2M3": 6,
+      "E2M3->E2M1": 0,
+      "E4M3->E3M2": 4,
+      "E5M2->E3M2": 11
+    },
+    "source_scale_rule": "direct root block scale; target inherits source plus fixed step offset; clip[-127,127]; all-zero target block exponent0",
+    "master_dtype": "float32",
+    "gradient_dtype": "float32",
+    "adam_moments_dtype": "float32",
+    "ste_policy": "one identity STE across complete root-encode-and-truncate route; original G(W) derivative retained",
+    "training_mode_order": [
+      "E4M3",
+      "E5M2",
+      "E2M3",
+      "E3M2",
+      "E2M1"
+    ],
+    "test_mode_order": [
+      "E2M1",
+      "E2M3",
+      "E3M2",
+      "E4M3",
+      "E5M2"
+    ],
+    "teacher_formats": {
+      "E4M3": [],
+      "E5M2": [],
+      "E2M3": [
+        "E4M3"
+      ],
+      "E3M2": [
+        "E5M2"
+      ],
+      "E2M1": [
+        "E2M3",
+        "E3M2"
+      ]
+    },
+    "teacher_mixture_weights": {
+      "E2M1": [
+        0.5,
+        0.5
+      ]
+    },
+    "teacher_mixture_domain": "post-softmax probabilities, detached",
+    "temperature": 1.0,
+    "loss_weights": {
+      "E4M3": 1.0,
+      "E5M2": 1.0,
+      "E2M3": 1.0,
+      "E3M2": 1.0,
+      "E2M1": 1.0
+    },
+    "loss_reduction": "sum",
+    "loss_batch_reduction": "mean",
+    "extra_hard_student_loss": false,
+    "passes_per_training_batch": 5,
+    "optimizer_steps_per_training_batch": 1,
+    "extra_FP32_teacher_forward": false,
+    "bn_bank_mapping": {
+      "E4M3": "E4M3",
+      "E5M2": "E5M2",
+      "E2M3": "E2M3",
+      "E3M2": "E3M2",
+      "E2M1": "E2M1"
+    },
+    "bn_original_bank_mapping": {
+      "E4M3": "8",
+      "E5M2": "1",
+      "E2M3": "32",
+      "E3M2": "2",
+      "E2M1": "4"
+    },
+    "legacy_abits_and_wbits": 32,
+    "bn_active_banks_per_layer": 5,
+    "dataset": "svhn",
+    "train_split": "train",
+    "test_split": "test",
+    "extra_used": false,
+    "train_examples": 73257,
+    "test_examples": 26032,
+    "validation_examples": 0,
+    "model": "svhnq",
+    "expand": 2,
+    "parameters": 132954,
+    "initialization_policy": "fresh seed20261009 independently in each arm; only explicit same-arm full100 resume",
+    "seed": 20261009,
+    "planned_epochs": 100,
+    "reference_schedule_epochs": 100,
+    "primary_endpoint": "epoch100, all five formats from one joint checkpoint",
+    "checkpoint_selection_on_test": false,
+    "batch_size": 128,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "scheduler_milestones": [
+      50,
+      75,
+      90
+    ],
+    "scheduler_gamma": 0.1,
+    "workers": 0,
+    "pin_memory": true,
+    "drop_last": false,
+    "train_shuffle": true,
+    "test_shuffle": false,
+    "image_shape": [
+      3,
+      40,
+      40
+    ],
+    "backend_policy": "original cudnn.benchmark=True; no AMP/compile or TF32 override",
+    "rng_policy": "global upstream streams; sequential dropout draws per format",
+    "export_policy": "five route-derived exports at epoch100; all five BN banks retained",
+    "resume_policy": "same full100 package and arm only; completed epochs1..99; no pilot warmstart; new output directory",
+    "scope": "fixed-endpoint weight-only numerical emulation; no native MX or hardware performance claim"
+  },
+  "package_sha256": {
+    "MX_five_truncation_train100_resultaten.ipynb": "46673582b63a15c0f95c442f81de5e2092168877ecaae443c5e17a9356a0de21",
+    "PROTOCOL.md": "1c95aab59313c276cefd09e29ae0a6c8f515eeefcc5947c002b58bde82d551c2",
+    "README.md": "12fa210f7390a1905d1b8c177a7678ca120468d8325f95ed66a06a240c4cf861",
+    "REUSE_MANIFEST.json": "a016067298f1a22c8f84440ac7f334aa67438d86af910580be4d3d31ec9d8e1b",
+    "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+    "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+    "joint_support.py": "2e1d53983a9bc9a8bca11f2bdc0a6048b45248c47d5aaace2c1e10051945d897",
+    "local_validation/VALIDATION.md": "b24164123474913091a72a1773167d15b93a84e03ca6ab4a08fd8a8822ec3d9f",
+    "local_validation/cli_checks.py": "35defb4688724a27ececad19f9d64675f77d74a2fbbe027cfc7cbb34707c13c7",
+    "local_validation/cli_integration_report.json": "45ad8c4200d23e440b3db22ab3aab7e91ac698271f0cb379ac7d87270830f71e",
+    "local_validation/comparison_actual_fixture_report.json": "137b2d817b5f954be71d9ec34b7b2f299c46f22991751e6940a8446ec0e7f55a",
+    "local_validation/comparison_checks.py": "1a69005328487fc26c57bc081554162f95afc06ab5d46199dd1fd57baf253657",
+    "local_validation/comparison_unit_report.json": "f70b611b524a04dd004bdcdb79a95651c87fa43a8cc93f04c0be9a89b027cd56",
+    "local_validation/notebook_test.py": "08e4f2eedb7286a84713be00febcf436a8ece0a04c0e6022bfefe37365ac29c9",
+    "local_validation/notebook_validation_report.json": "16ccf18a729e2a2ee96affe7779fe6df6c0e3537e12fd19f2c8925f4dd35ddcc",
+    "local_validation/runner_checks.py": "c6d234189c80ae4cbb72e1bff16f67a1bbaf9c356a8bc976df02f05bf9c261a7",
+    "local_validation/runner_cpu_report.json": "39c0420510b0a84d0d03f7a1f112961c9db7ef73628195a846e5bc03d9b723ca",
+    "local_validation/runner_static_review.json": "ee814df6c9df9e2e306811184cdc7a8d8408ee05e44c255f2370535a751c2638",
+    "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+    "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+    "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+    "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+    "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+    "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+    "notebook_support.py": "35b56b2d3ac2d9ef280ea1f22ec20b8fb86de1266431060ea3870506fe4ee359",
+    "pair_support.py": "e9567f81d4c089d1b89103028cc2ba6c0bd8d36fec8eb36e228935189549570a",
+    "provenance/direct100_PACKAGE_SHA256.json": "4877579af0f9c1a98e49969b70b84d1e6a786800eac932273b88ab0003ea7ec9",
+    "provenance/direct100_PROTOCOL.md": "41b78b68530103f25507496239157c14c00200c3eaf098403da5f22b8ffe2768",
+    "provenance/direct100_joint_support.py": "f08b1a33e883c628b09aa98de7c3ac1a74494c9b86781d0c08ace51b40ec9095",
+    "provenance/direct100_run_train.py": "ae2c7a0bf1a198a33d28ac445b5415273f1b50eac253c9056a827d4de1909a1e",
+    "provenance/pilot5_PACKAGE_SHA256.json": "ae24ec8618b6b0c6b1f9fe3c4e3e1a9794718d8e2296774de0d30ee0589fd89e",
+    "provenance/pilot5_PROTOCOL.md": "c180ea7ea16a599472a897c3f931f762f6f7ce83325f476257fd9e888458bffe",
+    "provenance/pilot5_joint_support.py": "10e4fdc7042f35882dd0e82b36b2296f15450f1d1d76b0fd03740a80bf338252",
+    "provenance/pilot5_pair_support.py": "1d7fd3c72f8e2689e2c7f084b75f48fa3c8de0dbc2a33f64822ce4c0cb4307b8",
+    "provenance/pilot5_run_train.py": "d1fc6c0cd511b0cada424d8eaddfa12722dfe141052ec4544350fe8d363a849d",
+    "provenance/pilot5_train_arm.py": "116f7b4d2f66a0fdec9dd6b41a0f5a3846667d2c98001a06f3541287a9cd53f7",
+    "reference_direct100/REFERENCE_MANIFEST.json": "fd667676dad459ed220e52fac3a3ecb966d2f130685427f5911f95029654f1d2",
+    "reference_direct100/metrics.csv": "3d182b84650a33f8ea5cfceab6e4752e2dbf66721019d61377baafc3b8bc7e7c",
+    "reference_direct100/report.json": "c23660d7459508572c5703357db1e7e63eff3e2ec0adf6f897b1d18a4bd49845",
+    "reference_direct100/training_history.json": "41f83ed0376524016d9282c7af03559cfa91831a582fe2a0f1a90478ca07f077",
+    "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+    "run_train.py": "7a5b0b63d47c8de3297febcbd0afa6d86941eb707d573d3b222baae23096bb05",
+    "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+    "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+    "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+    "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+    "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+    "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+    "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+    "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+  },
+  "source_reuse": {
+    "schema": "mx-five-truncation-train100-source-reuse-v1",
+    "sources": {
+      "truncation_pilot5": {
+        "filename": "mx_weights_five_truncation_pilot5_v1.zip",
+        "sha256": "57c1166117314f53ef5be3b1623eb656b53ac610294e45d9d313c535f69c3037"
+      },
+      "direct100_runner_reference": {
+        "filename": "mx_weights_five_direct_reference100_v1.zip",
+        "sha256": "54d453070e889a1f25ff0aceaed10f858b8f79df8a06a85727547d5a9dc54827"
+      }
+    },
+    "byte_identical_files": {
+      "mx_adapter.py": "3fdc0cfa1d766a5f2b5bdc1c0dcf2ae2c17aefd8d33ef21e152fac448e0bb617",
+      "mx_e4m3.py": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+      "mx_e5m2.py": "5f8a7eae79a6e05494f3fd0be446b383f96d8f2ae41b00a6ca93fd86965e0198",
+      "mx_format.py": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+      "mx_e3m2.py": "491f5e45b74305f8c242b9597a5c8ee5dd5afa78e09fd49e9eb30ffa710e5fa7",
+      "mx_e2m1.py": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+      "joint_adapter.py": "2370a9996fb52290926823bab8225802ade2b1cb53837b09c887a1651e397045",
+      "svhn_support.py": "1dbec29251d4d86a5a014fc49461a287c5afd3b60bf0b4571a214c965a86b395",
+      "smoke_support.py": "95c04f14f199763d794bf8b731280cd249b7256a7abddebf0f33a005cc8605b8",
+      "resume_core.py": "33f84c890aa6ef9b433ce303e4051f35ecacbb35479636484038442db197efe9",
+      "SOURCE_MANIFEST.json": "1a1fe2c89b5ac5add83fb6531f6e43bade638f095578bef099b2bd6560e0c634",
+      "test_new_codecs.py": "3db8f642e910f6fc63124b15ca248160375da0dbbbe7e652bdbd264be67e9ebf",
+      "truncation_core.py": "b48c80bdd745dfb808b36cfe03201b0cdb691a71959bdab4f26766663767c610",
+      "test_truncation_numeric.py": "45189fefcf58acea7b84d193b1e04142cd486b65325be4772333c0d7d9e4b32c",
+      "truncation_adapter.py": "8293da7d43a1a1446a68da11079d1ec252fd387e8ddeae0a75770a0527e6b908",
+      "test_truncation_joint.py": "dd6a937e434f2de882a847dd080c60829c0519d9d61340ab20848d1db9b5b13e",
+      "upstream/Any-Precision-DNNs-master.zip": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c"
+    },
+    "original_files_preserved": true,
+    "training_functions": "All joint_support functions AST-identical to truncation pilot5 except phase progress endpoint parameter. Loss and update math unchanged.",
+    "changes": [
+      "Two separately launched 100-epoch arms; mandatory --arm A or B, no automatic second training.",
+      "Preserved 50/75/90 learning-rate schedule with explicit per-epoch validation.",
+      "Optional same-arm full100 epoch-boundary resume; pilot/wrong-arm checkpoints rejected.",
+      "Independent offline comparison after both runs; new compact feedback retains final state and prediction evidence.",
+      "Historical direct100 reference; fixed epoch100 comparison."
+    ]
+  },
+  "interpreter": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+  "dependencies": {
+    "pip_freeze": "PASS",
+    "pip_check": "PASS"
+  },
+  "source": {
+    "archive_sha256": "7e36c5f039a78e3174421de7ff097066f95dde2837ea02f11913f3be0ba7f73c",
+    "changed_files": [
+      "utils.py"
+    ],
+    "original_files_sha256": {
+      ".gitignore": "a2f92eb59974c1605df2501ceacc66896df99a2885cd420bb5e8c7c8e4c27145",
+      "LICENSE.md": "ed7f81684b6ae7dac8dee5ebf8c351d7fbc0d9e8ebc8b99c478e189c55892b1a",
+      "README.md": "afe588b940b5f23cbe94f1e0242d50831af4b95bc6c1917bff2966814b16c062",
+      "datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "datasets/cifar10.py": "56979cc6302135dc21c66483726ce0a54f22d47e0aceeba3c51c0c84bc06125b",
+      "datasets/data.py": "f73ff03f5000de51e70fd69f2e27dd3dabfec8cb2fbdc799d6cfe10e6cbff225",
+      "datasets/svhn.py": "8b46eaa0a0b9fc4107f37f30a47fbbb30ab90a1260839eb86c7db3b945094ba4",
+      "models/__init__.py": "06ea472819fe3cbee7a7202ea0b19dd84d2aa33ca58dcf1c6c64820799915bad",
+      "models/losses.py": "70183b8a7e8ddd25eb86a5f3486abcce96a8407cd73851d0e5ea98772a2d70ba",
+      "models/quan_ops.py": "86fc8f68e3060f98913cb7f1b33f698f43bf8d2b6d85a3ad92c30f6e19a70f71",
+      "models/resnet_quan.py": "52160abb9d19b988ec8fb1cf59ad904761cd09c397ec591d4aa0fd6a0b6e16dc",
+      "models/svhn_quan.py": "c891da23c7d2934cd65e3c596c3e47b47de8987385bc8d06eab22de7d2d02e74",
+      "optimizer.py": "3437457c8ed07f77d1a6832743c568afa2edf0592004a839e7028609aff1eff1",
+      "train.py": "318ef0c73b80634e9a4de0cf7dbf7caff2c0761abfa8d48c78b08a9a8d266b5b",
+      "train_cifar10.sh": "6a93ce2a5738848aa7eee5c1fcf5e8a3d64802aeaa8a7b663c87f36f07ebbf46",
+      "train_imagenet.py": "01863e2aeeaa71bddad413841b7271155e47a4b3d7bf8d92657a824615e6587e",
+      "train_imagenet.sh": "964f73ae00c73b369b5d5bf92ec85e9fbf79c7d6fd7c3474c11f437cd77a92ae",
+      "train_svhn.sh": "fc34cc420007cc5aa82cc9c6e4ffad94897151b87bef8c56f5f254cf0c8609a8",
+      "utils.py": "8c7d2685082d35113162d8b78363b29ef9bbabc8995c334fee7a397f0a751bf9"
+    },
+    "workcopy_files_sha256": {
+      ".gitignore": "a2f92eb59974c1605df2501ceacc66896df99a2885cd420bb5e8c7c8e4c27145",
+      "LICENSE.md": "ed7f81684b6ae7dac8dee5ebf8c351d7fbc0d9e8ebc8b99c478e189c55892b1a",
+      "README.md": "afe588b940b5f23cbe94f1e0242d50831af4b95bc6c1917bff2966814b16c062",
+      "datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "datasets/cifar10.py": "56979cc6302135dc21c66483726ce0a54f22d47e0aceeba3c51c0c84bc06125b",
+      "datasets/data.py": "f73ff03f5000de51e70fd69f2e27dd3dabfec8cb2fbdc799d6cfe10e6cbff225",
+      "datasets/svhn.py": "8b46eaa0a0b9fc4107f37f30a47fbbb30ab90a1260839eb86c7db3b945094ba4",
+      "models/__init__.py": "06ea472819fe3cbee7a7202ea0b19dd84d2aa33ca58dcf1c6c64820799915bad",
+      "models/losses.py": "70183b8a7e8ddd25eb86a5f3486abcce96a8407cd73851d0e5ea98772a2d70ba",
+      "models/quan_ops.py": "86fc8f68e3060f98913cb7f1b33f698f43bf8d2b6d85a3ad92c30f6e19a70f71",
+      "models/resnet_quan.py": "52160abb9d19b988ec8fb1cf59ad904761cd09c397ec591d4aa0fd6a0b6e16dc",
+      "models/svhn_quan.py": "c891da23c7d2934cd65e3c596c3e47b47de8987385bc8d06eab22de7d2d02e74",
+      "optimizer.py": "3437457c8ed07f77d1a6832743c568afa2edf0592004a839e7028609aff1eff1",
+      "train.py": "318ef0c73b80634e9a4de0cf7dbf7caff2c0761abfa8d48c78b08a9a8d266b5b",
+      "train_cifar10.sh": "6a93ce2a5738848aa7eee5c1fcf5e8a3d64802aeaa8a7b663c87f36f07ebbf46",
+      "train_imagenet.py": "01863e2aeeaa71bddad413841b7271155e47a4b3d7bf8d92657a824615e6587e",
+      "train_imagenet.sh": "964f73ae00c73b369b5d5bf92ec85e9fbf79c7d6fd7c3474c11f437cd77a92ae",
+      "train_svhn.sh": "fc34cc420007cc5aa82cc9c6e4ffad94897151b87bef8c56f5f254cf0c8609a8",
+      "utils.py": "e4e88bd05ee5edc5bad59cb56d7842a024231f0495c5e2cf5d616ef642fb5524"
+    }
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "numpy": "2.5.2",
+    "scipy": "1.17.0",
+    "pillow": "12.3.0",
+    "cuda_build": "12.8",
+    "cudnn": 91002,
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "execution_settings": {
+    "seed": 20261009,
+    "seed_source": "explicit local seed, not reported by authors",
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false,
+    "torch_num_threads": 16,
+    "matmul_fp32_precision": "none",
+    "cudnn_conv_fp32_precision": "tf32",
+    "precision_backend_policy": "installed PyTorch defaults; no TF32 override",
+    "AMP": false,
+    "torch_compile": false,
+    "CUBLAS_WORKSPACE_CONFIG": null,
+    "exact_cuda_resume_guaranteed": false
+  },
+  "local_cpu_validation_only": false,
+  "dataset_files": {
+    "root": "C:\\Users\\renzo\\master-thesis-mx\\data\\svhn",
+    "files": {
+      "train_32x32.mat": {
+        "split": "train",
+        "md5": "e26dedcc434d2e4c54c9b2d4a06d8373",
+        "sha256": "435e94d69a87fde4fd4d7f3dd208dfc32cb6ae8af2240d066de1df7508d083b8",
+        "bytes": 182040794
+      },
+      "test_32x32.mat": {
+        "split": "test",
+        "md5": "eb5a983be6a315427106f1b164d9cef3",
+        "sha256": "cdce80dfb2a2c4c6160906d0bd7c68ec5a99d7ca4831afa54f09182025b6a75b",
+        "bytes": 64275384
+      }
+    },
+    "download_events": []
+  },
+  "dataset_selection": {
+    "train": {
+      "n": 73257,
+      "labels_histogram": [
+        4948,
+        13861,
+        10585,
+        8497,
+        7458,
+        6882,
+        5727,
+        5595,
+        5045,
+        4659
+      ],
+      "label_sha256": "d12587a1e0efc1b8ecc006ec91da5eb53f2230cedb3a0357ef50737f72285765"
+    },
+    "test": {
+      "n": 26032,
+      "labels_histogram": [
+        1744,
+        5099,
+        4149,
+        2882,
+        2523,
+        2384,
+        1977,
+        2019,
+        1660,
+        1595
+      ],
+      "label_sha256": "e48928b73c8aeda0597997f294279171368a478e28633e2c312a6dd9601d4048"
+    },
+    "extra_used": false
+  },
+  "transforms": {
+    "train": "Compose(\n    Resize(size=40, interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.5, 0.5, 0.5], std=[0.5, 0.5, 0.5])\n)",
+    "test": "Compose(\n    Resize(size=40, interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.5, 0.5, 0.5], std=[0.5, 0.5, 0.5])\n)"
+  },
+  "data_preparation_seconds": 1.8380787000060081,
+  "synthetic_checks_only": false,
+  "svhn_accuracy_measured": true,
+  "contract_sha256": "66c2ee74cfcf1c9bf7e2e37334149392b1fadd0414ff37108255ee1a975dee5f",
+  "initialization_state_sha256": "5ae4b7df6183b5034a1e2e709eb300ac91089f7d4137095c5876b0fea9df360e",
+  "initial_rng_sha256": "21a4e10500b1e83df18c544d39b00a9865eeb22789681940e88070bf15cf6227",
+  "optimizer_steps": 57300,
+  "timing": {
+    "epoch_seconds": [
+      130.5434205000056,
+      121.69527759996708,
+      115.78376549994573,
+      115.76614620001055,
+      117.44558270002017,
+      135.18364189995918,
+      133.8578175000148,
+      137.0289463000372,
+      130.57870519999415,
+      115.89640949998284,
+      133.20847319997847,
+      134.0874569999869,
+      135.32870819995878,
+      134.55050840001786,
+      134.3209077999927,
+      135.0600470000063,
+      134.63296399998944,
+      135.9647700000205,
+      133.05436789995292,
+      132.75152940000407,
+      136.4010278999922,
+      135.68745389999822,
+      132.5599310999969,
+      133.06754730001558,
+      132.7578189999913,
+      131.95360169996275,
+      132.82027119997656,
+      131.5874802999897,
+      133.36860499996692,
+      132.78019550000317,
+      132.82293499994557,
+      132.56423229997745,
+      132.81889810005669,
+      123.52697419998003,
+      117.50470559997484,
+      117.87604379997356,
+      118.07983810006408,
+      116.80218489997787,
+      117.05668009998044,
+      117.83837489999132,
+      118.01989920006599,
+      117.49808040005155,
+      117.90955799998483,
+      117.93098869995447,
+      118.20816920005018,
+      117.89928650000365,
+      118.79365329997381,
+      117.9458662000252,
+      118.11118119995808,
+      118.67756589996861,
+      130.23113949998515,
+      137.21159729995998,
+      133.43860539997695,
+      132.5738018999691,
+      133.1305374999647,
+      131.94356569997035,
+      132.52319769997848,
+      132.74373349995585,
+      132.0918424000265,
+      132.73086349997902,
+      132.5777592000086,
+      132.50707039999543,
+      132.6074557999964,
+      132.3925586999976,
+      130.07798050000565,
+      127.13739290001104,
+      132.8548795999377,
+      129.79621659999248,
+      120.80803430004744,
+      135.66942480002763,
+      134.03063469997142,
+      135.34271319996333,
+      134.98365380003816,
+      133.16954660002375,
+      132.84951140003977,
+      133.15006559999892,
+      132.80816819996107,
+      133.44488409999758,
+      133.98411459999625,
+      134.13764819997596,
+      133.21832600003108,
+      134.35148820001632,
+      133.46424699999625,
+      134.50960039999336,
+      133.35717410000507,
+      134.31952119991183,
+      132.92754219996277,
+      139.2705800999538,
+      140.57443189999321,
+      134.9200249000569,
+      132.6591929999995,
+      134.58884710003622,
+      140.207977699989,
+      132.58979160001036,
+      133.73141090001445,
+      133.48572640004568,
+      141.29911680001533,
+      131.64247140003135,
+      139.61364539997885,
+      133.54495070001576
+    ],
+    "measured_total_epoch_seconds": 13014.833158899506,
+    "measured_100_epoch_seconds": 13014.833158899506,
+    "estimated_100_epoch_seconds": null,
+    "basis": "train+test phases including instrumentation; excludes data preparation, checks, checkpoint writes and exports",
+    "estimate_is_not_measured_100_epoch_training": false
+  },
+  "exports": {
+    "E4M3": {
+      "file": "exports\\epoch00100_E4M3.pt",
+      "sha256": "d789444c5120bef4939a272d94e69d9bb15c61d9cdcaeb1c154b8690b3acc8fc",
+      "bytes": 197093,
+      "decoded_weights_exact": true,
+      "synthetic_logits_close": true,
+      "max_abs_logit_difference": 0.0,
+      "full_test_from_export_measured": false
+    },
+    "E5M2": {
+      "file": "exports\\epoch00100_E5M2.pt",
+      "sha256": "16e059c50e64af6246ff1d2b72887c938f4142f8c49a06c89e04fc8136e17c76",
+      "bytes": 197093,
+      "decoded_weights_exact": true,
+      "synthetic_logits_close": true,
+      "max_abs_logit_difference": 0.0,
+      "full_test_from_export_measured": false
+    },
+    "E2M3": {
+      "file": "exports\\epoch00100_E2M3.pt",
+      "sha256": "f3c9ce7c8340f05c15d012f9de6b592811cc4b852dfdf43dca5ac86cd0986432",
+      "bytes": 165413,
+      "decoded_weights_exact": true,
+      "synthetic_logits_close": true,
+      "max_abs_logit_difference": 0.0,
+      "full_test_from_export_measured": false
+    },
+    "E3M2": {
+      "file": "exports\\epoch00100_E3M2.pt",
+      "sha256": "d21b231b27eabe4c6c1f742d501b18a59d00efb799cc5ebb9b4dfb61e86f33e9",
+      "bytes": 165413,
+      "decoded_weights_exact": true,
+      "synthetic_logits_close": true,
+      "max_abs_logit_difference": 0.0,
+      "full_test_from_export_measured": false
+    },
+    "E2M1": {
+      "file": "exports\\epoch00100_E2M1.pt",
+      "sha256": "9e11eb4576030179cf7cb23aafec87f2ed174c2680f9efa2ed80543efee29da3",
+      "bytes": 133221,
+      "decoded_weights_exact": true,
+      "synthetic_logits_close": true,
+      "max_abs_logit_difference": 0.0,
+      "full_test_from_export_measured": false
+    }
+  },
+  "source_and_package_unchanged": true,
+  "ended_at": "2026-11-16T20:55:31.032216+01:00",
+  "session_wall_seconds": 13064.242618700024
+}

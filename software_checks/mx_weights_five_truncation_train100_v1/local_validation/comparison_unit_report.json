@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "offline metadata tests and optional synthetic CPU evidence; no SVHN accuracy",
+  "temporary_output_root": "/tmp/mx_truncation100_comparison_f04v0e3c",
+  "unit_checks": {
+    "unique_complete_A_B_selection_without_mutation": true,
+    "reversed_arm_arguments_rejected": true,
+    "ambiguous_discovery_requires_explicit_selection": true,
+    "partial_and_missing_arms_rejected": true,
+    "changed_teacher_not_ignored": true,
+    "pilot_config_cannot_enter_hundred_epoch_comparison": true,
+    "synthetic_data_rejected_by_public_protocol_guard": true,
+    "actual_NPY_indices_coverage_order_and_digest_checked_without_NumPy": true,
+    "direct100_verified_and_direct5_reference_rejected_without_source_change": true,
+    "offline_comparison_imports_no_torch_NumPy_or_CUDA_runtime": true
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "scope": "exhaustive numerical encoding tests; no dataset or accuracy",
+  "device": "cuda:0",
+  "torch_version": "2.10.0+cu128",
+  "oracle": "independent bit-string slicing and exact Fraction decoding",
+  "tests": [
+    {
+      "source_format": "E4M3",
+      "target_format": "E2M3",
+      "scale_exponent_delta": 6,
+      "finite_source_codes": 254,
+      "valid_E8M0_scales": 255,
+      "code_scale_pairs": 64770,
+      "exact_oracle_codes_scales_values": "PASS",
+      "source_unchanged": true,
+      "signed_zero_and_padding": "PASS",
+      "packed_roundtrip": "PASS",
+      "finite_FP32_decodes_checked": 63826,
+      "valid_MX_pairs_outside_finite_FP32": 944,
+      "FP32_overflow_rejection": "PASS",
+      "clamp_and_zero_canonicalization_counts": "PASS"
+    },
+    {
+      "source_format": "E2M3",
+      "target_format": "E2M1",
+      "scale_exponent_delta": 0,
+      "finite_source_codes": 64,
+      "valid_E8M0_scales": 255,
+      "code_scale_pairs": 16320,
+      "exact_oracle_codes_scales_values": "PASS",
+      "source_unchanged": true,
+      "signed_zero_and_padding": "PASS",
+      "packed_roundtrip": "PASS",
+      "finite_FP32_decodes_checked": 16272,
+      "valid_MX_pairs_outside_finite_FP32": 48,
+      "FP32_overflow_rejection": "PASS",
+      "clamp_and_zero_canonicalization_counts": "PASS"
+    },
+    {
+      "source_format": "E5M2",
+      "target_format": "E3M2",
+      "scale_exponent_delta": 11,
+      "finite_source_codes": 248,
+      "valid_E8M0_scales": 255,
+      "code_scale_pairs": 63240,
+      "exact_oracle_codes_scales_values": "PASS",
+      "source_unchanged": true,
+      "signed_zero_and_padding": "PASS",
+      "packed_roundtrip": "PASS",
+      "finite_FP32_decodes_checked": 61632,
+      "valid_MX_pairs_outside_finite_FP32": 1608,
+      "FP32_overflow_rejection": "PASS",
+      "clamp_and_zero_canonicalization_counts": "PASS"
+    },
+    {
+      "source_format": "E4M3",
+      "target_format": "E3M2",
+      "scale_exponent_delta": 4,
+      "finite_source_codes": 254,
+      "valid_E8M0_scales": 255,
+      "code_scale_pairs": 64770,
+      "exact_oracle_codes_scales_values": "PASS",
+      "source_unchanged": true,
+      "signed_zero_and_padding": "PASS",
+      "packed_roundtrip": "PASS",
+      "finite_FP32_decodes_checked": 63954,
+      "valid_MX_pairs_outside_finite_FP32": 816,
+      "FP32_overflow_rejection": "PASS",
+      "clamp_and_zero_canonicalization_counts": "PASS"
+    },
+    {
+      "source_format": "E3M2",
+      "target_format": "E2M1",
+      "scale_exponent_delta": 2,
+      "finite_source_codes": 64,
+      "valid_E8M0_scales": 255,
+      "code_scale_pairs": 16320,
+      "exact_oracle_codes_scales_values": "PASS",
+      "source_unchanged": true,
+      "signed_zero_and_padding": "PASS",
+      "packed_roundtrip": "PASS",
+      "finite_FP32_decodes_checked": 16208,
+      "valid_MX_pairs_outside_finite_FP32": 112,
+      "FP32_overflow_rejection": "PASS",
+      "clamp_and_zero_canonicalization_counts": "PASS"
+    }
+  ],
+  "chain_checks": {
+    "E4M3_routes_exactly_equal": true,
+    "E4M3_equality_code_scale_pairs": 64770,
+    "all_three_chains": [
+      {
+        "route": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "code_scale_pairs": 64770,
+        "independent_sequential_oracle": "PASS"
+      },
+      {
+        "route": [
+          "E4M3",
+          "E3M2",
+          "E2M1"
+        ],
+        "code_scale_pairs": 64770,
+        "independent_sequential_oracle": "PASS"
+      },
+      {
+        "route": [
+          "E5M2",
+          "E3M2",
+          "E2M1"
+        ],
+        "code_scale_pairs": 63240,
+        "independent_sequential_oracle": "PASS"
+      }
+    ]
+  },
+  "mixed_blocks_padding_direct_identity": "PASS",
+  "malformed_inputs_rejected": 25,
+  "exhaustive_single_step_code_scale_pairs": 225420,
+  "scalar_mapping_rows": 884,
+  "elapsed_seconds": 10.74796409998089
+}

@@ -1,0 +1,11 @@
+RESULTATENMAP: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_train100_v1\20261116_171651_460243_check
+Afhankelijkheden: pip check geslaagd.
+Device: NVIDIA GeForce RTX 5070 Laptop GPU
+NUMERIEK PASS: bitconversies, schaalcorrecties en onafhankelijke referentie gecontroleerd.
+INTEGRATIE A PASS: oorspronkelijke masters, routes en één identity-STE met G(W)-afgeleide.
+TRAININGSSTAP A PASS: onafhankelijke referentie, distillatie, BN, Adam en vijf exports.
+INTEGRATIE B PASS: oorspronkelijke masters, routes en één identity-STE met G(W)-afgeleide.
+TRAININGSSTAP B PASS: onafhankelijke referentie, distillatie, BN, Adam en vijf exports.
+CHECK PASS: beide truncatieroutes, STE, vijf formaatverliezen en export gecontroleerd.
+Deze check gebruikt synthetische invoer; er is geen SVHN-accuracy gemeten.
+EINDSTATUS: PASS

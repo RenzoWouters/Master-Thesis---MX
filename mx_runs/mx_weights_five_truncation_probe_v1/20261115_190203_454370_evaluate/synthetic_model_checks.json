@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "variants_checked": 13,
+  "synthetic_examples_per_variant": 3,
+  "direct_logits_vs_original_max_abs_difference": {
+    "E4M3": 0.0,
+    "E5M2": 0.0,
+    "E2M3": 0.0,
+    "E3M2": 0.0,
+    "E2M1": 0.0
+  },
+  "E4_chain_max_abs_logit_difference": 0.0,
+  "all_models_and_BN_unchanged": true,
+  "target_BN_banks_checked": true,
+  "svhn_accuracy_measured": false
+}

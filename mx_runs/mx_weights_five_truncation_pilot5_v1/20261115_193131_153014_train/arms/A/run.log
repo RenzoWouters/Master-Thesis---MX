@@ -1,0 +1,252 @@
+RESULTATENMAP ARM A: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A
+ARM A: vijf truncatiebewuste epochs, volledig nieuwe initialisatie.
+Afhankelijkheden: pip check geslaagd.
+Device: NVIDIA GeForce RTX 5070 Laptop GPU
+DATA bestaand en correct: train_32x32.mat
+DATA bestaand en correct: test_32x32.mat
+DATA PASS: 73257 trainbeelden en 26032 testbeelden; geen extra-split.
+Per epoch: 573 optimizerupdates; vijf gewichtsmodi per minibatch.
+WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.pin_memory() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:48.)
+WAARSCHUWING (herhalingen worden geteld): The argument 'device' of Tensor.is_pinned() is deprecated. Please do not pass this argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Memory.cpp:33.)
+Epoch 1/5 train: minibatch 1/573; vijf formaten.
+Epoch 1/5 train: minibatch 20/573; vijf formaten.
+Epoch 1/5 train: minibatch 40/573; vijf formaten.
+Epoch 1/5 train: minibatch 60/573; vijf formaten.
+Epoch 1/5 train: minibatch 80/573; vijf formaten.
+Epoch 1/5 train: minibatch 100/573; vijf formaten.
+Epoch 1/5 train: minibatch 120/573; vijf formaten.
+Epoch 1/5 train: minibatch 140/573; vijf formaten.
+Epoch 1/5 train: minibatch 160/573; vijf formaten.
+Epoch 1/5 train: minibatch 180/573; vijf formaten.
+Epoch 1/5 train: minibatch 200/573; vijf formaten.
+Epoch 1/5 train: minibatch 220/573; vijf formaten.
+Epoch 1/5 train: minibatch 240/573; vijf formaten.
+Epoch 1/5 train: minibatch 260/573; vijf formaten.
+Epoch 1/5 train: minibatch 280/573; vijf formaten.
+Epoch 1/5 train: minibatch 300/573; vijf formaten.
+Epoch 1/5 train: minibatch 320/573; vijf formaten.
+Epoch 1/5 train: minibatch 340/573; vijf formaten.
+Epoch 1/5 train: minibatch 360/573; vijf formaten.
+Epoch 1/5 train: minibatch 380/573; vijf formaten.
+Epoch 1/5 train: minibatch 400/573; vijf formaten.
+Epoch 1/5 train: minibatch 420/573; vijf formaten.
+Epoch 1/5 train: minibatch 440/573; vijf formaten.
+Epoch 1/5 train: minibatch 460/573; vijf formaten.
+Epoch 1/5 train: minibatch 480/573; vijf formaten.
+Epoch 1/5 train: minibatch 500/573; vijf formaten.
+Epoch 1/5 train: minibatch 520/573; vijf formaten.
+Epoch 1/5 train: minibatch 540/573; vijf formaten.
+Epoch 1/5 train: minibatch 560/573; vijf formaten.
+Epoch 1/5 train: minibatch 573/573; vijf formaten.
+Epoch 1/5 test: minibatch 1/204; vijf formaten.
+Epoch 1/5 test: minibatch 20/204; vijf formaten.
+Epoch 1/5 test: minibatch 40/204; vijf formaten.
+Epoch 1/5 test: minibatch 60/204; vijf formaten.
+Epoch 1/5 test: minibatch 80/204; vijf formaten.
+Epoch 1/5 test: minibatch 100/204; vijf formaten.
+Epoch 1/5 test: minibatch 120/204; vijf formaten.
+Epoch 1/5 test: minibatch 140/204; vijf formaten.
+Epoch 1/5 test: minibatch 160/204; vijf formaten.
+Epoch 1/5 test: minibatch 180/204; vijf formaten.
+Epoch 1/5 test: minibatch 200/204; vijf formaten.
+Epoch 1/5 test: minibatch 204/204; vijf formaten.
+Epoch 1/5 E4M3: 22922/26032 = 88.053165%
+Epoch 1/5 E5M2: 22964/26032 = 88.214505%
+Epoch 1/5 E2M3: 22519/26032 = 86.505071%
+Epoch 1/5 E3M2: 22766/26032 = 87.453903%
+Epoch 1/5 E2M1: 22449/26032 = 86.236171%
+CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00001.pt
+Epoch 2/5 train: minibatch 1/573; vijf formaten.
+Epoch 2/5 train: minibatch 20/573; vijf formaten.
+Epoch 2/5 train: minibatch 40/573; vijf formaten.
+Epoch 2/5 train: minibatch 60/573; vijf formaten.
+Epoch 2/5 train: minibatch 80/573; vijf formaten.
+Epoch 2/5 train: minibatch 100/573; vijf formaten.
+Epoch 2/5 train: minibatch 120/573; vijf formaten.
+Epoch 2/5 train: minibatch 140/573; vijf formaten.
+Epoch 2/5 train: minibatch 160/573; vijf formaten.
+Epoch 2/5 train: minibatch 180/573; vijf formaten.
+Epoch 2/5 train: minibatch 200/573; vijf formaten.
+Epoch 2/5 train: minibatch 220/573; vijf formaten.
+Epoch 2/5 train: minibatch 240/573; vijf formaten.
+Epoch 2/5 train: minibatch 260/573; vijf formaten.
+Epoch 2/5 train: minibatch 280/573; vijf formaten.
+Epoch 2/5 train: minibatch 300/573; vijf formaten.
+Epoch 2/5 train: minibatch 320/573; vijf formaten.
+Epoch 2/5 train: minibatch 340/573; vijf formaten.
+Epoch 2/5 train: minibatch 360/573; vijf formaten.
+Epoch 2/5 train: minibatch 380/573; vijf formaten.
+Epoch 2/5 train: minibatch 400/573; vijf formaten.
+Epoch 2/5 train: minibatch 420/573; vijf formaten.
+Epoch 2/5 train: minibatch 440/573; vijf formaten.
+Epoch 2/5 train: minibatch 460/573; vijf formaten.
+Epoch 2/5 train: minibatch 480/573; vijf formaten.
+Epoch 2/5 train: minibatch 500/573; vijf formaten.
+Epoch 2/5 train: minibatch 520/573; vijf formaten.
+Epoch 2/5 train: minibatch 540/573; vijf formaten.
+Epoch 2/5 train: minibatch 560/573; vijf formaten.
+Epoch 2/5 train: minibatch 573/573; vijf formaten.
+Epoch 2/5 test: minibatch 1/204; vijf formaten.
+Epoch 2/5 test: minibatch 20/204; vijf formaten.
+Epoch 2/5 test: minibatch 40/204; vijf formaten.
+Epoch 2/5 test: minibatch 60/204; vijf formaten.
+Epoch 2/5 test: minibatch 80/204; vijf formaten.
+Epoch 2/5 test: minibatch 100/204; vijf formaten.
+Epoch 2/5 test: minibatch 120/204; vijf formaten.
+Epoch 2/5 test: minibatch 140/204; vijf formaten.
+Epoch 2/5 test: minibatch 160/204; vijf formaten.
+Epoch 2/5 test: minibatch 180/204; vijf formaten.
+Epoch 2/5 test: minibatch 200/204; vijf formaten.
+Epoch 2/5 test: minibatch 204/204; vijf formaten.
+Epoch 2/5 E4M3: 23580/26032 = 90.580824%
+Epoch 2/5 E5M2: 23596/26032 = 90.642286%
+Epoch 2/5 E2M3: 23140/26032 = 88.890596%
+Epoch 2/5 E3M2: 23500/26032 = 90.273510%
+Epoch 2/5 E2M1: 23025/26032 = 88.448832%
+CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00002.pt
+Epoch 3/5 train: minibatch 1/573; vijf formaten.
+Epoch 3/5 train: minibatch 20/573; vijf formaten.
+Epoch 3/5 train: minibatch 40/573; vijf formaten.
+Epoch 3/5 train: minibatch 60/573; vijf formaten.
+Epoch 3/5 train: minibatch 80/573; vijf formaten.
+Epoch 3/5 train: minibatch 100/573; vijf formaten.
+Epoch 3/5 train: minibatch 120/573; vijf formaten.
+Epoch 3/5 train: minibatch 140/573; vijf formaten.
+Epoch 3/5 train: minibatch 160/573; vijf formaten.
+Epoch 3/5 train: minibatch 180/573; vijf formaten.
+Epoch 3/5 train: minibatch 200/573; vijf formaten.
+Epoch 3/5 train: minibatch 220/573; vijf formaten.
+Epoch 3/5 train: minibatch 240/573; vijf formaten.
+Epoch 3/5 train: minibatch 260/573; vijf formaten.
+Epoch 3/5 train: minibatch 280/573; vijf formaten.
+Epoch 3/5 train: minibatch 300/573; vijf formaten.
+Epoch 3/5 train: minibatch 320/573; vijf formaten.
+Epoch 3/5 train: minibatch 340/573; vijf formaten.
+Epoch 3/5 train: minibatch 360/573; vijf formaten.
+Epoch 3/5 train: minibatch 380/573; vijf formaten.
+Epoch 3/5 train: minibatch 400/573; vijf formaten.
+Epoch 3/5 train: minibatch 420/573; vijf formaten.
+Epoch 3/5 train: minibatch 440/573; vijf formaten.
+Epoch 3/5 train: minibatch 460/573; vijf formaten.
+Epoch 3/5 train: minibatch 480/573; vijf formaten.
+Epoch 3/5 train: minibatch 500/573; vijf formaten.
+Epoch 3/5 train: minibatch 520/573; vijf formaten.
+Epoch 3/5 train: minibatch 540/573; vijf formaten.
+Epoch 3/5 train: minibatch 560/573; vijf formaten.
+Epoch 3/5 train: minibatch 573/573; vijf formaten.
+Epoch 3/5 test: minibatch 1/204; vijf formaten.
+Epoch 3/5 test: minibatch 20/204; vijf formaten.
+Epoch 3/5 test: minibatch 40/204; vijf formaten.
+Epoch 3/5 test: minibatch 60/204; vijf formaten.
+Epoch 3/5 test: minibatch 80/204; vijf formaten.
+Epoch 3/5 test: minibatch 100/204; vijf formaten.
+Epoch 3/5 test: minibatch 120/204; vijf formaten.
+Epoch 3/5 test: minibatch 140/204; vijf formaten.
+Epoch 3/5 test: minibatch 160/204; vijf formaten.
+Epoch 3/5 test: minibatch 180/204; vijf formaten.
+Epoch 3/5 test: minibatch 200/204; vijf formaten.
+Epoch 3/5 test: minibatch 204/204; vijf formaten.
+Epoch 3/5 E4M3: 23985/26032 = 92.136601%
+Epoch 3/5 E5M2: 24005/26032 = 92.213430%
+Epoch 3/5 E2M3: 23598/26032 = 90.649969%
+Epoch 3/5 E3M2: 23895/26032 = 91.790873%
+Epoch 3/5 E2M1: 23555/26032 = 90.484788%
+CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00003.pt
+Epoch 4/5 train: minibatch 1/573; vijf formaten.
+Epoch 4/5 train: minibatch 20/573; vijf formaten.
+Epoch 4/5 train: minibatch 40/573; vijf formaten.
+Epoch 4/5 train: minibatch 60/573; vijf formaten.
+Epoch 4/5 train: minibatch 80/573; vijf formaten.
+Epoch 4/5 train: minibatch 100/573; vijf formaten.
+Epoch 4/5 train: minibatch 120/573; vijf formaten.
+Epoch 4/5 train: minibatch 140/573; vijf formaten.
+Epoch 4/5 train: minibatch 160/573; vijf formaten.
+Epoch 4/5 train: minibatch 180/573; vijf formaten.
+Epoch 4/5 train: minibatch 200/573; vijf formaten.
+Epoch 4/5 train: minibatch 220/573; vijf formaten.
+Epoch 4/5 train: minibatch 240/573; vijf formaten.
+Epoch 4/5 train: minibatch 260/573; vijf formaten.
+Epoch 4/5 train: minibatch 280/573; vijf formaten.
+Epoch 4/5 train: minibatch 300/573; vijf formaten.
+Epoch 4/5 train: minibatch 320/573; vijf formaten.
+Epoch 4/5 train: minibatch 340/573; vijf formaten.
+Epoch 4/5 train: minibatch 360/573; vijf formaten.
+Epoch 4/5 train: minibatch 380/573; vijf formaten.
+Epoch 4/5 train: minibatch 400/573; vijf formaten.
+Epoch 4/5 train: minibatch 420/573; vijf formaten.
+Epoch 4/5 train: minibatch 440/573; vijf formaten.
+Epoch 4/5 train: minibatch 460/573; vijf formaten.
+Epoch 4/5 train: minibatch 480/573; vijf formaten.
+Epoch 4/5 train: minibatch 500/573; vijf formaten.
+Epoch 4/5 train: minibatch 520/573; vijf formaten.
+Epoch 4/5 train: minibatch 540/573; vijf formaten.
+Epoch 4/5 train: minibatch 560/573; vijf formaten.
+Epoch 4/5 train: minibatch 573/573; vijf formaten.
+Epoch 4/5 test: minibatch 1/204; vijf formaten.
+Epoch 4/5 test: minibatch 20/204; vijf formaten.
+Epoch 4/5 test: minibatch 40/204; vijf formaten.
+Epoch 4/5 test: minibatch 60/204; vijf formaten.
+Epoch 4/5 test: minibatch 80/204; vijf formaten.
+Epoch 4/5 test: minibatch 100/204; vijf formaten.
+Epoch 4/5 test: minibatch 120/204; vijf formaten.
+Epoch 4/5 test: minibatch 140/204; vijf formaten.
+Epoch 4/5 test: minibatch 160/204; vijf formaten.
+Epoch 4/5 test: minibatch 180/204; vijf formaten.
+Epoch 4/5 test: minibatch 200/204; vijf formaten.
+Epoch 4/5 test: minibatch 204/204; vijf formaten.
+Epoch 4/5 E4M3: 24117/26032 = 92.643669%
+Epoch 4/5 E5M2: 24111/26032 = 92.620621%
+Epoch 4/5 E2M3: 23679/26032 = 90.961125%
+Epoch 4/5 E3M2: 23986/26032 = 92.140443%
+Epoch 4/5 E2M1: 23696/26032 = 91.026429%
+CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00004.pt
+Epoch 5/5 train: minibatch 1/573; vijf formaten.
+Epoch 5/5 train: minibatch 20/573; vijf formaten.
+Epoch 5/5 train: minibatch 40/573; vijf formaten.
+Epoch 5/5 train: minibatch 60/573; vijf formaten.
+Epoch 5/5 train: minibatch 80/573; vijf formaten.
+Epoch 5/5 train: minibatch 100/573; vijf formaten.
+Epoch 5/5 train: minibatch 120/573; vijf formaten.
+Epoch 5/5 train: minibatch 140/573; vijf formaten.
+Epoch 5/5 train: minibatch 160/573; vijf formaten.
+Epoch 5/5 train: minibatch 180/573; vijf formaten.
+Epoch 5/5 train: minibatch 200/573; vijf formaten.
+Epoch 5/5 train: minibatch 220/573; vijf formaten.
+Epoch 5/5 train: minibatch 240/573; vijf formaten.
+Epoch 5/5 train: minibatch 260/573; vijf formaten.
+Epoch 5/5 train: minibatch 280/573; vijf formaten.
+Epoch 5/5 train: minibatch 300/573; vijf formaten.
+Epoch 5/5 train: minibatch 320/573; vijf formaten.
+Epoch 5/5 train: minibatch 340/573; vijf formaten.
+Epoch 5/5 train: minibatch 360/573; vijf formaten.
+Epoch 5/5 train: minibatch 380/573; vijf formaten.
+Epoch 5/5 train: minibatch 400/573; vijf formaten.
+Epoch 5/5 train: minibatch 420/573; vijf formaten.
+Epoch 5/5 train: minibatch 440/573; vijf formaten.
+Epoch 5/5 train: minibatch 460/573; vijf formaten.
+Epoch 5/5 train: minibatch 480/573; vijf formaten.
+Epoch 5/5 train: minibatch 500/573; vijf formaten.
+Epoch 5/5 train: minibatch 520/573; vijf formaten.
+Epoch 5/5 train: minibatch 540/573; vijf formaten.
+Epoch 5/5 train: minibatch 560/573; vijf formaten.
+Epoch 5/5 train: minibatch 573/573; vijf formaten.
+Epoch 5/5 test: minibatch 1/204; vijf formaten.
+Epoch 5/5 test: minibatch 20/204; vijf formaten.
+Epoch 5/5 test: minibatch 40/204; vijf formaten.
+Epoch 5/5 test: minibatch 60/204; vijf formaten.
+Epoch 5/5 test: minibatch 80/204; vijf formaten.
+Epoch 5/5 test: minibatch 100/204; vijf formaten.
+Epoch 5/5 test: minibatch 120/204; vijf formaten.
+Epoch 5/5 test: minibatch 140/204; vijf formaten.
+Epoch 5/5 test: minibatch 160/204; vijf formaten.
+Epoch 5/5 test: minibatch 180/204; vijf formaten.
+Epoch 5/5 test: minibatch 200/204; vijf formaten.
+Epoch 5/5 test: minibatch 204/204; vijf formaten.
+Epoch 5/5 E4M3: 24243/26032 = 93.127689%
+Epoch 5/5 E5M2: 24234/26032 = 93.093116%
+Epoch 5/5 E2M3: 23821/26032 = 91.506607%
+Epoch 5/5 E3M2: 24141/26032 = 92.735864%
+Epoch 5/5 E2M1: 23753/26032 = 91.245390%
+CHECKPOINT: C:\Users\renzo\master-thesis-mx\mx_runs\mx_weights_five_truncation_pilot5_v1\20261115_193131_153014_train\arms\A\checkpoints\epoch_00005.pt
+EXPORT PASS: vijf afzonderlijke compacte modellen; gewichten exact gecontroleerd en synthetische logits vergeleken.
+EINDSTATUS ARM A: PASS

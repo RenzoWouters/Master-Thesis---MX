@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "independent recount of synthetic five-epoch runner evidence; not SVHN accuracy",
+  "arms": {
+    "A": {
+      "epochs": 5,
+      "metric_rows": 50,
+      "test_predictions_recounted": 75,
+      "epoch_artifacts_verified": 40,
+      "synthetic_test_examples": 3
+    },
+    "B": {
+      "epochs": 5,
+      "metric_rows": 50,
+      "test_predictions_recounted": 75,
+      "epoch_artifacts_verified": 40,
+      "synthetic_test_examples": 3
+    }
+  },
+  "audit_notes": [
+    "The first recount attempt used a hardcoded test size from an older fixture and failed before writing results. This audit reads the actual saved fixture config. No experiment file was changed."
+  ]
+}

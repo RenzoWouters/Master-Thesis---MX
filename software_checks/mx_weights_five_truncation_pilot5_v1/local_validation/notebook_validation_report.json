@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "synthetic notebook fixtures; no new SVHN training/accuracy measured",
+  "checks": {
+    "complete_pair_and_exact_percentage_point_differences": true,
+    "separate_format_panels_same_round_markers_and_percentage_annotations": true,
+    "new_analysis_directory_exports_without_raw_overwrite": true,
+    "failed_partial_run_kept_available_points_without_fabricated_endpoint": true,
+    "check_without_training_results_opens": true,
+    "parent_failure_blocks_primary_endpoint_despite_complete_metrics": true,
+    "failed_pairing_check_blocks_primary_endpoint": true,
+    "inconsistent_accuracy_rejected": true,
+    "reference_hash_change_rejected": true,
+    "raw_historical_reference_unchanged": true,
+    "package_notebook_compiles_and_contains_no_executed_results": true
+  }
+}

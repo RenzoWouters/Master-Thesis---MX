@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "offline metadata tests and optional synthetic CPU evidence; no SVHN accuracy",
+  "temporary_output_root": "/tmp/mx_truncation100_comparison_r3sdnn8k",
+  "unit_checks": {
+    "unique_complete_A_B_selection_without_mutation": true,
+    "reversed_arm_arguments_rejected": true,
+    "ambiguous_discovery_requires_explicit_selection": true,
+    "partial_and_missing_arms_rejected": true,
+    "changed_teacher_not_ignored": true,
+    "pilot_config_cannot_enter_hundred_epoch_comparison": true,
+    "synthetic_data_rejected_by_public_protocol_guard": true,
+    "actual_NPY_indices_coverage_order_and_digest_checked_without_NumPy": true,
+    "saved_or_removed_result_notebook_tolerated_with_recorded_hashes_but_changed_metrics_rejected": true,
+    "direct100_verified_and_direct5_reference_rejected_without_source_change": true,
+    "offline_comparison_imports_no_torch_NumPy_or_CUDA_runtime": true
+  },
+  "actual_fixture_checks": {
+    "actual_two_hundred_epoch_synthetic_histories_pass_all_pair_checks": true,
+    "four_hundred_actual_order_files_and_all_epoch_artifacts_checked": true,
+    "synthetic_scores_never_compared_with_real_SVHN_reference": true,
+    "compact_copy_keeps_predictions_orders_final_checkpoints_and_ten_exports": true,
+    "exact_omission_hashes_recorded_without_nested_ZIPs": true,
+    "all_original_source_file_bytes_unchanged": true,
+    "actual_synthetic_fixtures_rejected_by_public_selection": true,
+    "pair_checks": {
+      "arm_labels_correct": true,
+      "both_arms_completed": true,
+      "same_initialization_state": true,
+      "same_initial_rng": true,
+      "same_protocol_except_E3M2_route": true,
+      "same_environment": true,
+      "same_execution_settings": true,
+      "same_dataset": true,
+      "same_transforms": true,
+      "same_source": true,
+      "expected_routes": true,
+      "same_package": true,
+      "expected_training_protocol": true,
+      "full_epoch_evidence_verified": true,
+      "metric_history_agreement": true,
+      "expected_training_counts_lr_schedule": true,
+      "same_train_test_orders": true,
+      "same_epoch_rng_states": true
+    },
+    "compact_file_counts": {
+      "A": 639,
+      "B": 639
+    }
+  }
+}

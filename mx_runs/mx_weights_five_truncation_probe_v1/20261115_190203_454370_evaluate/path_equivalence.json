@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "first_variant": "chain_E4M3_E2M3_E2M1",
+  "second_variant": "chain_E4M3_E3M2_E2M1",
+  "scope": "Both complete E4M3 chains are generated independently; all six layers compared.",
+  "both_variants_evaluated_separately": true,
+  "layers": [
+    {
+      "layer": "layers.3",
+      "codes_equal": true,
+      "scales_equal": true,
+      "decoded_weights_equal": true
+    },
+    {
+      "layer": "layers.6",
+      "codes_equal": true,
+      "scales_equal": true,
+      "decoded_weights_equal": true
+    },
+    {
+      "layer": "layers.10",
+      "codes_equal": true,
+      "scales_equal": true,
+      "decoded_weights_equal": true
+    },
+    {
+      "layer": "layers.13",
+      "codes_equal": true,
+      "scales_equal": true,
+      "decoded_weights_equal": true
+    },
+    {
+      "layer": "layers.16",
+      "codes_equal": true,
+      "scales_equal": true,
+      "decoded_weights_equal": true
+    },
+    {
+      "layer": "layers.20",
+      "codes_equal": true,
+      "scales_equal": true,
+      "decoded_weights_equal": true
+    }
+  ],
+  "independent_research_replications": false
+}

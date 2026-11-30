@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "n": 26032,
+  "batches": 204,
+  "variant_count": 13,
+  "coverage_complete_once_in_original_order": true,
+  "direct_reference_check": {
+    "status": "PASS",
+    "strict_per_image_check": true,
+    "formats": {
+      "E4M3": {
+        "status": "PASS",
+        "prediction_mismatches": 0,
+        "new_correct1": 24593,
+        "historical_correct1": 24593,
+        "example_mismatch_indices": []
+      },
+      "E5M2": {
+        "status": "PASS",
+        "prediction_mismatches": 0,
+        "new_correct1": 24572,
+        "historical_correct1": 24572,
+        "example_mismatch_indices": []
+      },
+      "E2M3": {
+        "status": "PASS",
+        "prediction_mismatches": 0,
+        "new_correct1": 24628,
+        "historical_correct1": 24628,
+        "example_mismatch_indices": []
+      },
+      "E3M2": {
+        "status": "PASS",
+        "prediction_mismatches": 0,
+        "new_correct1": 24596,
+        "historical_correct1": 24596,
+        "example_mismatch_indices": []
+      },
+      "E2M1": {
+        "status": "PASS",
+        "prediction_mismatches": 0,
+        "new_correct1": 24628,
+        "historical_correct1": 24628,
+        "example_mismatch_indices": []
+      }
+    },
+    "reference_epoch": 100,
+    "scope": "Original epoch100 test predictions"
+  },
+  "chain_equality_check": {
+    "status": "PASS",
+    "variants": [
+      "chain_E4M3_E2M3_E2M1",
+      "chain_E4M3_E3M2_E2M1"
+    ],
+    "separate_forward_passes": true,
+    "predictions_exact": true,
+    "logits_close": true,
+    "logit_atol": 1e-06,
+    "logit_rtol": 1e-05,
+    "max_abs_logit_difference": 0.0
+  },
+  "frozen_model_check": {
+    "status": "PASS",
+    "all_parameters_and_buffers_unchanged": true,
+    "before": {
+      "direct_E4M3": "9caf9792fb0bca0c82de96e2703c5cf8f10e83f4552f31a784a68ac26f511db2",
+      "direct_E5M2": "41e8b88a2534e2e32121ef9a24fce26c02d163716b5d82d4310a04b1a0add77c",
+      "direct_E2M3": "f709aaa757510e0c8931d888ae901afee6fbe77faae29f1e201ae37ecfb8a499",
+      "direct_E3M2": "8e19afcac58d120d39651adc41ece1cf7bcf1613128cbbd96e0ad3282e37722b",
+      "direct_E2M1": "d9142727b56afe29b45657e4954511fd76b8ed5c56958ab0c9f5d21814e8a897",
+      "single_E4M3_E2M3": "10bf74c817084ee98fd75b9336e3da574d7e4f0084f1a8213f6fd7c14de62bff",
+      "single_E2M3_E2M1": "9b231836fd1738392f18d7ca25109d8270619de86b8e846e7c6a38de1d775d4f",
+      "single_E5M2_E3M2": "d45364d1a2d2f036ec052195146e0427127402517a1705a9cc57e3665dc12f6e",
+      "single_E4M3_E3M2": "68018c36e281bb225b962099881e30af33c6e0fbbaa54e8662c70cbf38a401a9",
+      "single_E3M2_E2M1": "cff71f694ae2c9ccc1b22db206d95ee4784732daf0a8745adcefbc7a0ed694bb",
+      "chain_E4M3_E2M3_E2M1": "097f7e405fff7ac85940d4f97561365e8e52caa3f5bd5c36972702e92ac6dc0b",
+      "chain_E4M3_E3M2_E2M1": "097f7e405fff7ac85940d4f97561365e8e52caa3f5bd5c36972702e92ac6dc0b",
+      "chain_E5M2_E3M2_E2M1": "acf5acdd84b7003cde63da82053c541daf87fc2fe584647755a7c0a9280b67b2"
+    },
+    "after": {
+      "direct_E4M3": "9caf9792fb0bca0c82de96e2703c5cf8f10e83f4552f31a784a68ac26f511db2",
+      "direct_E5M2": "41e8b88a2534e2e32121ef9a24fce26c02d163716b5d82d4310a04b1a0add77c",
+      "direct_E2M3": "f709aaa757510e0c8931d888ae901afee6fbe77faae29f1e201ae37ecfb8a499",
+      "direct_E3M2": "8e19afcac58d120d39651adc41ece1cf7bcf1613128cbbd96e0ad3282e37722b",
+      "direct_E2M1": "d9142727b56afe29b45657e4954511fd76b8ed5c56958ab0c9f5d21814e8a897",
+      "single_E4M3_E2M3": "10bf74c817084ee98fd75b9336e3da574d7e4f0084f1a8213f6fd7c14de62bff",
+      "single_E2M3_E2M1": "9b231836fd1738392f18d7ca25109d8270619de86b8e846e7c6a38de1d775d4f",
+      "single_E5M2_E3M2": "d45364d1a2d2f036ec052195146e0427127402517a1705a9cc57e3665dc12f6e",
+      "single_E4M3_E3M2": "68018c36e281bb225b962099881e30af33c6e0fbbaa54e8662c70cbf38a401a9",
+      "single_E3M2_E2M1": "cff71f694ae2c9ccc1b22db206d95ee4784732daf0a8745adcefbc7a0ed694bb",
+      "chain_E4M3_E2M3_E2M1": "097f7e405fff7ac85940d4f97561365e8e52caa3f5bd5c36972702e92ac6dc0b",
+      "chain_E4M3_E3M2_E2M1": "097f7e405fff7ac85940d4f97561365e8e52caa3f5bd5c36972702e92ac6dc0b",
+      "chain_E5M2_E3M2_E2M1": "acf5acdd84b7003cde63da82053c541daf87fc2fe584647755a7c0a9280b67b2"
+    },
+    "optimizer_created": false,
+    "backward_called": false,
+    "bn_recalibrated": false
+  }
+}
