@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "experiment_id": "resnet18_tinyimagenet_mx3_bn_epoch100_v1",
+  "kind": "run",
+  "status": "completed",
+  "started_utc": "2026-12-07T18:16:03+00:00",
+  "epochs": [
+    100
+  ],
+  "precisions": [
+    "E4M3",
+    "E2M3",
+    "E2M1"
+  ],
+  "completed_variants": [
+    {
+      "epoch": 100,
+      "variant": "E4M3_saved"
+    },
+    {
+      "epoch": 100,
+      "variant": "E2M3_saved"
+    },
+    {
+      "epoch": 100,
+      "variant": "E2M1_saved"
+    },
+    {
+      "epoch": 100,
+      "variant": "E4M3_calibrated"
+    },
+    {
+      "epoch": 100,
+      "variant": "E2M3_calibrated"
+    },
+    {
+      "epoch": 100,
+      "variant": "E2M1_calibrated"
+    }
+  ],
+  "gradient_updates": 0,
+  "config": {
+    "batch_size": 32,
+    "calibration_per_class": 50,
+    "calibration_seed": 20261009,
+    "calibration_examples": 10000,
+    "validation_examples": 10000,
+    "calibration_augment": false,
+    "calibration_split": "train",
+    "calibration_method": "reset_running_stats_sample_weighted_batch_moments",
+    "anchor_tolerance_correct": 5,
+    "workers": 2,
+    "cpu_threads": 4,
+    "amp": false,
+    "tf32": false,
+    "cudnn_benchmark": true,
+    "deterministic_algorithms": false,
+    "fp32_reevaluated": false,
+    "quantization_intervention": false
+  },
+  "scope": "post-hoc BN comparison on the predetermined final epoch 100; no optimizer or parameter updates",
+  "package_integrity": {
+    "package_manifest_sha256": "97ed7ba1e798de18e37122b35917f3d74a7ed0b5ebbac0255f685f94fbc94202",
+    "package_files_verified": 40,
+    "original_source_files_verified": 15
+  },
+  "historical_fp32_reference": {
+    "epoch": 100,
+    "precision": "FP32",
+    "accuracy_pct": 59.64,
+    "ce_loss": 3.043724528121948,
+    "num_examples": 10000,
+    "training_id": "20261202-133918_run",
+    "checkpoint_sha256": "f068df45b2507c916294c0f1b7a330f3929417352fbd7fd9cea72fa51cb59ace",
+    "source": "original train100 metrics.csv; not reevaluated in this diagnosis",
+    "policy": "G(W) without MX with isolated BN calibration",
+    "reevaluated": false,
+    "feedback_sha256": "09d16bb79984a42cadba898e54459f0d52db226b32a90ebd924f6af683ec6310"
+  },
+  "device": "cuda:0",
+  "environment": {
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "numpy": "2.5.2",
+    "cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "device": "cuda:0",
+    "float32_matmul_precision": "highest",
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": false,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "torch_num_threads": 4,
+    "deterministic_algorithms": false,
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "gpu_total_memory_mib": 8150.5625,
+    "gpu_compute_capability": [
+      12,
+      0
+    ]
+  },
+  "source_signatures": [
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00100.pt",
+      "sha256": "f068df45b2507c916294c0f1b7a330f3929417352fbd7fd9cea72fa51cb59ace",
+      "sidecar_hex": "663036386466343562323530376339313632393463306631623761333330663339323934313733353266626437666439636561373266613531636235396163650d0a"
+    }
+  ],
+  "source_checkpoints": [
+    {
+      "epoch": 100,
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00100.pt",
+      "sha256": "f068df45b2507c916294c0f1b7a330f3929417352fbd7fd9cea72fa51cb59ace",
+      "training_id": "20261202-133918_run",
+      "model_state_sha256": "b87b0bdff61e3250f3ca038c3857f37e92f63382133aae503dbf062c3fcdd4dd",
+      "source_runtime": {
+        "workers": 2,
+        "device_type": "cuda",
+        "cpu_threads": 4,
+        "torch": "2.10.0+cu128",
+        "torchvision": "0.25.0+cu128",
+        "cuda_runtime": "12.8",
+        "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+      }
+    }
+  ],
+  "training_id": "20261202-133918_run",
+  "dataset_index_matches_training": true,
+  "calibration_matches_original_fp32_selection": true,
+  "calibration_validation_disjoint": true,
+  "calibration_manifest_digest": "0c4f02965062c224159c7c74f2e8ecaec49671ead3a20da2edd041539a03189c",
+  "source_model_state_unchanged": true,
+  "metrics": [
+    {
+      "epoch": 100,
+      "precision": "E4M3",
+      "variant": "E4M3_saved",
+      "weight_mode": "e4m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5881,
+      "accuracy_pct": 58.81,
+      "ce_loss": 3.2196198333740234,
+      "classes_predicted": 200,
+      "dominant_class_id": 179,
+      "dominant_share_pct": 0.84,
+      "mean_top1_probability": 0.8662546287536621,
+      "max_abs_logit": 73.9874496459961,
+      "eval_seconds": 37.59053189994302
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M3",
+      "variant": "E2M3_saved",
+      "weight_mode": "e2m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5619,
+      "accuracy_pct": 56.19,
+      "ce_loss": 3.1019629043579102,
+      "classes_predicted": 200,
+      "dominant_class_id": 189,
+      "dominant_share_pct": 1.04,
+      "mean_top1_probability": 0.837460834312439,
+      "max_abs_logit": 63.79362106323242,
+      "eval_seconds": 34.66364090004936
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M1",
+      "variant": "E2M1_saved",
+      "weight_mode": "e2m1",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5559,
+      "accuracy_pct": 55.59,
+      "ce_loss": 3.0013634643554687,
+      "classes_predicted": 200,
+      "dominant_class_id": 137,
+      "dominant_share_pct": 1.18,
+      "mean_top1_probability": 0.8247242218017579,
+      "max_abs_logit": 57.7468147277832,
+      "eval_seconds": 35.15125320001971
+    },
+    {
+      "epoch": 100,
+      "precision": "E4M3",
+      "variant": "E4M3_calibrated",
+      "weight_mode": "e4m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5985,
+      "accuracy_pct": 59.85,
+      "ce_loss": 3.0420033340454102,
+      "classes_predicted": 200,
+      "dominant_class_id": 25,
+      "dominant_share_pct": 0.74,
+      "mean_top1_probability": 0.8624912313461304,
+      "max_abs_logit": 72.0766830444336,
+      "eval_seconds": 33.87395389995072
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M3",
+      "variant": "E2M3_calibrated",
+      "weight_mode": "e2m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5853,
+      "accuracy_pct": 58.53,
+      "ce_loss": 2.7344822780609133,
+      "classes_predicted": 200,
+      "dominant_class_id": 28,
+      "dominant_share_pct": 0.8,
+      "mean_top1_probability": 0.8308571096420289,
+      "max_abs_logit": 59.56171417236328,
+      "eval_seconds": 35.48646139993798
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M1",
+      "variant": "E2M1_calibrated",
+      "weight_mode": "e2m1",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5868,
+      "accuracy_pct": 58.68,
+      "ce_loss": 2.5858425910949707,
+      "classes_predicted": 200,
+      "dominant_class_id": 25,
+      "dominant_share_pct": 0.77,
+      "mean_top1_probability": 0.8190877902984619,
+      "max_abs_logit": 55.04684066772461,
+      "eval_seconds": 35.43646269990131
+    }
+  ],
+  "anchors": [
+    {
+      "epoch": 100,
+      "precision": "E4M3",
+      "expected_accuracy_pct": 58.81,
+      "measured_accuracy_pct": 58.81,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M3",
+      "expected_accuracy_pct": 56.19,
+      "measured_accuracy_pct": 56.19,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M1",
+      "expected_accuracy_pct": 55.59,
+      "measured_accuracy_pct": 55.59,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    }
+  ],
+  "completed_evaluations": 6,
+  "all_evaluations_state_unchanged": true,
+  "source_file_checks": [
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00100.pt",
+      "unchanged": true
+    }
+  ],
+  "source_files_unchanged": true,
+  "finished_utc": "2026-12-07T18:21:47+00:00",
+  "elapsed_seconds": 343.24251669994555
+}

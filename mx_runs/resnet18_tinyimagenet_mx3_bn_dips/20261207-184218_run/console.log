@@ -1,0 +1,168 @@
+18:42:20 Proef run; device cuda:0; resultaatmap C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_bn_dips\20261207-184218_run
+18:42:21 Bron gecontroleerd: epoch 96 — C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261207-161916_resume\checkpoints\epoch_00096.pt
+18:42:22 Bron gecontroleerd: epoch 97 — C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261207-161916_resume\checkpoints\epoch_00097.pt
+18:42:23 Bron gecontroleerd: epoch 98 — C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261207-161916_resume\checkpoints\epoch_00098.pt
+18:42:33 Dataset gecontroleerd; 10.000 vaste trainingsbeelden voor kalibratie, 10.000 validatiebeelden.
+18:42:34 Start epoch 96 / E4M3_saved (1/18).
+18:42:39 E4M3_saved: 32/10000 validatiebeelden.
+18:42:48 E4M3_saved: 3200/10000 validatiebeelden.
+18:42:58 E4M3_saved: 6400/10000 validatiebeelden.
+18:43:08 E4M3_saved: 9600/10000 validatiebeelden.
+18:43:09 E4M3_saved: 10000/10000 validatiebeelden.
+18:43:10 Epoch 96 / E4M3_saved: 59.15%; CE 3.26658; 200 klassen voorspeld.
+18:43:10 Start epoch 96 / E2M3_saved (2/18).
+18:43:14 E2M3_saved: 32/10000 validatiebeelden.
+18:43:24 E2M3_saved: 3200/10000 validatiebeelden.
+18:43:34 E2M3_saved: 6400/10000 validatiebeelden.
+18:43:44 E2M3_saved: 9600/10000 validatiebeelden.
+18:43:46 E2M3_saved: 10000/10000 validatiebeelden.
+18:43:46 Epoch 96 / E2M3_saved: 55.91%; CE 2.97984; 200 klassen voorspeld.
+18:43:46 Start epoch 96 / E2M1_saved (3/18).
+18:43:50 E2M1_saved: 32/10000 validatiebeelden.
+18:44:00 E2M1_saved: 3200/10000 validatiebeelden.
+18:44:10 E2M1_saved: 6400/10000 validatiebeelden.
+18:44:20 E2M1_saved: 9600/10000 validatiebeelden.
+18:44:22 E2M1_saved: 10000/10000 validatiebeelden.
+18:44:22 Epoch 96 / E2M1_saved: 55.58%; CE 2.84616; 200 klassen voorspeld.
+18:44:23 Start epoch 97 / E4M3_saved (4/18).
+18:44:27 E4M3_saved: 32/10000 validatiebeelden.
+18:44:37 E4M3_saved: 3200/10000 validatiebeelden.
+18:44:46 E4M3_saved: 6400/10000 validatiebeelden.
+18:44:56 E4M3_saved: 9600/10000 validatiebeelden.
+18:44:57 E4M3_saved: 10000/10000 validatiebeelden.
+18:44:57 Epoch 97 / E4M3_saved: 56.62%; CE 3.37158; 200 klassen voorspeld.
+18:44:58 Start epoch 97 / E2M3_saved (5/18).
+18:45:01 E2M3_saved: 32/10000 validatiebeelden.
+18:45:10 E2M3_saved: 3200/10000 validatiebeelden.
+18:45:19 E2M3_saved: 6400/10000 validatiebeelden.
+18:45:29 E2M3_saved: 9600/10000 validatiebeelden.
+18:45:31 E2M3_saved: 10000/10000 validatiebeelden.
+18:45:31 Epoch 97 / E2M3_saved: 48.54%; CE 3.61781; 200 klassen voorspeld.
+18:45:31 Start epoch 97 / E2M1_saved (6/18).
+18:45:35 E2M1_saved: 32/10000 validatiebeelden.
+18:45:45 E2M1_saved: 3200/10000 validatiebeelden.
+18:45:55 E2M1_saved: 6400/10000 validatiebeelden.
+18:46:05 E2M1_saved: 9600/10000 validatiebeelden.
+18:46:06 E2M1_saved: 10000/10000 validatiebeelden.
+18:46:07 Epoch 97 / E2M1_saved: 46.79%; CE 3.57021; 200 klassen voorspeld.
+18:46:08 Start epoch 98 / E4M3_saved (7/18).
+18:46:12 E4M3_saved: 32/10000 validatiebeelden.
+18:46:21 E4M3_saved: 3200/10000 validatiebeelden.
+18:46:31 E4M3_saved: 6400/10000 validatiebeelden.
+18:46:41 E4M3_saved: 9600/10000 validatiebeelden.
+18:46:42 E4M3_saved: 10000/10000 validatiebeelden.
+18:46:43 Epoch 98 / E4M3_saved: 59.15%; CE 3.25703; 200 klassen voorspeld.
+18:46:43 Start epoch 98 / E2M3_saved (8/18).
+18:46:46 E2M3_saved: 32/10000 validatiebeelden.
+18:46:57 E2M3_saved: 3200/10000 validatiebeelden.
+18:47:07 E2M3_saved: 6400/10000 validatiebeelden.
+18:47:16 E2M3_saved: 9600/10000 validatiebeelden.
+18:47:17 E2M3_saved: 10000/10000 validatiebeelden.
+18:47:18 Epoch 98 / E2M3_saved: 55.54%; CE 3.09376; 200 klassen voorspeld.
+18:47:18 Start epoch 98 / E2M1_saved (9/18).
+18:47:22 E2M1_saved: 32/10000 validatiebeelden.
+18:47:31 E2M1_saved: 3200/10000 validatiebeelden.
+18:47:42 E2M1_saved: 6400/10000 validatiebeelden.
+18:47:52 E2M1_saved: 9600/10000 validatiebeelden.
+18:47:53 E2M1_saved: 10000/10000 validatiebeelden.
+18:47:54 Epoch 98 / E2M1_saved: 55.35%; CE 2.92776; 200 klassen voorspeld.
+18:47:54 Alle negen oorspronkelijke accuracies gereproduceerd; start diagnostische BN-kalibratie.
+18:47:55 Start epoch 96 / E4M3_calibrated (10/18).
+18:47:59 E4M3 BN-kalibratie: 32/10000 trainingsbeelden.
+18:48:09 E4M3 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:48:19 E4M3 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:48:29 E4M3 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:48:34 E4M3_calibrated: 32/10000 validatiebeelden.
+18:48:44 E4M3_calibrated: 3200/10000 validatiebeelden.
+18:48:54 E4M3_calibrated: 6400/10000 validatiebeelden.
+18:49:04 E4M3_calibrated: 9600/10000 validatiebeelden.
+18:49:05 E4M3_calibrated: 10000/10000 validatiebeelden.
+18:49:06 Epoch 96 / E4M3_calibrated: 59.75%; CE 3.01701; 200 klassen voorspeld.
+18:49:06 Start epoch 96 / E2M3_calibrated (11/18).
+18:49:10 E2M3 BN-kalibratie: 32/10000 trainingsbeelden.
+18:49:20 E2M3 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:49:30 E2M3 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:49:41 E2M3 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:49:46 E2M3_calibrated: 32/10000 validatiebeelden.
+18:49:57 E2M3_calibrated: 3200/10000 validatiebeelden.
+18:50:07 E2M3_calibrated: 6400/10000 validatiebeelden.
+18:50:17 E2M3_calibrated: 9600/10000 validatiebeelden.
+18:50:18 E2M3_calibrated: 10000/10000 validatiebeelden.
+18:50:19 Epoch 96 / E2M3_calibrated: 58.39%; CE 2.69498; 200 klassen voorspeld.
+18:50:19 Start epoch 96 / E2M1_calibrated (12/18).
+18:50:23 E2M1 BN-kalibratie: 32/10000 trainingsbeelden.
+18:50:33 E2M1 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:50:43 E2M1 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:50:54 E2M1 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:50:59 E2M1_calibrated: 32/10000 validatiebeelden.
+18:51:10 E2M1_calibrated: 3200/10000 validatiebeelden.
+18:51:20 E2M1_calibrated: 6400/10000 validatiebeelden.
+18:51:30 E2M1_calibrated: 9600/10000 validatiebeelden.
+18:51:31 E2M1_calibrated: 10000/10000 validatiebeelden.
+18:51:32 Epoch 96 / E2M1_calibrated: 58.80%; CE 2.55134; 200 klassen voorspeld.
+18:51:33 Start epoch 97 / E4M3_calibrated (13/18).
+18:51:37 E4M3 BN-kalibratie: 32/10000 trainingsbeelden.
+18:51:47 E4M3 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:51:57 E4M3 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:52:06 E4M3 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:52:12 E4M3_calibrated: 32/10000 validatiebeelden.
+18:52:22 E4M3_calibrated: 3200/10000 validatiebeelden.
+18:52:32 E4M3_calibrated: 6400/10000 validatiebeelden.
+18:52:42 E4M3_calibrated: 9600/10000 validatiebeelden.
+18:52:43 E4M3_calibrated: 10000/10000 validatiebeelden.
+18:52:44 Epoch 97 / E4M3_calibrated: 59.88%; CE 3.02952; 200 klassen voorspeld.
+18:52:44 Start epoch 97 / E2M3_calibrated (14/18).
+18:52:48 E2M3 BN-kalibratie: 32/10000 trainingsbeelden.
+18:52:58 E2M3 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:53:08 E2M3 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:53:18 E2M3 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:53:24 E2M3_calibrated: 32/10000 validatiebeelden.
+18:53:34 E2M3_calibrated: 3200/10000 validatiebeelden.
+18:53:44 E2M3_calibrated: 6400/10000 validatiebeelden.
+18:53:54 E2M3_calibrated: 9600/10000 validatiebeelden.
+18:53:55 E2M3_calibrated: 10000/10000 validatiebeelden.
+18:53:56 Epoch 97 / E2M3_calibrated: 58.65%; CE 2.70182; 200 klassen voorspeld.
+18:53:56 Start epoch 97 / E2M1_calibrated (15/18).
+18:54:00 E2M1 BN-kalibratie: 32/10000 trainingsbeelden.
+18:54:10 E2M1 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:54:20 E2M1 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:54:31 E2M1 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:54:36 E2M1_calibrated: 32/10000 validatiebeelden.
+18:54:46 E2M1_calibrated: 3200/10000 validatiebeelden.
+18:54:56 E2M1_calibrated: 6400/10000 validatiebeelden.
+18:55:07 E2M1_calibrated: 9600/10000 validatiebeelden.
+18:55:08 E2M1_calibrated: 10000/10000 validatiebeelden.
+18:55:09 Epoch 97 / E2M1_calibrated: 58.75%; CE 2.56252; 200 klassen voorspeld.
+18:55:10 Start epoch 98 / E4M3_calibrated (16/18).
+18:55:14 E4M3 BN-kalibratie: 32/10000 trainingsbeelden.
+18:55:24 E4M3 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:55:34 E4M3 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:55:44 E4M3 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:55:49 E4M3_calibrated: 32/10000 validatiebeelden.
+18:55:58 E4M3_calibrated: 3200/10000 validatiebeelden.
+18:56:08 E4M3_calibrated: 6400/10000 validatiebeelden.
+18:56:18 E4M3_calibrated: 9600/10000 validatiebeelden.
+18:56:19 E4M3_calibrated: 10000/10000 validatiebeelden.
+18:56:20 Epoch 98 / E4M3_calibrated: 59.72%; CE 3.01740; 200 klassen voorspeld.
+18:56:20 Start epoch 98 / E2M3_calibrated (17/18).
+18:56:24 E2M3 BN-kalibratie: 32/10000 trainingsbeelden.
+18:56:34 E2M3 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:56:45 E2M3 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:56:55 E2M3 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:57:00 E2M3_calibrated: 32/10000 validatiebeelden.
+18:57:10 E2M3_calibrated: 3200/10000 validatiebeelden.
+18:57:21 E2M3_calibrated: 6400/10000 validatiebeelden.
+18:57:31 E2M3_calibrated: 9600/10000 validatiebeelden.
+18:57:32 E2M3_calibrated: 10000/10000 validatiebeelden.
+18:57:33 Epoch 98 / E2M3_calibrated: 58.56%; CE 2.70283; 200 klassen voorspeld.
+18:57:33 Start epoch 98 / E2M1_calibrated (18/18).
+18:57:36 E2M1 BN-kalibratie: 32/10000 trainingsbeelden.
+18:57:47 E2M1 BN-kalibratie: 3200/10000 trainingsbeelden.
+18:57:57 E2M1 BN-kalibratie: 6400/10000 trainingsbeelden.
+18:58:07 E2M1 BN-kalibratie: 9600/10000 trainingsbeelden.
+18:58:12 E2M1_calibrated: 32/10000 validatiebeelden.
+18:58:22 E2M1_calibrated: 3200/10000 validatiebeelden.
+18:58:33 E2M1_calibrated: 6400/10000 validatiebeelden.
+18:58:43 E2M1_calibrated: 9600/10000 validatiebeelden.
+18:58:44 E2M1_calibrated: 10000/10000 validatiebeelden.
+18:58:45 Epoch 98 / E2M1_calibrated: 58.38%; CE 2.56163; 200 klassen voorspeld.

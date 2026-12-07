@@ -1,0 +1,50 @@
+[
+  {
+    "epoch": 96,
+    "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00096.pt",
+    "sha256": "62faac0fddd04b911b14468bbd930e469504702a13a99358b98dd7470b5b8928",
+    "training_id": "20261202-133918_run",
+    "model_state_sha256": "16f00d16eb1828b6cad65d8af4e816b7ab819fab17bc3c5d79c06dd4ff3cdb79",
+    "source_runtime": {
+      "workers": 2,
+      "device_type": "cuda",
+      "cpu_threads": 4,
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "cuda_runtime": "12.8",
+      "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  },
+  {
+    "epoch": 97,
+    "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00097.pt",
+    "sha256": "4e2b5b3ed6b01aebd6c1761b77429045098bbed485a0ef291331b4ee70f1a40b",
+    "training_id": "20261202-133918_run",
+    "model_state_sha256": "169913980ddaa66649cead748fa19f87cc3e60daa86c108647a5ca52b0f51da0",
+    "source_runtime": {
+      "workers": 2,
+      "device_type": "cuda",
+      "cpu_threads": 4,
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "cuda_runtime": "12.8",
+      "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  },
+  {
+    "epoch": 98,
+    "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00098.pt",
+    "sha256": "83524204f99b38d66b378eed1167df3bf08ee47c88d41654e10713706680e786",
+    "training_id": "20261202-133918_run",
+    "model_state_sha256": "32733bdd27dec8c43364b24a3dead1fc387a52c2e4960946b9c879bacb70a638",
+    "source_runtime": {
+      "workers": 2,
+      "device_type": "cuda",
+      "cpu_threads": 4,
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "cuda_runtime": "12.8",
+      "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  }
+]

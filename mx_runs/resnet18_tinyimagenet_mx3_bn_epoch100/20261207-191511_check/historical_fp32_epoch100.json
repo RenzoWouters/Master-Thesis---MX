@@ -1,0 +1,13 @@
+{
+  "epoch": 100,
+  "precision": "FP32",
+  "accuracy_pct": 59.64,
+  "ce_loss": 3.043724528121948,
+  "num_examples": 10000,
+  "training_id": "20261202-133918_run",
+  "checkpoint_sha256": "f068df45b2507c916294c0f1b7a330f3929417352fbd7fd9cea72fa51cb59ace",
+  "source": "original train100 metrics.csv; not reevaluated in this diagnosis",
+  "policy": "G(W) without MX with isolated BN calibration",
+  "reevaluated": false,
+  "feedback_sha256": "09d16bb79984a42cadba898e54459f0d52db226b32a90ebd924f6af683ec6310"
+}

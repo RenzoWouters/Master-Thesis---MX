@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "source_run": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_bn_dips\\20261207-184218_run",
+  "analysis_type": "exploratory_post_hoc_one_training_three_checkpoints",
+  "epochs": [
+    96,
+    97,
+    98
+  ],
+  "precisions": [
+    "E4M3",
+    "E2M3",
+    "E2M1"
+  ],
+  "run_status": "completed",
+  "num_metric_rows": 18,
+  "expected_metric_rows": 18,
+  "comparison_ready": true,
+  "anchors_pass": true,
+  "gradient_updates_reported": 0,
+  "source_files_unchanged_reported": true,
+  "calibration_audit_present": true,
+  "calibration_audit_automatic_interpretation": true,
+  "calibration_audits_pass": true,
+  "attention": [],
+  "dip_depth_definition": "(accuracy_epoch96 + accuracy_epoch98) / 2 - accuracy_epoch97",
+  "reduction_definition": "saved_dip_depth_pp - calibrated_dip_depth_pp",
+  "dip_depths": [
+    {
+      "precision": "E4M3",
+      "saved_dip_depth_pp": 2.53,
+      "calibrated_dip_depth_pp": -0.145,
+      "dip_depth_reduction_pp": 2.675,
+      "comparison_ready": true
+    },
+    {
+      "precision": "E2M3",
+      "saved_dip_depth_pp": 7.185,
+      "calibrated_dip_depth_pp": -0.175,
+      "dip_depth_reduction_pp": 7.36,
+      "comparison_ready": true
+    },
+    {
+      "precision": "E2M1",
+      "saved_dip_depth_pp": 8.675,
+      "calibrated_dip_depth_pp": -0.16,
+      "dip_depth_reduction_pp": 8.835,
+      "comparison_ready": true
+    }
+  ],
+  "raw_inputs_unchanged": true,
+  "input_sha256": {
+    "metrics.csv": "aa2b7462ae245ba4de3fe7242b40631b1dbe37e8b2e5e9b9b25c960736f8f905",
+    "run_report.json": "cfcbbddfba92d2e5140e1dbe5581cb210364f32a727e9ef5a86d19f39a9b7a3f",
+    "anchor_checks.csv": "03b958bb9991d6356175b0688da59ee83fec364488595c92f311501c0313cb84",
+    "calibration_reports.json": "58c750fef33338c68ec796cbe7ee10212ce28fde07d0667b3b0413f3159c1e19"
+  },
+  "interpretation_limit": "Eén training; checkpoints achteraf geselecteerd. Geen significantietoets, nieuwe FP32-meting of energiemeting."
+}

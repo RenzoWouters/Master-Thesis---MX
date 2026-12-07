@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "scope": "software QA with synthetic fixtures; not Tiny ImageNet results",
+  "tests_run": 51,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "runtime": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "numpy": "2.5.4",
+    "device": "cpu"
+  },
+  "full_resnet18_smoke": {
+    "performed_separately": true,
+    "precisions": [
+      "E4M3",
+      "E2M3",
+      "E2M1"
+    ],
+    "num_bn_layers": 20,
+    "allowed_statistic_buffers": 60,
+    "calibration_batches": [
+      2,
+      1
+    ],
+    "image_size": [
+      64,
+      64
+    ],
+    "source_state_unchanged": true,
+    "passed": true,
+    "scope": "full model with random initial weights and synthetic images; no research accuracy"
+  },
+  "not_executed_here": [
+    "real epoch96/97/98 checkpoints",
+    "complete Tiny ImageNet evaluation",
+    "CUDA execution on the laptop"
+  ]
+}

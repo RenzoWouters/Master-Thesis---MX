@@ -1,0 +1,18 @@
+[
+  {
+    "epoch": 100,
+    "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00100.pt",
+    "sha256": "f068df45b2507c916294c0f1b7a330f3929417352fbd7fd9cea72fa51cb59ace",
+    "training_id": "20261202-133918_run",
+    "model_state_sha256": "b87b0bdff61e3250f3ca038c3857f37e92f63382133aae503dbf062c3fcdd4dd",
+    "source_runtime": {
+      "workers": 2,
+      "device_type": "cuda",
+      "cpu_threads": 4,
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "cuda_runtime": "12.8",
+      "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  }
+]

@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "experiment_id": "resnet18_tinyimagenet_mx3_bn_dips_v1",
+  "kind": "run",
+  "status": "completed",
+  "started_utc": "2026-12-07T17:42:18+00:00",
+  "epochs": [
+    96,
+    97,
+    98
+  ],
+  "precisions": [
+    "E4M3",
+    "E2M3",
+    "E2M1"
+  ],
+  "completed_variants": [
+    {
+      "epoch": 96,
+      "variant": "E4M3_saved"
+    },
+    {
+      "epoch": 96,
+      "variant": "E2M3_saved"
+    },
+    {
+      "epoch": 96,
+      "variant": "E2M1_saved"
+    },
+    {
+      "epoch": 97,
+      "variant": "E4M3_saved"
+    },
+    {
+      "epoch": 97,
+      "variant": "E2M3_saved"
+    },
+    {
+      "epoch": 97,
+      "variant": "E2M1_saved"
+    },
+    {
+      "epoch": 98,
+      "variant": "E4M3_saved"
+    },
+    {
+      "epoch": 98,
+      "variant": "E2M3_saved"
+    },
+    {
+      "epoch": 98,
+      "variant": "E2M1_saved"
+    },
+    {
+      "epoch": 96,
+      "variant": "E4M3_calibrated"
+    },
+    {
+      "epoch": 96,
+      "variant": "E2M3_calibrated"
+    },
+    {
+      "epoch": 96,
+      "variant": "E2M1_calibrated"
+    },
+    {
+      "epoch": 97,
+      "variant": "E4M3_calibrated"
+    },
+    {
+      "epoch": 97,
+      "variant": "E2M3_calibrated"
+    },
+    {
+      "epoch": 97,
+      "variant": "E2M1_calibrated"
+    },
+    {
+      "epoch": 98,
+      "variant": "E4M3_calibrated"
+    },
+    {
+      "epoch": 98,
+      "variant": "E2M3_calibrated"
+    },
+    {
+      "epoch": 98,
+      "variant": "E2M1_calibrated"
+    }
+  ],
+  "gradient_updates": 0,
+  "config": {
+    "batch_size": 32,
+    "calibration_per_class": 50,
+    "calibration_seed": 20261009,
+    "calibration_examples": 10000,
+    "validation_examples": 10000,
+    "calibration_augment": false,
+    "calibration_split": "train",
+    "calibration_method": "reset_running_stats_sample_weighted_batch_moments",
+    "anchor_tolerance_correct": 5,
+    "workers": 2,
+    "cpu_threads": 4,
+    "amp": false,
+    "tf32": false,
+    "cudnn_benchmark": true,
+    "deterministic_algorithms": false,
+    "fp32_reevaluated": false,
+    "quantization_intervention": false
+  },
+  "scope": "post-hoc exploratory BN diagnosis; no optimizer or parameter updates",
+  "package_integrity": {
+    "package_manifest_sha256": "c9fb303732bf09da87bddb00798f608d628152dd2ec909090b948d0b63daad56",
+    "package_files_verified": 38,
+    "original_source_files_verified": 15
+  },
+  "device": "cuda:0",
+  "environment": {
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "numpy": "2.5.2",
+    "cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "device": "cuda:0",
+    "float32_matmul_precision": "highest",
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": false,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "torch_num_threads": 4,
+    "deterministic_algorithms": false,
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "gpu_total_memory_mib": 8150.5625,
+    "gpu_compute_capability": [
+      12,
+      0
+    ]
+  },
+  "source_signatures": [
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00096.pt",
+      "sha256": "62faac0fddd04b911b14468bbd930e469504702a13a99358b98dd7470b5b8928",
+      "sidecar_hex": "363266616163306664646430346239313162313434363862626439333065343639353034373032613133613939333538623938646437343730623562383932380d0a"
+    },
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00097.pt",
+      "sha256": "4e2b5b3ed6b01aebd6c1761b77429045098bbed485a0ef291331b4ee70f1a40b",
+      "sidecar_hex": "346532623562336564366230316165626436633137363162373734323930343530393862626564343835613065663239313333316234656537306631613430620d0a"
+    },
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00098.pt",
+      "sha256": "83524204f99b38d66b378eed1167df3bf08ee47c88d41654e10713706680e786",
+      "sidecar_hex": "383335323432303466393962333864363662333738656564313136376466336266303865653437633838643431363534653130373133373036363830653738360d0a"
+    }
+  ],
+  "source_checkpoints": [
+    {
+      "epoch": 96,
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00096.pt",
+      "sha256": "62faac0fddd04b911b14468bbd930e469504702a13a99358b98dd7470b5b8928",
+      "training_id": "20261202-133918_run",
+      "model_state_sha256": "16f00d16eb1828b6cad65d8af4e816b7ab819fab17bc3c5d79c06dd4ff3cdb79",
+      "source_runtime": {
+        "workers": 2,
+        "device_type": "cuda",
+        "cpu_threads": 4,
+        "torch": "2.10.0+cu128",
+        "torchvision": "0.25.0+cu128",
+        "cuda_runtime": "12.8",
+        "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+      }
+    },
+    {
+      "epoch": 97,
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00097.pt",
+      "sha256": "4e2b5b3ed6b01aebd6c1761b77429045098bbed485a0ef291331b4ee70f1a40b",
+      "training_id": "20261202-133918_run",
+      "model_state_sha256": "169913980ddaa66649cead748fa19f87cc3e60daa86c108647a5ca52b0f51da0",
+      "source_runtime": {
+        "workers": 2,
+        "device_type": "cuda",
+        "cpu_threads": 4,
+        "torch": "2.10.0+cu128",
+        "torchvision": "0.25.0+cu128",
+        "cuda_runtime": "12.8",
+        "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+      }
+    },
+    {
+      "epoch": 98,
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00098.pt",
+      "sha256": "83524204f99b38d66b378eed1167df3bf08ee47c88d41654e10713706680e786",
+      "training_id": "20261202-133918_run",
+      "model_state_sha256": "32733bdd27dec8c43364b24a3dead1fc387a52c2e4960946b9c879bacb70a638",
+      "source_runtime": {
+        "workers": 2,
+        "device_type": "cuda",
+        "cpu_threads": 4,
+        "torch": "2.10.0+cu128",
+        "torchvision": "0.25.0+cu128",
+        "cuda_runtime": "12.8",
+        "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+      }
+    }
+  ],
+  "training_id": "20261202-133918_run",
+  "dataset_index_matches_training": true,
+  "calibration_matches_original_fp32_selection": true,
+  "calibration_validation_disjoint": true,
+  "calibration_manifest_digest": "0c4f02965062c224159c7c74f2e8ecaec49671ead3a20da2edd041539a03189c",
+  "source_model_state_unchanged": true,
+  "metrics": [
+    {
+      "epoch": 96,
+      "precision": "E4M3",
+      "variant": "E4M3_saved",
+      "weight_mode": "e4m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5915,
+      "accuracy_pct": 59.15,
+      "ce_loss": 3.266580131149292,
+      "classes_predicted": 200,
+      "dominant_class_id": 36,
+      "dominant_share_pct": 0.82,
+      "mean_top1_probability": 0.8702588092803956,
+      "max_abs_logit": 71.31747436523438,
+      "eval_seconds": 35.372273699962534
+    },
+    {
+      "epoch": 96,
+      "precision": "E2M3",
+      "variant": "E2M3_saved",
+      "weight_mode": "e2m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5591,
+      "accuracy_pct": 55.91,
+      "ce_loss": 2.9798414094924928,
+      "classes_predicted": 200,
+      "dominant_class_id": 22,
+      "dominant_share_pct": 1.02,
+      "mean_top1_probability": 0.8282714323997498,
+      "max_abs_logit": 59.1708869934082,
+      "eval_seconds": 35.67954879999161
+    },
+    {
+      "epoch": 96,
+      "precision": "E2M1",
+      "variant": "E2M1_saved",
+      "weight_mode": "e2m1",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5558,
+      "accuracy_pct": 55.58,
+      "ce_loss": 2.8461583808898925,
+      "classes_predicted": 200,
+      "dominant_class_id": 22,
+      "dominant_share_pct": 1.11,
+      "mean_top1_probability": 0.8152324617385864,
+      "max_abs_logit": 54.96283721923828,
+      "eval_seconds": 35.61528399994131
+    },
+    {
+      "epoch": 97,
+      "precision": "E4M3",
+      "variant": "E4M3_saved",
+      "weight_mode": "e4m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5662,
+      "accuracy_pct": 56.62,
+      "ce_loss": 3.371579281616211,
+      "classes_predicted": 200,
+      "dominant_class_id": 25,
+      "dominant_share_pct": 1.07,
+      "mean_top1_probability": 0.8563736060142517,
+      "max_abs_logit": 70.05162048339844,
+      "eval_seconds": 33.79701510001905
+    },
+    {
+      "epoch": 97,
+      "precision": "E2M3",
+      "variant": "E2M3_saved",
+      "weight_mode": "e2m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 4854,
+      "accuracy_pct": 48.54,
+      "ce_loss": 3.617808069229126,
+      "classes_predicted": 200,
+      "dominant_class_id": 161,
+      "dominant_share_pct": 2.46,
+      "mean_top1_probability": 0.7961726020812988,
+      "max_abs_logit": 56.86342239379883,
+      "eval_seconds": 33.511079099960625
+    },
+    {
+      "epoch": 97,
+      "precision": "E2M1",
+      "variant": "E2M1_saved",
+      "weight_mode": "e2m1",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 4679,
+      "accuracy_pct": 46.79,
+      "ce_loss": 3.5702069484710695,
+      "classes_predicted": 200,
+      "dominant_class_id": 161,
+      "dominant_share_pct": 3.22,
+      "mean_top1_probability": 0.7764826043128967,
+      "max_abs_logit": 52.9245719909668,
+      "eval_seconds": 35.382434500032105
+    },
+    {
+      "epoch": 98,
+      "precision": "E4M3",
+      "variant": "E4M3_saved",
+      "weight_mode": "e4m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5915,
+      "accuracy_pct": 59.15,
+      "ce_loss": 3.2570254512786865,
+      "classes_predicted": 200,
+      "dominant_class_id": 81,
+      "dominant_share_pct": 0.79,
+      "mean_top1_probability": 0.8718527822494507,
+      "max_abs_logit": 74.8034896850586,
+      "eval_seconds": 34.294754799921066
+    },
+    {
+      "epoch": 98,
+      "precision": "E2M3",
+      "variant": "E2M3_saved",
+      "weight_mode": "e2m3",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5554,
+      "accuracy_pct": 55.54,
+      "ce_loss": 3.093757719039917,
+      "classes_predicted": 200,
+      "dominant_class_id": 26,
+      "dominant_share_pct": 1.06,
+      "mean_top1_probability": 0.8315327677726746,
+      "max_abs_logit": 61.464420318603516,
+      "eval_seconds": 34.54133949999232
+    },
+    {
+      "epoch": 98,
+      "precision": "E2M1",
+      "variant": "E2M1_saved",
+      "weight_mode": "e2m1",
+      "bn_mode": "saved",
+      "num_examples": 10000,
+      "correct": 5535,
+      "accuracy_pct": 55.35,
+      "ce_loss": 2.9277568508148195,
+      "classes_predicted": 200,
+      "dominant_class_id": 81,
+      "dominant_share_pct": 1.02,
+      "mean_top1_probability": 0.816999383354187,
+      "max_abs_logit": 56.761165618896484,
+      "eval_seconds": 35.690161200007424
+    },
+    {
+      "epoch": 96,
+      "precision": "E4M3",
+      "variant": "E4M3_calibrated",
+      "weight_mode": "e4m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5975,
+      "accuracy_pct": 59.75,
+      "ce_loss": 3.017010668182373,
+      "classes_predicted": 200,
+      "dominant_class_id": 104,
+      "dominant_share_pct": 0.72,
+      "mean_top1_probability": 0.8628017827987671,
+      "max_abs_logit": 69.90095520019531,
+      "eval_seconds": 34.745991399977356
+    },
+    {
+      "epoch": 96,
+      "precision": "E2M3",
+      "variant": "E2M3_calibrated",
+      "weight_mode": "e2m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5839,
+      "accuracy_pct": 58.39,
+      "ce_loss": 2.6949795329093935,
+      "classes_predicted": 200,
+      "dominant_class_id": 16,
+      "dominant_share_pct": 0.71,
+      "mean_top1_probability": 0.8299774492263794,
+      "max_abs_logit": 55.626102447509766,
+      "eval_seconds": 36.0030257999897
+    },
+    {
+      "epoch": 96,
+      "precision": "E2M1",
+      "variant": "E2M1_calibrated",
+      "weight_mode": "e2m1",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5880,
+      "accuracy_pct": 58.8,
+      "ce_loss": 2.551341786575317,
+      "classes_predicted": 200,
+      "dominant_class_id": 169,
+      "dominant_share_pct": 0.74,
+      "mean_top1_probability": 0.8186667699813843,
+      "max_abs_logit": 51.87824249267578,
+      "eval_seconds": 36.037341900053434
+    },
+    {
+      "epoch": 97,
+      "precision": "E4M3",
+      "variant": "E4M3_calibrated",
+      "weight_mode": "e4m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5988,
+      "accuracy_pct": 59.88,
+      "ce_loss": 3.029523765563965,
+      "classes_predicted": 200,
+      "dominant_class_id": 25,
+      "dominant_share_pct": 0.76,
+      "mean_top1_probability": 0.8627643167495728,
+      "max_abs_logit": 70.55243682861328,
+      "eval_seconds": 34.86100220005028
+    },
+    {
+      "epoch": 97,
+      "precision": "E2M3",
+      "variant": "E2M3_calibrated",
+      "weight_mode": "e2m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5865,
+      "accuracy_pct": 58.65,
+      "ce_loss": 2.7018173606872558,
+      "classes_predicted": 200,
+      "dominant_class_id": 121,
+      "dominant_share_pct": 0.98,
+      "mean_top1_probability": 0.8335535186767579,
+      "max_abs_logit": 61.290069580078125,
+      "eval_seconds": 35.434991499991156
+    },
+    {
+      "epoch": 97,
+      "precision": "E2M1",
+      "variant": "E2M1_calibrated",
+      "weight_mode": "e2m1",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5875,
+      "accuracy_pct": 58.75,
+      "ce_loss": 2.562516833114624,
+      "classes_predicted": 200,
+      "dominant_class_id": 121,
+      "dominant_share_pct": 0.96,
+      "mean_top1_probability": 0.8217674278259277,
+      "max_abs_logit": 56.416038513183594,
+      "eval_seconds": 35.75897249998525
+    },
+    {
+      "epoch": 98,
+      "precision": "E4M3",
+      "variant": "E4M3_calibrated",
+      "weight_mode": "e4m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5972,
+      "accuracy_pct": 59.72,
+      "ce_loss": 3.017400549697876,
+      "classes_predicted": 200,
+      "dominant_class_id": 176,
+      "dominant_share_pct": 0.71,
+      "mean_top1_probability": 0.8598763421058655,
+      "max_abs_logit": 67.09237670898438,
+      "eval_seconds": 34.160349800018594
+    },
+    {
+      "epoch": 98,
+      "precision": "E2M3",
+      "variant": "E2M3_calibrated",
+      "weight_mode": "e2m3",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5856,
+      "accuracy_pct": 58.56,
+      "ce_loss": 2.702829382324219,
+      "classes_predicted": 200,
+      "dominant_class_id": 12,
+      "dominant_share_pct": 0.74,
+      "mean_top1_probability": 0.8291969959259033,
+      "max_abs_logit": 57.07065963745117,
+      "eval_seconds": 35.39785830001347
+    },
+    {
+      "epoch": 98,
+      "precision": "E2M1",
+      "variant": "E2M1_calibrated",
+      "weight_mode": "e2m1",
+      "bn_mode": "calibrated",
+      "num_examples": 10000,
+      "correct": 5838,
+      "accuracy_pct": 58.38,
+      "ce_loss": 2.5616288692474365,
+      "classes_predicted": 200,
+      "dominant_class_id": 12,
+      "dominant_share_pct": 0.72,
+      "mean_top1_probability": 0.8166277206420899,
+      "max_abs_logit": 53.36406326293945,
+      "eval_seconds": 35.36267299996689
+    }
+  ],
+  "anchors": [
+    {
+      "epoch": 96,
+      "precision": "E4M3",
+      "expected_accuracy_pct": 59.15,
+      "measured_accuracy_pct": 59.15,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 96,
+      "precision": "E2M3",
+      "expected_accuracy_pct": 55.91,
+      "measured_accuracy_pct": 55.91,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 96,
+      "precision": "E2M1",
+      "expected_accuracy_pct": 55.58,
+      "measured_accuracy_pct": 55.58,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 97,
+      "precision": "E4M3",
+      "expected_accuracy_pct": 56.62,
+      "measured_accuracy_pct": 56.62,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 97,
+      "precision": "E2M3",
+      "expected_accuracy_pct": 48.54,
+      "measured_accuracy_pct": 48.54,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 97,
+      "precision": "E2M1",
+      "expected_accuracy_pct": 46.79,
+      "measured_accuracy_pct": 46.79,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 98,
+      "precision": "E4M3",
+      "expected_accuracy_pct": 59.15,
+      "measured_accuracy_pct": 59.15,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 98,
+      "precision": "E2M3",
+      "expected_accuracy_pct": 55.54,
+      "measured_accuracy_pct": 55.54,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    },
+    {
+      "epoch": 98,
+      "precision": "E2M1",
+      "expected_accuracy_pct": 55.35,
+      "measured_accuracy_pct": 55.35,
+      "correct_difference": 0,
+      "tolerance_correct": 5,
+      "status": "exact"
+    }
+  ],
+  "completed_evaluations": 18,
+  "all_evaluations_state_unchanged": true,
+  "source_file_checks": [
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00096.pt",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00097.pt",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261207-161916_resume\\checkpoints\\epoch_00098.pt",
+      "unchanged": true
+    }
+  ],
+  "source_files_unchanged": true,
+  "finished_utc": "2026-12-07T17:58:45+00:00",
+  "elapsed_seconds": 986.5849933000281
+}

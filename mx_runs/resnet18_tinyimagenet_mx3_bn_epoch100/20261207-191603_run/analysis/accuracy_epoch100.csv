@@ -1,0 +1,4 @@
+epoch,precision,saved_accuracy_pct,calibrated_accuracy_pct,delta_calibrated_minus_saved_pp,historical_fp32_accuracy_pct,calibrated_minus_historical_fp32_pp,saved_num_examples,calibrated_num_examples,comparison_ready
+100,E4M3,58.81,59.85,1.0399999999999991,59.64,0.21000000000000085,10000,10000,True
+100,E2M3,56.19,58.53,2.3400000000000034,59.64,-1.1099999999999994,10000,10000,True
+100,E2M1,55.59,58.68,3.0899999999999963,59.64,-0.9600000000000009,10000,10000,True

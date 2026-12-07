@@ -1,0 +1,22 @@
+{
+  "experiment_id": "resnet18_tinyimagenet_mx3_scale64_train100_v1",
+  "training_id": "20261202-133918_run",
+  "last_completed_epoch": 100,
+  "status": "completed",
+  "runtime": {
+    "workers": 2,
+    "device_type": "cuda",
+    "cpu_threads": 4,
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+  },
+  "feedback_sha256": "09d16bb79984a42cadba898e54459f0d52db226b32a90ebd924f6af683ec6310",
+  "epochs": [
+    96,
+    97,
+    98
+  ],
+  "calibration_manifest_digest": "0c4f02965062c224159c7c74f2e8ecaec49671ead3a20da2edd041539a03189c"
+}

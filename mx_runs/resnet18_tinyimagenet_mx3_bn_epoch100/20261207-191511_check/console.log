@@ -1,0 +1,10 @@
+19:15:17 Proef check; device cuda:0; resultaatmap C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_bn_epoch100\20261207-191511_check
+19:15:19 Bron gecontroleerd: epoch 100 — C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261207-161916_resume\checkpoints\epoch_00100.pt
+19:15:33 Dataset gecontroleerd; 10.000 vaste trainingsbeelden voor kalibratie, 10.000 validatiebeelden.
+19:15:40 E4M3 BN-kalibratie: 32/48 trainingsbeelden.
+19:15:45 E4M3_calibrated: 32/32 validatiebeelden.
+19:15:49 E2M3 BN-kalibratie: 32/48 trainingsbeelden.
+19:15:53 E2M3_calibrated: 32/32 validatiebeelden.
+19:15:57 E2M1 BN-kalibratie: 32/48 trainingsbeelden.
+19:16:01 E2M1_calibrated: 32/32 validatiebeelden.
+19:16:02 CONTROLE GESLAAGD: drie precisies, geen gewichtsupdates. Start nu het commando run.

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "source_run": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_bn_epoch100\\20261207-191603_run",
+  "analysis_type": "post_hoc_one_training_epoch100_bn_comparison",
+  "epochs": [
+    100
+  ],
+  "newly_evaluated_precisions": [
+    "E4M3",
+    "E2M3",
+    "E2M1"
+  ],
+  "run_status": "completed",
+  "num_metric_rows": 6,
+  "expected_metric_rows": 6,
+  "comparison_ready": true,
+  "anchors_pass": true,
+  "gradient_updates_reported": 0,
+  "source_files_unchanged_reported": true,
+  "calibration_audits_pass": true,
+  "attention": [],
+  "comparisons": [
+    {
+      "epoch": 100,
+      "precision": "E4M3",
+      "saved_accuracy_pct": 58.81,
+      "calibrated_accuracy_pct": 59.85,
+      "delta_calibrated_minus_saved_pp": 1.04,
+      "historical_fp32_accuracy_pct": 59.64,
+      "calibrated_minus_historical_fp32_pp": 0.21,
+      "saved_num_examples": 10000,
+      "calibrated_num_examples": 10000,
+      "comparison_ready": true
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M3",
+      "saved_accuracy_pct": 56.19,
+      "calibrated_accuracy_pct": 58.53,
+      "delta_calibrated_minus_saved_pp": 2.34,
+      "historical_fp32_accuracy_pct": 59.64,
+      "calibrated_minus_historical_fp32_pp": -1.11,
+      "saved_num_examples": 10000,
+      "calibrated_num_examples": 10000,
+      "comparison_ready": true
+    },
+    {
+      "epoch": 100,
+      "precision": "E2M1",
+      "saved_accuracy_pct": 55.59,
+      "calibrated_accuracy_pct": 58.68,
+      "delta_calibrated_minus_saved_pp": 3.09,
+      "historical_fp32_accuracy_pct": 59.64,
+      "calibrated_minus_historical_fp32_pp": -0.96,
+      "saved_num_examples": 10000,
+      "calibrated_num_examples": 10000,
+      "comparison_ready": true
+    }
+  ],
+  "historical_fp32_context": {
+    "available": true,
+    "reevaluated_in_this_diagnosis": false,
+    "accuracy_pct": 59.64,
+    "source_record": {
+      "epoch": 100,
+      "precision": "FP32",
+      "accuracy_pct": 59.64,
+      "ce_loss": 3.043724528121948,
+      "num_examples": 10000,
+      "training_id": "20261202-133918_run",
+      "checkpoint_sha256": "f068df45b2507c916294c0f1b7a330f3929417352fbd7fd9cea72fa51cb59ace",
+      "source": "original train100 metrics.csv; not reevaluated in this diagnosis",
+      "policy": "G(W) without MX with isolated BN calibration",
+      "reevaluated": false,
+      "feedback_sha256": "09d16bb79984a42cadba898e54459f0d52db226b32a90ebd924f6af683ec6310"
+    },
+    "label": "Historische FP32-referentie; G(W) + BN-kalibratie; niet opnieuw gemeten"
+  },
+  "raw_inputs_unchanged": true,
+  "input_sha256": {
+    "metrics.csv": "59e4ec1a857cd97912764b9b0aaac258ed1ce2d56454907a4fec74f2b61e3c72",
+    "run_report.json": "3ee90ab6dcddcc2858ee2ea715f58984e3de1819bc37a5dac3e160ecc25d2d06",
+    "anchor_checks.csv": "4573670c9d3118e643548a185bb2f2ac835a3d1a4c27d8fc10e54c941df0efec",
+    "calibration_reports.json": "e2a3ca9a52c363c49b5a24962c2225903f33c49dbadecbb9d0c4a0b1b2b405a0",
+    "historical_fp32_epoch100.json": "8ff149ebb7fe608e3ddf8d7268a0bdbec1b4a3b6730009124d9473fed0c01341"
+  },
+  "interpretation_limit": "Eén checkpoint van één training; geen significantietoets, nieuwe FP32-meting of energiemeting."
+}
