@@ -1,11 +1,11 @@
 {
   "algorithm": "sha256",
   "files": {
-    "CODEWIJZIGINGEN.md": "9fbfa80833b7ac38152442fe02027edc1073145d042de75b10110d7e9fad85d4",
+    "CODEWIJZIGINGEN.md": "b05dace78fef032a4124dc0c10498a624fc439848caf65fc1729fdda97c25690",
     "PROTOCOL.md": "e6019d137cef54acf6a89f1d6ca56a63dd4834b258aae7442b35c3d7d81cfdaa",
-    "README.md": "eab57253008fedcae5b2fcb56696ce559ea6811e626d66193d76497ae6834b9d",
+    "README.md": "a775e5b80cdc59dab0396fb3a1b478693cb69fd744fc5800f47556e8766cdd07",
     "ResNet18_TinyImageNet_MX3_pilot5_analyse.ipynb": "eb83ea7bd6e784ecae13da73da79a5dd79c4d9d18ec6e18eff2fc48faf9dec1e",
-    "VALIDATIE.md": "fd0c77adfed446382eec0fc30bda5255ed878d51e8d0c8023454375eac07340b",
+    "VALIDATIE.md": "ae11d6aa89fde2457cb18f1f12ef4c4ceb3a4303d715423fa3f3b10f072f7b05",
     "config_pilot5.json": "397b62b153c39b0c1911f6dc53a579f7223920d1e41d205af963224499b21202",
     "licenses/AnyPrecision_CC_BY_NC_4.0.md": "ed7f81684b6ae7dac8dee5ebf8c351d7fbc0d9e8ebc8b99c478e189c55892b1a",
     "licenses/BRONNEN.md": "9c973e1148cdce3b89ced697c3732cb463ae88c0626b49306f3159da9bd58469",
@@ -35,8 +35,9 @@
     "provenance/legacy_mx3/trunc_adapter.py": "3fe6f0b07c4cc9dd02a8da4b228f27e054ff4db0d76c3548dc6cb885b7122b6c",
     "requirements.txt": "84000b9527fb7afab72ce139de567b038d74a2368b2f4b6ab43036a581db9209",
     "requirements_notebook.txt": "14e27f5d1ccfa0a16e9a2c7a7d02e00b32cde289dc811880f23ab5d1d6290533",
-    "run_train.py": "7ff5970503a60e9ed1bcc640f9fbfb7730687a0065cbff7e00c31b3dbf58f29e",
+    "run_train.py": "cc821e2d4eb70f5de025d30ed8bf432ed436b544c3fc566e77028c7e152d9329",
     "tests/test_data.py": "31603c9b90e71509328eebac4c5032f8b6fcb174b3777bed08fb1c1d7ee007a7",
+    "tests/test_device_selection.py": "5f8b2691c53e39a36426c1a00b5fab6d1957d77373b6d30c83790c2da2479acc",
     "tests/test_engine_and_artifacts.py": "3a93233f659b267cf2faeb9c8df1534bba3772a97fbd377166359eca34859c1f",
     "tests/test_model.py": "08cf6c967bcc0185f07cb0b29f97beb243a537394365928ac7399ae814061805",
     "tests/test_quantization.py": "3bbfe2ab6a4224f0f1faf0be601f1023615b2d1becf18eeab9891f5020bd6ca0"

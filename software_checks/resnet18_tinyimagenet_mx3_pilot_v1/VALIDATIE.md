@@ -5,7 +5,7 @@ epochproef** en bevatten geen Tiny ImageNet-onderzoeksaccuracies.
 
 ## Geslaagde controles
 
-**45 automatische tests slagen**, uitgevoerd met:
+**Bij de oorspronkelijke levering slaagden 45 automatische tests**, uitgevoerd met:
 
 ```text
 python -m unittest discover -s tests -v
@@ -98,3 +98,18 @@ De lokale laptopcheck en de eerste echte trainingsbatches meten nog het GPU-
 geheugen, de batch-32-uitvoering en de werkelijke trainingssnelheid. De volledige
 vijf epochs, accuracies op echte data en vergelijking tussen precisies volgen
 pas wanneer de gebruiker de proef uitvoert.
+
+## Aanvullende controle van de CUDA-startcorrectie — 30 november 2026
+
+Na de gemelde startfout zijn zeven gerichte regressietests toegevoegd en uitgevoerd:
+
+```text
+python -m unittest discover -s tests -p test_device_selection.py -v
+```
+
+Resultaat: **7 tests, OK**, met PyTorch 2.10.0+cpu. Gecontroleerd zijn automatische
+en expliciete CUDA-selectie, het aanvullen van een ontbrekende GPU-index, behoud
+van een expliciete index, CPU-selectie en duidelijke fouten bij onbeschikbare
+CUDA of een niet-ondersteund apparaattype. De CUDA-API's zijn gemockt; dit is
+geen controle van modeluitvoering op een echte GPU. De eerdere 45 tests zijn
+voor deze beperkte startcorrectie niet opnieuw uitgevoerd.

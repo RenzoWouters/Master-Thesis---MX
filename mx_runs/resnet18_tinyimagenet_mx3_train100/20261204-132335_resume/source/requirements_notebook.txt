@@ -1,0 +1,5 @@
+# Only needed if these are missing from the selected notebook environment.
+numpy>=2.0,<3
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+ipykernel>=6,<8

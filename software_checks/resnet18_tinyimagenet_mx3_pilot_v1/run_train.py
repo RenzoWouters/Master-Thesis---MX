@@ -53,6 +53,26 @@ def arguments():
     return parser.parse_args()
 
 
+def resolve_device(requested: str):
+    """Resolve auto/bare cuda to an indexed device before calling set_device.
+
+    torch.device('cuda') has index=None. torch.cuda.set_device requires an
+    explicit index, even when only one GPU is available. Keep the current
+    CUDA device for auto/bare cuda; preserve an explicitly selected cuda:N.
+    """
+    import torch
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu") if requested == "auto" else torch.device(requested)
+    if device.type not in {"cpu", "cuda"}:
+        raise ValueError("Deze pilot ondersteunt CPU en CUDA.")
+    if device.type == "cuda":
+        if not torch.cuda.is_available():
+            raise RuntimeError("CUDA is niet beschikbaar in deze Pythonomgeving. Gebruik de bestaande .venv-train met CUDA-PyTorch.")
+        if device.index is None:
+            device = torch.device("cuda", torch.cuda.current_device())
+        torch.cuda.set_device(device)
+    return device
+
+
 def setup_runtime(args):
     import numpy as np
     import torch
@@ -61,13 +81,7 @@ def setup_runtime(args):
     if getattr(args, "workers", 0) < 0 or getattr(args, "print_every", 1) < 1:
         raise ValueError("Ongeldig aantal workers of printinterval.")
     torch.set_num_threads(args.cpu_threads)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu") if args.device == "auto" else torch.device(args.device)
-    if device.type not in {"cpu", "cuda"}:
-        raise ValueError("Deze pilot ondersteunt CPU en CUDA.")
-    if device.type == "cuda":
-        if not torch.cuda.is_available():
-            raise RuntimeError("CUDA is niet beschikbaar in deze Pythonomgeving. Gebruik de bestaande .venv-train met CUDA-PyTorch.")
-        torch.cuda.set_device(device)
+    device = resolve_device(args.device)
     config = json.loads((PACKAGE / "config_pilot5.json").read_text(encoding="utf-8"))
     digest = hashlib.sha256(json.dumps(config, sort_keys=True, separators=(",", ":"),
                                        allow_nan=False).encode()).hexdigest()

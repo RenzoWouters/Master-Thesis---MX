@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "source_run": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_train100\\20261202-133918_run",
+  "training_id": "20261202-133918_run",
+  "status": "stopped_after_block",
+  "planned_epochs": 100,
+  "last_complete_evaluation_epoch": 5,
+  "history_epochs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "best_registered_e4m3_epoch": 5,
+  "last_complete_accuracy_pct": {
+    "E4M3": 39.89,
+    "E2M3": 33.4,
+    "E2M1": 32.9,
+    "FP32": 41.03
+  },
+  "fp32_evaluation": "FP32: G(W) + BN-kalibratie; MX: opgeslagen BN. Geen afzonderlijk getrainde FP32-baseline.",
+  "attention": [],
+  "interpretation": "Offline gezamenlijke MX-training; FP32 alleen evaluatie met G(W) en BN-kalibratie. Geen geïsoleerd bitprecisie-effect, forgettingmeting of energiemeting."
+}

@@ -1,0 +1,387 @@
+14:52:29 Resultaatmap: C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261204-145229_resume
+14:52:29 Device: cuda:0; FP32-convoluties, zonder AMP of TF32.
+14:52:29 Dataset controleren.
+14:52:39 Hervat na epoch 35; eerdere runmap blijft intact.
+14:52:39 200 klassen samen; epoch 36 t/m 40 van 100; SGD lr=0.03 constant.
+14:52:48 Epoch 36: batch 1/3125; E4M3: 93.75% / E2M3: 78.12% / E2M1: 75.00%; verstreken 0.1 min; resterend train circa 311.0 min
+14:52:49 Epoch 36: batch 2/3125; E4M3: 93.75% / E2M3: 78.12% / E2M1: 73.44%; verstreken 0.1 min; resterend train circa 164.2 min
+14:52:49 Epoch 36: batch 3/3125; E4M3: 94.79% / E2M3: 80.21% / E2M1: 75.00%; verstreken 0.1 min; resterend train circa 114.7 min
+14:53:03 Epoch 36: batch 50/3125; E4M3: 92.06% / E2M3: 83.06% / E2M1: 81.69%; verstreken 0.3 min; resterend train circa 21.4 min
+14:53:18 Epoch 36: batch 100/3125; E4M3: 92.31% / E2M3: 84.19% / E2M1: 82.81%; verstreken 0.6 min; resterend train circa 18.1 min
+14:53:34 Epoch 36: batch 150/3125; E4M3: 92.50% / E2M3: 84.40% / E2M1: 83.02%; verstreken 0.9 min; resterend train circa 16.9 min
+14:53:49 Epoch 36: batch 200/3125; E4M3: 92.44% / E2M3: 84.52% / E2M1: 82.89%; verstreken 1.1 min; resterend train circa 16.2 min
+14:54:04 Epoch 36: batch 250/3125; E4M3: 92.39% / E2M3: 84.94% / E2M1: 83.28%; verstreken 1.4 min; resterend train circa 15.6 min
+14:54:19 Epoch 36: batch 300/3125; E4M3: 92.48% / E2M3: 84.84% / E2M1: 83.15%; verstreken 1.6 min; resterend train circa 15.1 min
+14:54:34 Epoch 36: batch 350/3125; E4M3: 92.66% / E2M3: 84.99% / E2M1: 83.36%; verstreken 1.9 min; resterend train circa 14.8 min
+14:54:49 Epoch 36: batch 400/3125; E4M3: 92.69% / E2M3: 84.91% / E2M1: 83.32%; verstreken 2.1 min; resterend train circa 14.4 min
+14:55:04 Epoch 36: batch 450/3125; E4M3: 92.47% / E2M3: 84.56% / E2M1: 82.97%; verstreken 2.4 min; resterend train circa 14.1 min
+14:55:20 Epoch 36: batch 500/3125; E4M3: 92.41% / E2M3: 84.38% / E2M1: 82.88%; verstreken 2.6 min; resterend train circa 13.7 min
+14:55:35 Epoch 36: batch 550/3125; E4M3: 92.42% / E2M3: 84.41% / E2M1: 82.88%; verstreken 2.9 min; resterend train circa 13.4 min
+14:55:50 Epoch 36: batch 600/3125; E4M3: 92.51% / E2M3: 84.50% / E2M1: 82.98%; verstreken 3.1 min; resterend train circa 13.1 min
+14:56:05 Epoch 36: batch 650/3125; E4M3: 92.54% / E2M3: 84.50% / E2M1: 82.98%; verstreken 3.4 min; resterend train circa 12.9 min
+14:56:20 Epoch 36: batch 700/3125; E4M3: 92.56% / E2M3: 84.53% / E2M1: 83.07%; verstreken 3.6 min; resterend train circa 12.6 min
+14:56:35 Epoch 36: batch 750/3125; E4M3: 92.48% / E2M3: 84.47% / E2M1: 82.97%; verstreken 3.9 min; resterend train circa 12.3 min
+14:56:50 Epoch 36: batch 800/3125; E4M3: 92.46% / E2M3: 84.42% / E2M1: 82.93%; verstreken 4.1 min; resterend train circa 12.0 min
+14:57:06 Epoch 36: batch 850/3125; E4M3: 92.51% / E2M3: 84.39% / E2M1: 82.90%; verstreken 4.4 min; resterend train circa 11.7 min
+14:57:21 Epoch 36: batch 900/3125; E4M3: 92.51% / E2M3: 84.41% / E2M1: 82.88%; verstreken 4.6 min; resterend train circa 11.5 min
+14:57:36 Epoch 36: batch 950/3125; E4M3: 92.43% / E2M3: 84.35% / E2M1: 82.80%; verstreken 4.9 min; resterend train circa 11.2 min
+14:57:52 Epoch 36: batch 1000/3125; E4M3: 92.35% / E2M3: 84.33% / E2M1: 82.78%; verstreken 5.2 min; resterend train circa 11.0 min
+14:58:07 Epoch 36: batch 1050/3125; E4M3: 92.28% / E2M3: 84.29% / E2M1: 82.72%; verstreken 5.4 min; resterend train circa 10.7 min
+14:58:22 Epoch 36: batch 1100/3125; E4M3: 92.23% / E2M3: 84.21% / E2M1: 82.64%; verstreken 5.7 min; resterend train circa 10.4 min
+14:58:38 Epoch 36: batch 1150/3125; E4M3: 92.14% / E2M3: 84.08% / E2M1: 82.53%; verstreken 5.9 min; resterend train circa 10.2 min
+14:58:53 Epoch 36: batch 1200/3125; E4M3: 92.07% / E2M3: 83.96% / E2M1: 82.43%; verstreken 6.2 min; resterend train circa 9.9 min
+14:59:08 Epoch 36: batch 1250/3125; E4M3: 91.99% / E2M3: 83.86% / E2M1: 82.34%; verstreken 6.4 min; resterend train circa 9.6 min
+14:59:23 Epoch 36: batch 1300/3125; E4M3: 91.97% / E2M3: 83.83% / E2M1: 82.31%; verstreken 6.7 min; resterend train circa 9.4 min
+14:59:38 Epoch 36: batch 1350/3125; E4M3: 91.96% / E2M3: 83.86% / E2M1: 82.34%; verstreken 6.9 min; resterend train circa 9.1 min
+14:59:54 Epoch 36: batch 1400/3125; E4M3: 91.96% / E2M3: 83.88% / E2M1: 82.37%; verstreken 7.2 min; resterend train circa 8.9 min
+15:00:09 Epoch 36: batch 1450/3125; E4M3: 91.97% / E2M3: 83.90% / E2M1: 82.39%; verstreken 7.4 min; resterend train circa 8.6 min
+15:00:24 Epoch 36: batch 1500/3125; E4M3: 91.96% / E2M3: 83.84% / E2M1: 82.33%; verstreken 7.7 min; resterend train circa 8.3 min
+15:00:39 Epoch 36: batch 1550/3125; E4M3: 91.92% / E2M3: 83.79% / E2M1: 82.27%; verstreken 7.9 min; resterend train circa 8.1 min
+15:00:54 Epoch 36: batch 1600/3125; E4M3: 91.92% / E2M3: 83.81% / E2M1: 82.26%; verstreken 8.2 min; resterend train circa 7.8 min
+15:01:09 Epoch 36: batch 1650/3125; E4M3: 91.90% / E2M3: 83.80% / E2M1: 82.25%; verstreken 8.4 min; resterend train circa 7.6 min
+15:01:24 Epoch 36: batch 1700/3125; E4M3: 91.86% / E2M3: 83.79% / E2M1: 82.23%; verstreken 8.7 min; resterend train circa 7.3 min
+15:01:39 Epoch 36: batch 1750/3125; E4M3: 91.81% / E2M3: 83.72% / E2M1: 82.18%; verstreken 8.9 min; resterend train circa 7.0 min
+15:01:55 Epoch 36: batch 1800/3125; E4M3: 91.77% / E2M3: 83.69% / E2M1: 82.14%; verstreken 9.2 min; resterend train circa 6.8 min
+15:02:10 Epoch 36: batch 1850/3125; E4M3: 91.70% / E2M3: 83.59% / E2M1: 82.04%; verstreken 9.5 min; resterend train circa 6.5 min
+15:02:25 Epoch 36: batch 1900/3125; E4M3: 91.65% / E2M3: 83.55% / E2M1: 82.02%; verstreken 9.7 min; resterend train circa 6.3 min
+15:02:40 Epoch 36: batch 1950/3125; E4M3: 91.62% / E2M3: 83.52% / E2M1: 81.99%; verstreken 10.0 min; resterend train circa 6.0 min
+15:02:55 Epoch 36: batch 2000/3125; E4M3: 91.58% / E2M3: 83.43% / E2M1: 81.90%; verstreken 10.2 min; resterend train circa 5.7 min
+15:03:10 Epoch 36: batch 2050/3125; E4M3: 91.52% / E2M3: 83.35% / E2M1: 81.83%; verstreken 10.5 min; resterend train circa 5.5 min
+15:03:25 Epoch 36: batch 2100/3125; E4M3: 91.46% / E2M3: 83.30% / E2M1: 81.79%; verstreken 10.7 min; resterend train circa 5.2 min
+15:03:41 Epoch 36: batch 2150/3125; E4M3: 91.40% / E2M3: 83.18% / E2M1: 81.69%; verstreken 11.0 min; resterend train circa 5.0 min
+15:03:56 Epoch 36: batch 2200/3125; E4M3: 91.37% / E2M3: 83.13% / E2M1: 81.63%; verstreken 11.2 min; resterend train circa 4.7 min
+15:04:11 Epoch 36: batch 2250/3125; E4M3: 91.33% / E2M3: 83.10% / E2M1: 81.60%; verstreken 11.5 min; resterend train circa 4.5 min
+15:04:26 Epoch 36: batch 2300/3125; E4M3: 91.30% / E2M3: 83.10% / E2M1: 81.60%; verstreken 11.7 min; resterend train circa 4.2 min
+15:04:41 Epoch 36: batch 2350/3125; E4M3: 91.28% / E2M3: 83.04% / E2M1: 81.54%; verstreken 12.0 min; resterend train circa 3.9 min
+15:04:56 Epoch 36: batch 2400/3125; E4M3: 91.21% / E2M3: 82.93% / E2M1: 81.44%; verstreken 12.2 min; resterend train circa 3.7 min
+15:05:11 Epoch 36: batch 2450/3125; E4M3: 91.19% / E2M3: 82.88% / E2M1: 81.41%; verstreken 12.5 min; resterend train circa 3.4 min
+15:05:26 Epoch 36: batch 2500/3125; E4M3: 91.17% / E2M3: 82.85% / E2M1: 81.39%; verstreken 12.7 min; resterend train circa 3.2 min
+15:05:41 Epoch 36: batch 2550/3125; E4M3: 91.15% / E2M3: 82.86% / E2M1: 81.39%; verstreken 13.0 min; resterend train circa 2.9 min
+15:05:56 Epoch 36: batch 2600/3125; E4M3: 91.11% / E2M3: 82.79% / E2M1: 81.32%; verstreken 13.2 min; resterend train circa 2.7 min
+15:06:11 Epoch 36: batch 2650/3125; E4M3: 91.06% / E2M3: 82.74% / E2M1: 81.27%; verstreken 13.5 min; resterend train circa 2.4 min
+15:06:26 Epoch 36: batch 2700/3125; E4M3: 91.02% / E2M3: 82.72% / E2M1: 81.22%; verstreken 13.7 min; resterend train circa 2.2 min
+15:06:42 Epoch 36: batch 2750/3125; E4M3: 91.00% / E2M3: 82.70% / E2M1: 81.20%; verstreken 14.0 min; resterend train circa 1.9 min
+15:06:57 Epoch 36: batch 2800/3125; E4M3: 90.96% / E2M3: 82.67% / E2M1: 81.17%; verstreken 14.2 min; resterend train circa 1.7 min
+15:07:12 Epoch 36: batch 2850/3125; E4M3: 90.94% / E2M3: 82.63% / E2M1: 81.13%; verstreken 14.5 min; resterend train circa 1.4 min
+15:07:27 Epoch 36: batch 2900/3125; E4M3: 90.90% / E2M3: 82.55% / E2M1: 81.07%; verstreken 14.7 min; resterend train circa 1.1 min
+15:07:42 Epoch 36: batch 2950/3125; E4M3: 90.87% / E2M3: 82.53% / E2M1: 81.04%; verstreken 15.0 min; resterend train circa 0.9 min
+15:07:57 Epoch 36: batch 3000/3125; E4M3: 90.85% / E2M3: 82.50% / E2M1: 81.00%; verstreken 15.2 min; resterend train circa 0.6 min
+15:08:12 Epoch 36: batch 3050/3125; E4M3: 90.80% / E2M3: 82.45% / E2M1: 80.95%; verstreken 15.5 min; resterend train circa 0.4 min
+15:08:27 Epoch 36: batch 3100/3125; E4M3: 90.79% / E2M3: 82.41% / E2M1: 80.93%; verstreken 15.7 min; resterend train circa 0.1 min
+15:08:35 Epoch 36: batch 3125/3125; E4M3: 90.77% / E2M3: 82.39% / E2M1: 80.90%; verstreken 15.9 min; resterend train circa 0.0 min
+15:08:40 BN-kalibratie: 32/10000 trainingsbeelden.
+15:08:42 BN-kalibratie: 3200/10000 trainingsbeelden.
+15:08:44 BN-kalibratie: 6400/10000 trainingsbeelden.
+15:08:46 BN-kalibratie: 9600/10000 trainingsbeelden.
+15:08:51 Epoch 36: validatiebatch 1/313, vier precisies.
+15:09:11 Epoch 36: validatiebatch 100/313, vier precisies.
+15:09:31 Epoch 36: validatiebatch 200/313, vier precisies.
+15:09:52 Epoch 36: validatiebatch 300/313, vier precisies.
+15:09:55 Epoch 36: validatiebatch 313/313, vier precisies.
+15:09:56 Epoch 36 opgeslagen. Val: E4M3=57.16%; E2M3=54.74%; E2M1=54.10%; FP32=57.56%
+15:10:04 Epoch 37: batch 1/3125; E4M3: 100.00% / E2M3: 84.38% / E2M1: 81.25%; verstreken 0.1 min; resterend train circa 203.1 min
+15:10:05 Epoch 37: batch 2/3125; E4M3: 100.00% / E2M3: 90.62% / E2M1: 87.50%; verstreken 0.1 min; resterend train circa 109.5 min
+15:10:05 Epoch 37: batch 3/3125; E4M3: 95.83% / E2M3: 87.50% / E2M1: 84.38%; verstreken 0.1 min; resterend train circa 78.3 min
+15:10:19 Epoch 37: batch 50/3125; E4M3: 93.06% / E2M3: 85.12% / E2M1: 83.75%; verstreken 0.3 min; resterend train circa 19.2 min
+15:10:34 Epoch 37: batch 100/3125; E4M3: 92.84% / E2M3: 85.09% / E2M1: 83.88%; verstreken 0.6 min; resterend train circa 17.1 min
+15:10:49 Epoch 37: batch 150/3125; E4M3: 93.15% / E2M3: 85.44% / E2M1: 84.19%; verstreken 0.8 min; resterend train circa 16.2 min
+15:11:04 Epoch 37: batch 200/3125; E4M3: 93.19% / E2M3: 85.86% / E2M1: 84.42%; verstreken 1.1 min; resterend train circa 15.6 min
+15:11:19 Epoch 37: batch 250/3125; E4M3: 93.16% / E2M3: 85.74% / E2M1: 84.30%; verstreken 1.3 min; resterend train circa 15.2 min
+15:11:35 Epoch 37: batch 300/3125; E4M3: 93.09% / E2M3: 85.71% / E2M1: 84.38%; verstreken 1.6 min; resterend train circa 14.8 min
+15:11:50 Epoch 37: batch 350/3125; E4M3: 93.11% / E2M3: 85.64% / E2M1: 84.21%; verstreken 1.8 min; resterend train circa 14.4 min
+15:12:05 Epoch 37: batch 400/3125; E4M3: 92.99% / E2M3: 85.52% / E2M1: 84.03%; verstreken 2.1 min; resterend train circa 14.1 min
+15:12:20 Epoch 37: batch 450/3125; E4M3: 93.04% / E2M3: 85.31% / E2M1: 83.83%; verstreken 2.3 min; resterend train circa 13.8 min
+15:12:35 Epoch 37: batch 500/3125; E4M3: 93.09% / E2M3: 85.26% / E2M1: 83.84%; verstreken 2.6 min; resterend train circa 13.5 min
+15:12:50 Epoch 37: batch 550/3125; E4M3: 93.15% / E2M3: 85.25% / E2M1: 83.85%; verstreken 2.8 min; resterend train circa 13.2 min
+15:13:05 Epoch 37: batch 600/3125; E4M3: 93.21% / E2M3: 85.23% / E2M1: 83.87%; verstreken 3.1 min; resterend train circa 12.9 min
+15:13:20 Epoch 37: batch 650/3125; E4M3: 93.12% / E2M3: 85.11% / E2M1: 83.71%; verstreken 3.3 min; resterend train circa 12.7 min
+15:13:35 Epoch 37: batch 700/3125; E4M3: 93.11% / E2M3: 85.11% / E2M1: 83.77%; verstreken 3.6 min; resterend train circa 12.4 min
+15:13:50 Epoch 37: batch 750/3125; E4M3: 93.16% / E2M3: 85.12% / E2M1: 83.80%; verstreken 3.8 min; resterend train circa 12.1 min
+15:14:05 Epoch 37: batch 800/3125; E4M3: 93.14% / E2M3: 85.00% / E2M1: 83.69%; verstreken 4.1 min; resterend train circa 11.9 min
+15:14:20 Epoch 37: batch 850/3125; E4M3: 93.17% / E2M3: 85.06% / E2M1: 83.79%; verstreken 4.3 min; resterend train circa 11.6 min
+15:14:36 Epoch 37: batch 900/3125; E4M3: 93.16% / E2M3: 85.11% / E2M1: 83.83%; verstreken 4.6 min; resterend train circa 11.3 min
+15:14:51 Epoch 37: batch 950/3125; E4M3: 93.10% / E2M3: 85.09% / E2M1: 83.79%; verstreken 4.8 min; resterend train circa 11.1 min
+15:15:06 Epoch 37: batch 1000/3125; E4M3: 93.09% / E2M3: 85.12% / E2M1: 83.79%; verstreken 5.1 min; resterend train circa 10.8 min
+15:15:21 Epoch 37: batch 1050/3125; E4M3: 92.99% / E2M3: 85.00% / E2M1: 83.69%; verstreken 5.3 min; resterend train circa 10.6 min
+15:15:36 Epoch 37: batch 1100/3125; E4M3: 93.04% / E2M3: 84.99% / E2M1: 83.69%; verstreken 5.6 min; resterend train circa 10.3 min
+15:15:51 Epoch 37: batch 1150/3125; E4M3: 92.99% / E2M3: 84.89% / E2M1: 83.58%; verstreken 5.8 min; resterend train circa 10.0 min
+15:16:06 Epoch 37: batch 1200/3125; E4M3: 92.93% / E2M3: 84.78% / E2M1: 83.47%; verstreken 6.1 min; resterend train circa 9.8 min
+15:16:21 Epoch 37: batch 1250/3125; E4M3: 92.89% / E2M3: 84.70% / E2M1: 83.39%; verstreken 6.3 min; resterend train circa 9.5 min
+15:16:36 Epoch 37: batch 1300/3125; E4M3: 92.86% / E2M3: 84.62% / E2M1: 83.27%; verstreken 6.6 min; resterend train circa 9.3 min
+15:16:51 Epoch 37: batch 1350/3125; E4M3: 92.80% / E2M3: 84.50% / E2M1: 83.13%; verstreken 6.9 min; resterend train circa 9.0 min
+15:17:06 Epoch 37: batch 1400/3125; E4M3: 92.75% / E2M3: 84.46% / E2M1: 83.08%; verstreken 7.1 min; resterend train circa 8.8 min
+15:17:22 Epoch 37: batch 1450/3125; E4M3: 92.73% / E2M3: 84.41% / E2M1: 83.05%; verstreken 7.4 min; resterend train circa 8.5 min
+15:17:37 Epoch 37: batch 1500/3125; E4M3: 92.67% / E2M3: 84.38% / E2M1: 83.03%; verstreken 7.6 min; resterend train circa 8.2 min
+15:17:52 Epoch 37: batch 1550/3125; E4M3: 92.65% / E2M3: 84.34% / E2M1: 83.01%; verstreken 7.9 min; resterend train circa 8.0 min
+15:18:07 Epoch 37: batch 1600/3125; E4M3: 92.60% / E2M3: 84.32% / E2M1: 82.98%; verstreken 8.1 min; resterend train circa 7.7 min
+15:18:22 Epoch 37: batch 1650/3125; E4M3: 92.52% / E2M3: 84.20% / E2M1: 82.88%; verstreken 8.4 min; resterend train circa 7.5 min
+15:18:37 Epoch 37: batch 1700/3125; E4M3: 92.47% / E2M3: 84.10% / E2M1: 82.78%; verstreken 8.6 min; resterend train circa 7.2 min
+15:18:52 Epoch 37: batch 1750/3125; E4M3: 92.45% / E2M3: 84.04% / E2M1: 82.72%; verstreken 8.9 min; resterend train circa 7.0 min
+15:19:07 Epoch 37: batch 1800/3125; E4M3: 92.42% / E2M3: 84.05% / E2M1: 82.73%; verstreken 9.1 min; resterend train circa 6.7 min
+15:19:22 Epoch 37: batch 1850/3125; E4M3: 92.42% / E2M3: 84.04% / E2M1: 82.73%; verstreken 9.4 min; resterend train circa 6.5 min
+15:19:38 Epoch 37: batch 1900/3125; E4M3: 92.40% / E2M3: 84.09% / E2M1: 82.76%; verstreken 9.6 min; resterend train circa 6.2 min
+15:19:53 Epoch 37: batch 1950/3125; E4M3: 92.38% / E2M3: 84.10% / E2M1: 82.78%; verstreken 9.9 min; resterend train circa 5.9 min
+15:20:08 Epoch 37: batch 2000/3125; E4M3: 92.36% / E2M3: 84.08% / E2M1: 82.76%; verstreken 10.1 min; resterend train circa 5.7 min
+15:20:23 Epoch 37: batch 2050/3125; E4M3: 92.32% / E2M3: 84.03% / E2M1: 82.69%; verstreken 10.4 min; resterend train circa 5.4 min
+15:20:38 Epoch 37: batch 2100/3125; E4M3: 92.29% / E2M3: 83.97% / E2M1: 82.64%; verstreken 10.6 min; resterend train circa 5.2 min
+15:20:53 Epoch 37: batch 2150/3125; E4M3: 92.26% / E2M3: 83.96% / E2M1: 82.61%; verstreken 10.9 min; resterend train circa 4.9 min
+15:21:08 Epoch 37: batch 2200/3125; E4M3: 92.23% / E2M3: 83.88% / E2M1: 82.55%; verstreken 11.1 min; resterend train circa 4.7 min
+15:21:23 Epoch 37: batch 2250/3125; E4M3: 92.19% / E2M3: 83.84% / E2M1: 82.51%; verstreken 11.4 min; resterend train circa 4.4 min
+15:21:39 Epoch 37: batch 2300/3125; E4M3: 92.18% / E2M3: 83.81% / E2M1: 82.48%; verstreken 11.6 min; resterend train circa 4.2 min
+15:21:54 Epoch 37: batch 2350/3125; E4M3: 92.14% / E2M3: 83.83% / E2M1: 82.49%; verstreken 11.9 min; resterend train circa 3.9 min
+15:22:09 Epoch 37: batch 2400/3125; E4M3: 92.11% / E2M3: 83.77% / E2M1: 82.45%; verstreken 12.1 min; resterend train circa 3.7 min
+15:22:24 Epoch 37: batch 2450/3125; E4M3: 92.05% / E2M3: 83.70% / E2M1: 82.37%; verstreken 12.4 min; resterend train circa 3.4 min
+15:22:39 Epoch 37: batch 2500/3125; E4M3: 92.01% / E2M3: 83.66% / E2M1: 82.33%; verstreken 12.6 min; resterend train circa 3.2 min
+15:22:54 Epoch 37: batch 2550/3125; E4M3: 92.00% / E2M3: 83.66% / E2M1: 82.32%; verstreken 12.9 min; resterend train circa 2.9 min
+15:23:09 Epoch 37: batch 2600/3125; E4M3: 91.96% / E2M3: 83.59% / E2M1: 82.25%; verstreken 13.2 min; resterend train circa 2.7 min
+15:23:25 Epoch 37: batch 2650/3125; E4M3: 91.92% / E2M3: 83.54% / E2M1: 82.21%; verstreken 13.4 min; resterend train circa 2.4 min
+15:23:40 Epoch 37: batch 2700/3125; E4M3: 91.89% / E2M3: 83.49% / E2M1: 82.18%; verstreken 13.7 min; resterend train circa 2.1 min
+15:23:55 Epoch 37: batch 2750/3125; E4M3: 91.85% / E2M3: 83.42% / E2M1: 82.14%; verstreken 13.9 min; resterend train circa 1.9 min
+15:24:10 Epoch 37: batch 2800/3125; E4M3: 91.82% / E2M3: 83.41% / E2M1: 82.11%; verstreken 14.2 min; resterend train circa 1.6 min
+15:24:25 Epoch 37: batch 2850/3125; E4M3: 91.79% / E2M3: 83.38% / E2M1: 82.08%; verstreken 14.4 min; resterend train circa 1.4 min
+15:24:40 Epoch 37: batch 2900/3125; E4M3: 91.77% / E2M3: 83.37% / E2M1: 82.06%; verstreken 14.7 min; resterend train circa 1.1 min
+15:24:55 Epoch 37: batch 2950/3125; E4M3: 91.76% / E2M3: 83.34% / E2M1: 82.03%; verstreken 14.9 min; resterend train circa 0.9 min
+15:25:10 Epoch 37: batch 3000/3125; E4M3: 91.71% / E2M3: 83.27% / E2M1: 81.98%; verstreken 15.2 min; resterend train circa 0.6 min
+15:25:25 Epoch 37: batch 3050/3125; E4M3: 91.68% / E2M3: 83.26% / E2M1: 81.97%; verstreken 15.4 min; resterend train circa 0.4 min
+15:25:41 Epoch 37: batch 3100/3125; E4M3: 91.66% / E2M3: 83.22% / E2M1: 81.94%; verstreken 15.7 min; resterend train circa 0.1 min
+15:25:48 Epoch 37: batch 3125/3125; E4M3: 91.64% / E2M3: 83.20% / E2M1: 81.92%; verstreken 15.8 min; resterend train circa 0.0 min
+15:25:53 BN-kalibratie: 32/10000 trainingsbeelden.
+15:25:55 BN-kalibratie: 3200/10000 trainingsbeelden.
+15:25:57 BN-kalibratie: 6400/10000 trainingsbeelden.
+15:26:00 BN-kalibratie: 9600/10000 trainingsbeelden.
+15:26:04 Epoch 37: validatiebatch 1/313, vier precisies.
+15:26:24 Epoch 37: validatiebatch 100/313, vier precisies.
+15:26:45 Epoch 37: validatiebatch 200/313, vier precisies.
+15:27:06 Epoch 37: validatiebatch 300/313, vier precisies.
+15:27:08 Epoch 37: validatiebatch 313/313, vier precisies.
+15:27:09 Epoch 37 opgeslagen. Val: E4M3=56.78%; E2M3=54.18%; E2M1=53.79%; FP32=57.20%
+15:27:17 Epoch 38: batch 1/3125; E4M3: 96.88% / E2M3: 81.25% / E2M1: 78.12%; verstreken 0.1 min; resterend train circa 200.0 min
+15:27:18 Epoch 38: batch 2/3125; E4M3: 84.38% / E2M3: 82.81% / E2M1: 81.25%; verstreken 0.1 min; resterend train circa 107.8 min
+15:27:18 Epoch 38: batch 3/3125; E4M3: 85.42% / E2M3: 82.29% / E2M1: 81.25%; verstreken 0.1 min; resterend train circa 77.3 min
+15:27:32 Epoch 38: batch 50/3125; E4M3: 93.19% / E2M3: 85.06% / E2M1: 84.00%; verstreken 0.3 min; resterend train circa 19.2 min
+15:27:47 Epoch 38: batch 100/3125; E4M3: 93.50% / E2M3: 85.12% / E2M1: 83.59%; verstreken 0.6 min; resterend train circa 17.0 min
+15:28:02 Epoch 38: batch 150/3125; E4M3: 93.94% / E2M3: 86.04% / E2M1: 84.65%; verstreken 0.8 min; resterend train circa 16.1 min
+15:28:17 Epoch 38: batch 200/3125; E4M3: 94.20% / E2M3: 86.30% / E2M1: 84.95%; verstreken 1.1 min; resterend train circa 15.6 min
+15:28:33 Epoch 38: batch 250/3125; E4M3: 94.19% / E2M3: 86.21% / E2M1: 84.81%; verstreken 1.3 min; resterend train circa 15.2 min
+15:28:48 Epoch 38: batch 300/3125; E4M3: 94.21% / E2M3: 86.20% / E2M1: 84.79%; verstreken 1.6 min; resterend train circa 14.8 min
+15:29:03 Epoch 38: batch 350/3125; E4M3: 94.19% / E2M3: 86.17% / E2M1: 84.79%; verstreken 1.8 min; resterend train circa 14.5 min
+15:29:18 Epoch 38: batch 400/3125; E4M3: 94.25% / E2M3: 86.34% / E2M1: 84.86%; verstreken 2.1 min; resterend train circa 14.2 min
+15:29:33 Epoch 38: batch 450/3125; E4M3: 94.16% / E2M3: 86.14% / E2M1: 84.60%; verstreken 2.3 min; resterend train circa 13.9 min
+15:29:49 Epoch 38: batch 500/3125; E4M3: 94.17% / E2M3: 86.14% / E2M1: 84.58%; verstreken 2.6 min; resterend train circa 13.6 min
+15:30:04 Epoch 38: batch 550/3125; E4M3: 94.15% / E2M3: 86.06% / E2M1: 84.47%; verstreken 2.8 min; resterend train circa 13.3 min
+15:30:20 Epoch 38: batch 600/3125; E4M3: 94.10% / E2M3: 86.06% / E2M1: 84.41%; verstreken 3.1 min; resterend train circa 13.1 min
+15:30:35 Epoch 38: batch 650/3125; E4M3: 94.07% / E2M3: 86.09% / E2M1: 84.43%; verstreken 3.4 min; resterend train circa 12.8 min
+15:30:50 Epoch 38: batch 700/3125; E4M3: 94.17% / E2M3: 86.14% / E2M1: 84.50%; verstreken 3.6 min; resterend train circa 12.5 min
+15:31:06 Epoch 38: batch 750/3125; E4M3: 94.08% / E2M3: 86.08% / E2M1: 84.45%; verstreken 3.9 min; resterend train circa 12.2 min
+15:31:21 Epoch 38: batch 800/3125; E4M3: 94.05% / E2M3: 85.98% / E2M1: 84.38%; verstreken 4.1 min; resterend train circa 12.0 min
+15:31:36 Epoch 38: batch 850/3125; E4M3: 93.98% / E2M3: 85.90% / E2M1: 84.33%; verstreken 4.4 min; resterend train circa 11.7 min
+15:31:51 Epoch 38: batch 900/3125; E4M3: 93.91% / E2M3: 85.78% / E2M1: 84.22%; verstreken 4.6 min; resterend train circa 11.4 min
+15:32:06 Epoch 38: batch 950/3125; E4M3: 93.86% / E2M3: 85.79% / E2M1: 84.26%; verstreken 4.9 min; resterend train circa 11.2 min
+15:32:21 Epoch 38: batch 1000/3125; E4M3: 93.91% / E2M3: 85.81% / E2M1: 84.28%; verstreken 5.1 min; resterend train circa 10.9 min
+15:32:36 Epoch 38: batch 1050/3125; E4M3: 93.88% / E2M3: 85.83% / E2M1: 84.32%; verstreken 5.4 min; resterend train circa 10.6 min
+15:32:51 Epoch 38: batch 1100/3125; E4M3: 93.79% / E2M3: 85.79% / E2M1: 84.26%; verstreken 5.6 min; resterend train circa 10.4 min
+15:33:06 Epoch 38: batch 1150/3125; E4M3: 93.80% / E2M3: 85.77% / E2M1: 84.26%; verstreken 5.9 min; resterend train circa 10.1 min
+15:33:22 Epoch 38: batch 1200/3125; E4M3: 93.77% / E2M3: 85.79% / E2M1: 84.30%; verstreken 6.1 min; resterend train circa 9.8 min
+15:33:37 Epoch 38: batch 1250/3125; E4M3: 93.77% / E2M3: 85.77% / E2M1: 84.29%; verstreken 6.4 min; resterend train circa 9.6 min
+15:33:52 Epoch 38: batch 1300/3125; E4M3: 93.73% / E2M3: 85.75% / E2M1: 84.30%; verstreken 6.6 min; resterend train circa 9.3 min
+15:34:07 Epoch 38: batch 1350/3125; E4M3: 93.70% / E2M3: 85.72% / E2M1: 84.23%; verstreken 6.9 min; resterend train circa 9.1 min
+15:34:22 Epoch 38: batch 1400/3125; E4M3: 93.65% / E2M3: 85.67% / E2M1: 84.17%; verstreken 7.1 min; resterend train circa 8.8 min
+15:34:37 Epoch 38: batch 1450/3125; E4M3: 93.64% / E2M3: 85.64% / E2M1: 84.14%; verstreken 7.4 min; resterend train circa 8.5 min
+15:34:52 Epoch 38: batch 1500/3125; E4M3: 93.58% / E2M3: 85.59% / E2M1: 84.10%; verstreken 7.6 min; resterend train circa 8.3 min
+15:35:07 Epoch 38: batch 1550/3125; E4M3: 93.54% / E2M3: 85.57% / E2M1: 84.06%; verstreken 7.9 min; resterend train circa 8.0 min
+15:35:23 Epoch 38: batch 1600/3125; E4M3: 93.52% / E2M3: 85.54% / E2M1: 84.03%; verstreken 8.1 min; resterend train circa 7.8 min
+15:35:38 Epoch 38: batch 1650/3125; E4M3: 93.51% / E2M3: 85.48% / E2M1: 83.97%; verstreken 8.4 min; resterend train circa 7.5 min
+15:35:53 Epoch 38: batch 1700/3125; E4M3: 93.47% / E2M3: 85.42% / E2M1: 83.90%; verstreken 8.7 min; resterend train circa 7.3 min
+15:36:08 Epoch 38: batch 1750/3125; E4M3: 93.44% / E2M3: 85.36% / E2M1: 83.83%; verstreken 8.9 min; resterend train circa 7.0 min
+15:36:23 Epoch 38: batch 1800/3125; E4M3: 93.40% / E2M3: 85.31% / E2M1: 83.77%; verstreken 9.2 min; resterend train circa 6.7 min
+15:36:38 Epoch 38: batch 1850/3125; E4M3: 93.39% / E2M3: 85.26% / E2M1: 83.72%; verstreken 9.4 min; resterend train circa 6.5 min
+15:36:53 Epoch 38: batch 1900/3125; E4M3: 93.35% / E2M3: 85.19% / E2M1: 83.67%; verstreken 9.7 min; resterend train circa 6.2 min
+15:37:08 Epoch 38: batch 1950/3125; E4M3: 93.29% / E2M3: 85.10% / E2M1: 83.57%; verstreken 9.9 min; resterend train circa 6.0 min
+15:37:24 Epoch 38: batch 2000/3125; E4M3: 93.27% / E2M3: 85.10% / E2M1: 83.59%; verstreken 10.2 min; resterend train circa 5.7 min
+15:37:39 Epoch 38: batch 2050/3125; E4M3: 93.24% / E2M3: 85.11% / E2M1: 83.59%; verstreken 10.4 min; resterend train circa 5.5 min
+15:37:54 Epoch 38: batch 2100/3125; E4M3: 93.22% / E2M3: 85.09% / E2M1: 83.57%; verstreken 10.7 min; resterend train circa 5.2 min
+15:38:09 Epoch 38: batch 2150/3125; E4M3: 93.22% / E2M3: 85.07% / E2M1: 83.57%; verstreken 10.9 min; resterend train circa 5.0 min
+15:38:24 Epoch 38: batch 2200/3125; E4M3: 93.20% / E2M3: 85.04% / E2M1: 83.53%; verstreken 11.2 min; resterend train circa 4.7 min
+15:38:39 Epoch 38: batch 2250/3125; E4M3: 93.16% / E2M3: 84.99% / E2M1: 83.49%; verstreken 11.4 min; resterend train circa 4.4 min
+15:38:54 Epoch 38: batch 2300/3125; E4M3: 93.14% / E2M3: 84.96% / E2M1: 83.48%; verstreken 11.7 min; resterend train circa 4.2 min
+15:39:09 Epoch 38: batch 2350/3125; E4M3: 93.08% / E2M3: 84.92% / E2M1: 83.45%; verstreken 11.9 min; resterend train circa 3.9 min
+15:39:25 Epoch 38: batch 2400/3125; E4M3: 93.04% / E2M3: 84.85% / E2M1: 83.39%; verstreken 12.2 min; resterend train circa 3.7 min
+15:39:40 Epoch 38: batch 2450/3125; E4M3: 92.99% / E2M3: 84.78% / E2M1: 83.32%; verstreken 12.4 min; resterend train circa 3.4 min
+15:39:55 Epoch 38: batch 2500/3125; E4M3: 92.97% / E2M3: 84.76% / E2M1: 83.31%; verstreken 12.7 min; resterend train circa 3.2 min
+15:40:10 Epoch 38: batch 2550/3125; E4M3: 92.93% / E2M3: 84.73% / E2M1: 83.27%; verstreken 12.9 min; resterend train circa 2.9 min
+15:40:25 Epoch 38: batch 2600/3125; E4M3: 92.88% / E2M3: 84.67% / E2M1: 83.22%; verstreken 13.2 min; resterend train circa 2.7 min
+15:40:40 Epoch 38: batch 2650/3125; E4M3: 92.83% / E2M3: 84.62% / E2M1: 83.17%; verstreken 13.4 min; resterend train circa 2.4 min
+15:40:55 Epoch 38: batch 2700/3125; E4M3: 92.80% / E2M3: 84.59% / E2M1: 83.15%; verstreken 13.7 min; resterend train circa 2.2 min
+15:41:10 Epoch 38: batch 2750/3125; E4M3: 92.78% / E2M3: 84.52% / E2M1: 83.10%; verstreken 13.9 min; resterend train circa 1.9 min
+15:41:25 Epoch 38: batch 2800/3125; E4M3: 92.74% / E2M3: 84.49% / E2M1: 83.05%; verstreken 14.2 min; resterend train circa 1.6 min
+15:41:40 Epoch 38: batch 2850/3125; E4M3: 92.72% / E2M3: 84.44% / E2M1: 83.01%; verstreken 14.4 min; resterend train circa 1.4 min
+15:41:55 Epoch 38: batch 2900/3125; E4M3: 92.69% / E2M3: 84.41% / E2M1: 82.99%; verstreken 14.7 min; resterend train circa 1.1 min
+15:42:10 Epoch 38: batch 2950/3125; E4M3: 92.66% / E2M3: 84.36% / E2M1: 82.95%; verstreken 14.9 min; resterend train circa 0.9 min
+15:42:26 Epoch 38: batch 3000/3125; E4M3: 92.61% / E2M3: 84.32% / E2M1: 82.91%; verstreken 15.2 min; resterend train circa 0.6 min
+15:42:41 Epoch 38: batch 3050/3125; E4M3: 92.58% / E2M3: 84.28% / E2M1: 82.87%; verstreken 15.5 min; resterend train circa 0.4 min
+15:42:56 Epoch 38: batch 3100/3125; E4M3: 92.55% / E2M3: 84.26% / E2M1: 82.85%; verstreken 15.7 min; resterend train circa 0.1 min
+15:43:03 Epoch 38: batch 3125/3125; E4M3: 92.53% / E2M3: 84.23% / E2M1: 82.84%; verstreken 15.8 min; resterend train circa 0.0 min
+15:43:08 BN-kalibratie: 32/10000 trainingsbeelden.
+15:43:10 BN-kalibratie: 3200/10000 trainingsbeelden.
+15:43:12 BN-kalibratie: 6400/10000 trainingsbeelden.
+15:43:14 BN-kalibratie: 9600/10000 trainingsbeelden.
+15:43:19 Epoch 38: validatiebatch 1/313, vier precisies.
+15:43:39 Epoch 38: validatiebatch 100/313, vier precisies.
+15:44:00 Epoch 38: validatiebatch 200/313, vier precisies.
+15:44:20 Epoch 38: validatiebatch 300/313, vier precisies.
+15:44:23 Epoch 38: validatiebatch 313/313, vier precisies.
+15:44:24 Epoch 38 opgeslagen. Val: E4M3=56.69%; E2M3=53.83%; E2M1=53.28%; FP32=57.75%
+15:44:32 Epoch 39: batch 1/3125; E4M3: 100.00% / E2M3: 84.38% / E2M1: 84.38%; verstreken 0.1 min; resterend train circa 201.4 min
+15:44:32 Epoch 39: batch 2/3125; E4M3: 96.88% / E2M3: 81.25% / E2M1: 81.25%; verstreken 0.1 min; resterend train circa 108.6 min
+15:44:33 Epoch 39: batch 3/3125; E4M3: 92.71% / E2M3: 79.17% / E2M1: 80.21%; verstreken 0.1 min; resterend train circa 77.7 min
+15:44:47 Epoch 39: batch 50/3125; E4M3: 93.75% / E2M3: 86.25% / E2M1: 84.44%; verstreken 0.3 min; resterend train circa 19.1 min
+15:45:02 Epoch 39: batch 100/3125; E4M3: 93.94% / E2M3: 86.81% / E2M1: 85.06%; verstreken 0.6 min; resterend train circa 17.0 min
+15:45:17 Epoch 39: batch 150/3125; E4M3: 94.17% / E2M3: 86.85% / E2M1: 85.27%; verstreken 0.8 min; resterend train circa 16.1 min
+15:45:32 Epoch 39: batch 200/3125; E4M3: 94.45% / E2M3: 87.20% / E2M1: 85.66%; verstreken 1.1 min; resterend train circa 15.6 min
+15:45:47 Epoch 39: batch 250/3125; E4M3: 94.45% / E2M3: 87.06% / E2M1: 85.54%; verstreken 1.3 min; resterend train circa 15.2 min
+15:46:02 Epoch 39: batch 300/3125; E4M3: 94.50% / E2M3: 87.32% / E2M1: 85.76%; verstreken 1.6 min; resterend train circa 14.8 min
+15:46:17 Epoch 39: batch 350/3125; E4M3: 94.43% / E2M3: 87.27% / E2M1: 85.72%; verstreken 1.8 min; resterend train circa 14.4 min
+15:46:32 Epoch 39: batch 400/3125; E4M3: 94.42% / E2M3: 87.21% / E2M1: 85.62%; verstreken 2.1 min; resterend train circa 14.1 min
+15:46:48 Epoch 39: batch 450/3125; E4M3: 94.39% / E2M3: 87.15% / E2M1: 85.55%; verstreken 2.3 min; resterend train circa 13.8 min
+15:47:03 Epoch 39: batch 500/3125; E4M3: 94.46% / E2M3: 87.12% / E2M1: 85.46%; verstreken 2.6 min; resterend train circa 13.5 min
+15:47:18 Epoch 39: batch 550/3125; E4M3: 94.34% / E2M3: 87.12% / E2M1: 85.35%; verstreken 2.8 min; resterend train circa 13.2 min
+15:47:33 Epoch 39: batch 600/3125; E4M3: 94.33% / E2M3: 87.13% / E2M1: 85.40%; verstreken 3.1 min; resterend train circa 13.0 min
+15:47:48 Epoch 39: batch 650/3125; E4M3: 94.37% / E2M3: 87.05% / E2M1: 85.33%; verstreken 3.3 min; resterend train circa 12.7 min
+15:48:03 Epoch 39: batch 700/3125; E4M3: 94.35% / E2M3: 87.10% / E2M1: 85.37%; verstreken 3.6 min; resterend train circa 12.4 min
+15:48:18 Epoch 39: batch 750/3125; E4M3: 94.33% / E2M3: 87.06% / E2M1: 85.31%; verstreken 3.8 min; resterend train circa 12.1 min
+15:48:33 Epoch 39: batch 800/3125; E4M3: 94.30% / E2M3: 86.93% / E2M1: 85.21%; verstreken 4.1 min; resterend train circa 11.9 min
+15:48:48 Epoch 39: batch 850/3125; E4M3: 94.31% / E2M3: 86.92% / E2M1: 85.24%; verstreken 4.3 min; resterend train circa 11.6 min
+15:49:04 Epoch 39: batch 900/3125; E4M3: 94.32% / E2M3: 86.95% / E2M1: 85.30%; verstreken 4.6 min; resterend train circa 11.3 min
+15:49:19 Epoch 39: batch 950/3125; E4M3: 94.29% / E2M3: 86.84% / E2M1: 85.21%; verstreken 4.8 min; resterend train circa 11.1 min
+15:49:34 Epoch 39: batch 1000/3125; E4M3: 94.26% / E2M3: 86.76% / E2M1: 85.12%; verstreken 5.1 min; resterend train circa 10.8 min
+15:49:49 Epoch 39: batch 1050/3125; E4M3: 94.23% / E2M3: 86.76% / E2M1: 85.10%; verstreken 5.3 min; resterend train circa 10.6 min
+15:50:04 Epoch 39: batch 1100/3125; E4M3: 94.14% / E2M3: 86.66% / E2M1: 85.02%; verstreken 5.6 min; resterend train circa 10.3 min
+15:50:19 Epoch 39: batch 1150/3125; E4M3: 94.09% / E2M3: 86.59% / E2M1: 84.95%; verstreken 5.8 min; resterend train circa 10.0 min
+15:50:34 Epoch 39: batch 1200/3125; E4M3: 94.09% / E2M3: 86.54% / E2M1: 84.92%; verstreken 6.1 min; resterend train circa 9.8 min
+15:50:49 Epoch 39: batch 1250/3125; E4M3: 94.08% / E2M3: 86.47% / E2M1: 84.85%; verstreken 6.3 min; resterend train circa 9.5 min
+15:51:04 Epoch 39: batch 1300/3125; E4M3: 94.10% / E2M3: 86.46% / E2M1: 84.87%; verstreken 6.6 min; resterend train circa 9.3 min
+15:51:19 Epoch 39: batch 1350/3125; E4M3: 94.05% / E2M3: 86.38% / E2M1: 84.78%; verstreken 6.9 min; resterend train circa 9.0 min
+15:51:34 Epoch 39: batch 1400/3125; E4M3: 94.05% / E2M3: 86.36% / E2M1: 84.78%; verstreken 7.1 min; resterend train circa 8.8 min
+15:51:50 Epoch 39: batch 1450/3125; E4M3: 94.09% / E2M3: 86.35% / E2M1: 84.79%; verstreken 7.4 min; resterend train circa 8.5 min
+15:52:05 Epoch 39: batch 1500/3125; E4M3: 94.06% / E2M3: 86.36% / E2M1: 84.80%; verstreken 7.6 min; resterend train circa 8.2 min
+15:52:20 Epoch 39: batch 1550/3125; E4M3: 94.07% / E2M3: 86.35% / E2M1: 84.78%; verstreken 7.9 min; resterend train circa 8.0 min
+15:52:35 Epoch 39: batch 1600/3125; E4M3: 94.06% / E2M3: 86.34% / E2M1: 84.77%; verstreken 8.1 min; resterend train circa 7.7 min
+15:52:50 Epoch 39: batch 1650/3125; E4M3: 94.02% / E2M3: 86.27% / E2M1: 84.74%; verstreken 8.4 min; resterend train circa 7.5 min
+15:53:05 Epoch 39: batch 1700/3125; E4M3: 94.03% / E2M3: 86.25% / E2M1: 84.73%; verstreken 8.6 min; resterend train circa 7.2 min
+15:53:20 Epoch 39: batch 1750/3125; E4M3: 93.98% / E2M3: 86.23% / E2M1: 84.69%; verstreken 8.9 min; resterend train circa 7.0 min
+15:53:35 Epoch 39: batch 1800/3125; E4M3: 93.98% / E2M3: 86.22% / E2M1: 84.68%; verstreken 9.1 min; resterend train circa 6.7 min
+15:53:50 Epoch 39: batch 1850/3125; E4M3: 93.96% / E2M3: 86.22% / E2M1: 84.69%; verstreken 9.4 min; resterend train circa 6.5 min
+15:54:06 Epoch 39: batch 1900/3125; E4M3: 93.95% / E2M3: 86.18% / E2M1: 84.65%; verstreken 9.6 min; resterend train circa 6.2 min
+15:54:21 Epoch 39: batch 1950/3125; E4M3: 93.94% / E2M3: 86.16% / E2M1: 84.64%; verstreken 9.9 min; resterend train circa 5.9 min
+15:54:36 Epoch 39: batch 2000/3125; E4M3: 93.90% / E2M3: 86.12% / E2M1: 84.62%; verstreken 10.1 min; resterend train circa 5.7 min
+15:54:51 Epoch 39: batch 2050/3125; E4M3: 93.88% / E2M3: 86.08% / E2M1: 84.57%; verstreken 10.4 min; resterend train circa 5.4 min
+15:55:06 Epoch 39: batch 2100/3125; E4M3: 93.85% / E2M3: 86.07% / E2M1: 84.56%; verstreken 10.6 min; resterend train circa 5.2 min
+15:55:21 Epoch 39: batch 2150/3125; E4M3: 93.84% / E2M3: 86.06% / E2M1: 84.54%; verstreken 10.9 min; resterend train circa 4.9 min
+15:55:36 Epoch 39: batch 2200/3125; E4M3: 93.79% / E2M3: 86.00% / E2M1: 84.49%; verstreken 11.1 min; resterend train circa 4.7 min
+15:55:51 Epoch 39: batch 2250/3125; E4M3: 93.76% / E2M3: 85.99% / E2M1: 84.49%; verstreken 11.4 min; resterend train circa 4.4 min
+15:56:06 Epoch 39: batch 2300/3125; E4M3: 93.71% / E2M3: 85.92% / E2M1: 84.41%; verstreken 11.6 min; resterend train circa 4.2 min
+15:56:21 Epoch 39: batch 2350/3125; E4M3: 93.70% / E2M3: 85.89% / E2M1: 84.40%; verstreken 11.9 min; resterend train circa 3.9 min
+15:56:36 Epoch 39: batch 2400/3125; E4M3: 93.64% / E2M3: 85.83% / E2M1: 84.34%; verstreken 12.1 min; resterend train circa 3.7 min
+15:56:52 Epoch 39: batch 2450/3125; E4M3: 93.61% / E2M3: 85.77% / E2M1: 84.28%; verstreken 12.4 min; resterend train circa 3.4 min
+15:57:07 Epoch 39: batch 2500/3125; E4M3: 93.60% / E2M3: 85.74% / E2M1: 84.26%; verstreken 12.6 min; resterend train circa 3.2 min
+15:57:22 Epoch 39: batch 2550/3125; E4M3: 93.59% / E2M3: 85.71% / E2M1: 84.23%; verstreken 12.9 min; resterend train circa 2.9 min
+15:57:37 Epoch 39: batch 2600/3125; E4M3: 93.56% / E2M3: 85.63% / E2M1: 84.18%; verstreken 13.1 min; resterend train circa 2.7 min
+15:57:52 Epoch 39: batch 2650/3125; E4M3: 93.52% / E2M3: 85.59% / E2M1: 84.14%; verstreken 13.4 min; resterend train circa 2.4 min
+15:58:07 Epoch 39: batch 2700/3125; E4M3: 93.50% / E2M3: 85.56% / E2M1: 84.12%; verstreken 13.6 min; resterend train circa 2.1 min
+15:58:22 Epoch 39: batch 2750/3125; E4M3: 93.46% / E2M3: 85.53% / E2M1: 84.10%; verstreken 13.9 min; resterend train circa 1.9 min
+15:58:37 Epoch 39: batch 2800/3125; E4M3: 93.45% / E2M3: 85.47% / E2M1: 84.01%; verstreken 14.2 min; resterend train circa 1.6 min
+15:58:52 Epoch 39: batch 2850/3125; E4M3: 93.42% / E2M3: 85.43% / E2M1: 83.96%; verstreken 14.4 min; resterend train circa 1.4 min
+15:59:08 Epoch 39: batch 2900/3125; E4M3: 93.40% / E2M3: 85.41% / E2M1: 83.94%; verstreken 14.7 min; resterend train circa 1.1 min
+15:59:23 Epoch 39: batch 2950/3125; E4M3: 93.35% / E2M3: 85.35% / E2M1: 83.88%; verstreken 14.9 min; resterend train circa 0.9 min
+15:59:38 Epoch 39: batch 3000/3125; E4M3: 93.32% / E2M3: 85.32% / E2M1: 83.86%; verstreken 15.2 min; resterend train circa 0.6 min
+15:59:53 Epoch 39: batch 3050/3125; E4M3: 93.29% / E2M3: 85.27% / E2M1: 83.83%; verstreken 15.4 min; resterend train circa 0.4 min
+16:00:08 Epoch 39: batch 3100/3125; E4M3: 93.27% / E2M3: 85.24% / E2M1: 83.80%; verstreken 15.7 min; resterend train circa 0.1 min
+16:00:15 Epoch 39: batch 3125/3125; E4M3: 93.25% / E2M3: 85.21% / E2M1: 83.78%; verstreken 15.8 min; resterend train circa 0.0 min
+16:00:20 BN-kalibratie: 32/10000 trainingsbeelden.
+16:00:22 BN-kalibratie: 3200/10000 trainingsbeelden.
+16:00:24 BN-kalibratie: 6400/10000 trainingsbeelden.
+16:00:26 BN-kalibratie: 9600/10000 trainingsbeelden.
+16:00:30 Epoch 39: validatiebatch 1/313, vier precisies.
+16:00:51 Epoch 39: validatiebatch 100/313, vier precisies.
+16:01:11 Epoch 39: validatiebatch 200/313, vier precisies.
+16:01:32 Epoch 39: validatiebatch 300/313, vier precisies.
+16:01:35 Epoch 39: validatiebatch 313/313, vier precisies.
+16:01:36 Epoch 39 opgeslagen. Val: E4M3=56.43%; E2M3=55.04%; E2M1=54.93%; FP32=57.46%
+16:01:44 Epoch 40: batch 1/3125; E4M3: 100.00% / E2M3: 90.62% / E2M1: 87.50%; verstreken 0.1 min; resterend train circa 197.3 min
+16:01:44 Epoch 40: batch 2/3125; E4M3: 95.31% / E2M3: 90.62% / E2M1: 87.50%; verstreken 0.1 min; resterend train circa 106.6 min
+16:01:44 Epoch 40: batch 3/3125; E4M3: 96.88% / E2M3: 91.67% / E2M1: 88.54%; verstreken 0.1 min; resterend train circa 76.5 min
+16:01:58 Epoch 40: batch 50/3125; E4M3: 94.50% / E2M3: 88.12% / E2M1: 86.56%; verstreken 0.3 min; resterend train circa 19.1 min
+16:02:13 Epoch 40: batch 100/3125; E4M3: 94.59% / E2M3: 88.25% / E2M1: 87.06%; verstreken 0.6 min; resterend train circa 17.0 min
+16:02:29 Epoch 40: batch 150/3125; E4M3: 94.31% / E2M3: 88.04% / E2M1: 86.60%; verstreken 0.8 min; resterend train circa 16.2 min
+16:02:44 Epoch 40: batch 200/3125; E4M3: 94.69% / E2M3: 87.91% / E2M1: 86.61%; verstreken 1.1 min; resterend train circa 15.6 min
+16:02:59 Epoch 40: batch 250/3125; E4M3: 94.66% / E2M3: 87.66% / E2M1: 86.41%; verstreken 1.3 min; resterend train circa 15.1 min
+16:03:14 Epoch 40: batch 300/3125; E4M3: 94.69% / E2M3: 87.79% / E2M1: 86.42%; verstreken 1.6 min; resterend train circa 14.8 min
+16:03:29 Epoch 40: batch 350/3125; E4M3: 94.75% / E2M3: 87.68% / E2M1: 86.27%; verstreken 1.8 min; resterend train circa 14.4 min
+16:03:44 Epoch 40: batch 400/3125; E4M3: 94.77% / E2M3: 87.47% / E2M1: 86.05%; verstreken 2.1 min; resterend train circa 14.1 min
+16:03:59 Epoch 40: batch 450/3125; E4M3: 94.81% / E2M3: 87.47% / E2M1: 86.10%; verstreken 2.3 min; resterend train circa 13.8 min
+16:04:14 Epoch 40: batch 500/3125; E4M3: 94.87% / E2M3: 87.54% / E2M1: 86.16%; verstreken 2.6 min; resterend train circa 13.5 min
+16:04:29 Epoch 40: batch 550/3125; E4M3: 94.90% / E2M3: 87.61% / E2M1: 86.16%; verstreken 2.8 min; resterend train circa 13.2 min
+16:04:44 Epoch 40: batch 600/3125; E4M3: 94.94% / E2M3: 87.70% / E2M1: 86.35%; verstreken 3.1 min; resterend train circa 13.0 min
+16:05:00 Epoch 40: batch 650/3125; E4M3: 94.87% / E2M3: 87.71% / E2M1: 86.38%; verstreken 3.3 min; resterend train circa 12.7 min
+16:05:15 Epoch 40: batch 700/3125; E4M3: 94.79% / E2M3: 87.65% / E2M1: 86.30%; verstreken 3.6 min; resterend train circa 12.4 min
+16:05:30 Epoch 40: batch 750/3125; E4M3: 94.74% / E2M3: 87.47% / E2M1: 86.11%; verstreken 3.8 min; resterend train circa 12.1 min
+16:05:45 Epoch 40: batch 800/3125; E4M3: 94.76% / E2M3: 87.52% / E2M1: 86.15%; verstreken 4.1 min; resterend train circa 11.9 min
+16:06:00 Epoch 40: batch 850/3125; E4M3: 94.79% / E2M3: 87.51% / E2M1: 86.17%; verstreken 4.3 min; resterend train circa 11.6 min
+16:06:15 Epoch 40: batch 900/3125; E4M3: 94.75% / E2M3: 87.41% / E2M1: 86.10%; verstreken 4.6 min; resterend train circa 11.4 min
+16:06:30 Epoch 40: batch 950/3125; E4M3: 94.80% / E2M3: 87.39% / E2M1: 86.06%; verstreken 4.8 min; resterend train circa 11.1 min
+16:06:45 Epoch 40: batch 1000/3125; E4M3: 94.77% / E2M3: 87.33% / E2M1: 86.03%; verstreken 5.1 min; resterend train circa 10.8 min
+16:07:01 Epoch 40: batch 1050/3125; E4M3: 94.76% / E2M3: 87.35% / E2M1: 86.01%; verstreken 5.3 min; resterend train circa 10.6 min
+16:07:16 Epoch 40: batch 1100/3125; E4M3: 94.70% / E2M3: 87.31% / E2M1: 85.97%; verstreken 5.6 min; resterend train circa 10.3 min
+16:07:31 Epoch 40: batch 1150/3125; E4M3: 94.71% / E2M3: 87.38% / E2M1: 86.04%; verstreken 5.9 min; resterend train circa 10.1 min
+16:07:46 Epoch 40: batch 1200/3125; E4M3: 94.65% / E2M3: 87.29% / E2M1: 85.91%; verstreken 6.1 min; resterend train circa 9.8 min
+16:08:01 Epoch 40: batch 1250/3125; E4M3: 94.62% / E2M3: 87.24% / E2M1: 85.89%; verstreken 6.4 min; resterend train circa 9.5 min
+16:08:16 Epoch 40: batch 1300/3125; E4M3: 94.62% / E2M3: 87.23% / E2M1: 85.88%; verstreken 6.6 min; resterend train circa 9.3 min
+16:08:31 Epoch 40: batch 1350/3125; E4M3: 94.62% / E2M3: 87.28% / E2M1: 85.91%; verstreken 6.9 min; resterend train circa 9.0 min
+16:08:46 Epoch 40: batch 1400/3125; E4M3: 94.60% / E2M3: 87.22% / E2M1: 85.88%; verstreken 7.1 min; resterend train circa 8.8 min
+16:09:01 Epoch 40: batch 1450/3125; E4M3: 94.61% / E2M3: 87.21% / E2M1: 85.88%; verstreken 7.4 min; resterend train circa 8.5 min
+16:09:17 Epoch 40: batch 1500/3125; E4M3: 94.57% / E2M3: 87.18% / E2M1: 85.86%; verstreken 7.6 min; resterend train circa 8.2 min
+16:09:31 Epoch 40: batch 1550/3125; E4M3: 94.57% / E2M3: 87.15% / E2M1: 85.85%; verstreken 7.9 min; resterend train circa 8.0 min
+16:09:47 Epoch 40: batch 1600/3125; E4M3: 94.52% / E2M3: 87.12% / E2M1: 85.80%; verstreken 8.1 min; resterend train circa 7.7 min
+16:10:02 Epoch 40: batch 1650/3125; E4M3: 94.53% / E2M3: 87.10% / E2M1: 85.78%; verstreken 8.4 min; resterend train circa 7.5 min
+16:10:17 Epoch 40: batch 1700/3125; E4M3: 94.52% / E2M3: 87.07% / E2M1: 85.78%; verstreken 8.6 min; resterend train circa 7.2 min
+16:10:32 Epoch 40: batch 1750/3125; E4M3: 94.49% / E2M3: 87.06% / E2M1: 85.78%; verstreken 8.9 min; resterend train circa 7.0 min
+16:10:47 Epoch 40: batch 1800/3125; E4M3: 94.47% / E2M3: 87.05% / E2M1: 85.76%; verstreken 9.1 min; resterend train circa 6.7 min
+16:11:02 Epoch 40: batch 1850/3125; E4M3: 94.45% / E2M3: 87.03% / E2M1: 85.73%; verstreken 9.4 min; resterend train circa 6.5 min
+16:11:17 Epoch 40: batch 1900/3125; E4M3: 94.42% / E2M3: 86.99% / E2M1: 85.71%; verstreken 9.6 min; resterend train circa 6.2 min
+16:11:32 Epoch 40: batch 1950/3125; E4M3: 94.39% / E2M3: 86.95% / E2M1: 85.67%; verstreken 9.9 min; resterend train circa 6.0 min
+16:11:47 Epoch 40: batch 2000/3125; E4M3: 94.36% / E2M3: 86.91% / E2M1: 85.63%; verstreken 10.1 min; resterend train circa 5.7 min
+16:12:03 Epoch 40: batch 2050/3125; E4M3: 94.34% / E2M3: 86.90% / E2M1: 85.61%; verstreken 10.4 min; resterend train circa 5.4 min
+16:12:18 Epoch 40: batch 2100/3125; E4M3: 94.32% / E2M3: 86.86% / E2M1: 85.58%; verstreken 10.6 min; resterend train circa 5.2 min
+16:12:33 Epoch 40: batch 2150/3125; E4M3: 94.30% / E2M3: 86.81% / E2M1: 85.54%; verstreken 10.9 min; resterend train circa 4.9 min
+16:12:48 Epoch 40: batch 2200/3125; E4M3: 94.29% / E2M3: 86.76% / E2M1: 85.49%; verstreken 11.1 min; resterend train circa 4.7 min
+16:13:03 Epoch 40: batch 2250/3125; E4M3: 94.26% / E2M3: 86.71% / E2M1: 85.46%; verstreken 11.4 min; resterend train circa 4.4 min
+16:13:18 Epoch 40: batch 2300/3125; E4M3: 94.25% / E2M3: 86.71% / E2M1: 85.45%; verstreken 11.6 min; resterend train circa 4.2 min
+16:13:33 Epoch 40: batch 2350/3125; E4M3: 94.23% / E2M3: 86.70% / E2M1: 85.44%; verstreken 11.9 min; resterend train circa 3.9 min
+16:13:48 Epoch 40: batch 2400/3125; E4M3: 94.22% / E2M3: 86.70% / E2M1: 85.43%; verstreken 12.1 min; resterend train circa 3.7 min
+16:14:03 Epoch 40: batch 2450/3125; E4M3: 94.21% / E2M3: 86.66% / E2M1: 85.38%; verstreken 12.4 min; resterend train circa 3.4 min
+16:14:18 Epoch 40: batch 2500/3125; E4M3: 94.16% / E2M3: 86.61% / E2M1: 85.33%; verstreken 12.6 min; resterend train circa 3.2 min
+16:14:33 Epoch 40: batch 2550/3125; E4M3: 94.13% / E2M3: 86.55% / E2M1: 85.28%; verstreken 12.9 min; resterend train circa 2.9 min
+16:14:49 Epoch 40: batch 2600/3125; E4M3: 94.14% / E2M3: 86.53% / E2M1: 85.26%; verstreken 13.1 min; resterend train circa 2.7 min
+16:15:04 Epoch 40: batch 2650/3125; E4M3: 94.10% / E2M3: 86.51% / E2M1: 85.23%; verstreken 13.4 min; resterend train circa 2.4 min
+16:15:19 Epoch 40: batch 2700/3125; E4M3: 94.09% / E2M3: 86.48% / E2M1: 85.21%; verstreken 13.7 min; resterend train circa 2.1 min
+16:15:34 Epoch 40: batch 2750/3125; E4M3: 94.07% / E2M3: 86.44% / E2M1: 85.17%; verstreken 13.9 min; resterend train circa 1.9 min
+16:15:49 Epoch 40: batch 2800/3125; E4M3: 94.04% / E2M3: 86.43% / E2M1: 85.16%; verstreken 14.2 min; resterend train circa 1.6 min
+16:16:04 Epoch 40: batch 2850/3125; E4M3: 94.01% / E2M3: 86.40% / E2M1: 85.12%; verstreken 14.4 min; resterend train circa 1.4 min
+16:16:19 Epoch 40: batch 2900/3125; E4M3: 93.98% / E2M3: 86.35% / E2M1: 85.08%; verstreken 14.7 min; resterend train circa 1.1 min
+16:16:34 Epoch 40: batch 2950/3125; E4M3: 93.97% / E2M3: 86.33% / E2M1: 85.05%; verstreken 14.9 min; resterend train circa 0.9 min
+16:16:49 Epoch 40: batch 3000/3125; E4M3: 93.96% / E2M3: 86.29% / E2M1: 85.03%; verstreken 15.2 min; resterend train circa 0.6 min
+16:17:05 Epoch 40: batch 3050/3125; E4M3: 93.91% / E2M3: 86.25% / E2M1: 84.99%; verstreken 15.4 min; resterend train circa 0.4 min
+16:17:20 Epoch 40: batch 3100/3125; E4M3: 93.89% / E2M3: 86.23% / E2M1: 84.97%; verstreken 15.7 min; resterend train circa 0.1 min
+16:17:27 Epoch 40: batch 3125/3125; E4M3: 93.87% / E2M3: 86.21% / E2M1: 84.95%; verstreken 15.8 min; resterend train circa 0.0 min
+16:17:32 BN-kalibratie: 32/10000 trainingsbeelden.
+16:17:34 BN-kalibratie: 3200/10000 trainingsbeelden.
+16:17:37 BN-kalibratie: 6400/10000 trainingsbeelden.
+16:17:39 BN-kalibratie: 9600/10000 trainingsbeelden.
+16:17:43 Epoch 40: validatiebatch 1/313, vier precisies.
+16:18:03 Epoch 40: validatiebatch 100/313, vier precisies.
+16:18:24 Epoch 40: validatiebatch 200/313, vier precisies.
+16:18:44 Epoch 40: validatiebatch 300/313, vier precisies.
+16:18:47 Epoch 40: validatiebatch 313/313, vier precisies.
+16:18:48 Epoch 40 opgeslagen. Val: E4M3=57.17%; E2M3=54.47%; E2M1=54.02%; FP32=57.84%
+16:18:48 BLOK KLAAR: 40/100 epochs. Hervat later met resume --latest; zie VOLGENDE_STAP.txt.
+16:18:48 Feedback: C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261204-145229_resume\feedback_bundle.zip

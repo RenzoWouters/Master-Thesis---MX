@@ -1,0 +1,80 @@
+{
+  "status": "PASS_so_far",
+  "epoch": 20,
+  "records": [
+    {
+      "epoch": 20,
+      "minibatch": 1,
+      "elapsed_seconds": 4.075035999994725,
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 8.148268699645996,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    },
+    {
+      "epoch": 20,
+      "minibatch": 2,
+      "elapsed_seconds": 4.387783300015144,
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 8.080666542053223,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    },
+    {
+      "epoch": 20,
+      "minibatch": 3,
+      "elapsed_seconds": 4.706815999932587,
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 5.727151870727539,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    }
+  ],
+  "memory": {
+    "peak_cuda_allocated_mib": 991.7626953125,
+    "peak_cuda_reserved_mib": 1190.0
+  },
+  "note": "Onderdeel van de gewone training, geen extra updates."
+}

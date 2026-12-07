@@ -1,0 +1,80 @@
+{
+  "status": "PASS_so_far",
+  "epoch": 50,
+  "records": [
+    {
+      "epoch": 50,
+      "minibatch": 1,
+      "elapsed_seconds": 3.8608162000309676,
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 7.206120014190674,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    },
+    {
+      "epoch": 50,
+      "minibatch": 2,
+      "elapsed_seconds": 4.172755699953996,
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 4.973704814910889,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    },
+    {
+      "epoch": 50,
+      "minibatch": 3,
+      "elapsed_seconds": 4.487917699967511,
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 5.9679765701293945,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    }
+  ],
+  "memory": {
+    "peak_cuda_allocated_mib": 991.7626953125,
+    "peak_cuda_reserved_mib": 1190.0
+  },
+  "note": "Onderdeel van de gewone training, geen extra updates."
+}

@@ -1,0 +1,12 @@
+# Voeg deze regels zo nodig toe aan de .gitignore in de projectroot.
+# De pakketcode en notebook mogen wel in Git; grote lokale uitvoer niet.
+mx_runs/
+data/tiny-imagenet-200/
+data/tiny-imagenet-200.zip
+*.pt
+*.pt.sha256
+*.pt.tmp
+
+# Deze regels verwijderen niets uit bestaande Git-geschiedenis en stoppen
+# tracking van reeds gecommitte bestanden niet automatisch. Dit bestand
+# past jouw repository niet zelf aan.

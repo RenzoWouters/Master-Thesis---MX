@@ -1,0 +1,5 @@
+Uitvoering,Epoch,Accuracy (%),Verschil t.o.v. E4M3 (pp),Validatiebeelden
+E4M3,45,52.18,0.0,10000
+E2M3,45,54.05,1.8699999999999974,10000
+E2M1,45,53.2,1.0200000000000031,10000
+FP32 · G(W) + BN-kalibratie,45,58.07,5.890000000000001,10000

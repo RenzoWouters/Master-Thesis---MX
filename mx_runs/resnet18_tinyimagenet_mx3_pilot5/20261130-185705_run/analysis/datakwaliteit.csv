@@ -1,0 +1,13 @@
+Controle,Resultaat,Toelichting
+Numerieke metingen,OK,"Alle epochs, losses, accuracies en aantallen moeten eindig zijn."
+Epochnummers,OK,Alleen positieve gehele epochnummers.
+Accuracybereik,OK,"Accuracy is in procent, tussen 0 en 100."
+Voorbeeldaantallen,OK,Aantal voorbeelden is positief en geheel.
+Precisies en splits,OK,Verwacht: drie MX-trainmodi en vier evaluatiemodi.
+Dubbele metingen,OK,"Maximaal één meting per epoch, split en precisie."
+Geen FP32-trainmeting,OK,FP32 wordt uitsluitend geëvalueerd.
+Officiële validatieset,OK,De bedoelde proef evalueert 10.000 gelabelde validatiebeelden; een afwijking is geen volledige proef.
+Volledige trainingsset,OK,Een volledig trainingsepoch bevat 100.000 voorbeelden per MX-modus.
+Volledige geplande run,OK,0 verwachte metingen ontbreken; 0 metingen buiten het geplande schema.
+Tijdregistratie,OK,Elke tijdmeting moet eindig en niet-negatief zijn; epochnummers zijn uniek.
+Constante learning rate,OK,"Afgesproken SGD learning rate: 0,03 zonder scheduler."

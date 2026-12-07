@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source_run": "C:\\Users\\renzo\\master-thesis-mx\\mx_runs\\resnet18_tinyimagenet_mx3_pilot5\\20261130-185705_run",
+  "planned_epochs": 5,
+  "last_complete_evaluation_epoch": 5,
+  "best_registered_e4m3_epoch": 5,
+  "last_complete_accuracy_pct": {
+    "E4M3": 40.28,
+    "E2M3": 37.37,
+    "E2M1": 36.66,
+    "FP32": 0.5
+  },
+  "validation_examples_per_mode": {
+    "E4M3": 10000,
+    "E2M3": 10000,
+    "E2M1": 10000,
+    "FP32": 10000
+  },
+  "fp32_evaluation": "FP32: mastergewichten, E4M3-BatchNorm, zonder afzonderlijke kalibratie.",
+  "attention_checks": [],
+  "interpretation": "Verkennende technische pilot; geen eindvergelijking, forgettingmeting of energiemeting."
+}

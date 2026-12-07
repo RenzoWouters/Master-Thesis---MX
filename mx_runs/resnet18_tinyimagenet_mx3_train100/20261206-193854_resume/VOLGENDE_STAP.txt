@@ -1,0 +1,5 @@
+Proces gestopt; laatste complete epoch: 85/100.
+De pc mag uit zodra de terminalprompt terug is.
+Hervat later met deze PowerShell-opdracht:
+
+& 'C:\Users\renzo\master-thesis-mx\.venv-train\Scripts\python.exe' 'C:\Users\renzo\master-thesis-mx\software_checks\resnet18_tinyimagenet_mx3_train100_v1\run_train.py' resume --checkpoint 'C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100\20261206-193854_resume\checkpoints\epoch_00085.pt' --run-root 'C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_train100' --data-root 'C:\Users\renzo\master-thesis-mx\data\tiny-imagenet-200' --device 'cuda:0' --workers 2 --cpu-threads 4 --epochs-per-run 5

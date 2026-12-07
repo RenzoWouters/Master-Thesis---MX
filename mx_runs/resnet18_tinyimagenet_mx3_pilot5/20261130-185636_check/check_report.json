@@ -1,0 +1,500 @@
+{
+  "status": "PASS",
+  "input": "synthetic_random_images_not_research_data",
+  "batch_size": 32,
+  "model": {
+    "architecture": "Mammoth_neurips2020_ResNet18_small_image_nf64",
+    "source_url": "https://github.com/aimagelab/mammoth/blob/neurips2020/backbone/ResNet18.py",
+    "num_classes": 200,
+    "stem": "3x3_stride1_padding1_no_maxpool",
+    "stage_blocks": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "stage_widths": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "mx_layers": [
+      {
+        "name": "layer1.0.conv1",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer1.0.conv2",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer1.1.conv1",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer1.1.conv2",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer2.0.conv1",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ],
+        "weights": 73728,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer2.0.conv2",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "weights": 147456,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer2.0.shortcut.0",
+        "shape": [
+          128,
+          64,
+          1,
+          1
+        ],
+        "weights": 8192,
+        "kernel_size": [
+          1,
+          1
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer2.1.conv1",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "weights": 147456,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer2.1.conv2",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "weights": 147456,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer3.0.conv1",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ],
+        "weights": 294912,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer3.0.conv2",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "weights": 589824,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer3.0.shortcut.0",
+        "shape": [
+          256,
+          128,
+          1,
+          1
+        ],
+        "weights": 32768,
+        "kernel_size": [
+          1,
+          1
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer3.1.conv1",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "weights": 589824,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer3.1.conv2",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "weights": 589824,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer4.0.conv1",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ],
+        "weights": 1179648,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer4.0.conv2",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ],
+        "weights": 2359296,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer4.0.shortcut.0",
+        "shape": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "weights": 131072,
+        "kernel_size": [
+          1,
+          1
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer4.1.conv1",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ],
+        "weights": 2359296,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer4.1.conv2",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ],
+        "weights": 2359296,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      }
+    ],
+    "mx_layer_count": 19,
+    "mx_weight_count": 11157504,
+    "raw_fp32_layers": [
+      "conv1",
+      "linear"
+    ],
+    "bn_layers": [
+      "bn1",
+      "layer1.0.bn1",
+      "layer1.0.bn2",
+      "layer1.1.bn1",
+      "layer1.1.bn2",
+      "layer2.0.bn1",
+      "layer2.0.bn2",
+      "layer2.0.shortcut.1",
+      "layer2.1.bn1",
+      "layer2.1.bn2",
+      "layer3.0.bn1",
+      "layer3.0.bn2",
+      "layer3.0.shortcut.1",
+      "layer3.1.bn1",
+      "layer3.1.bn2",
+      "layer4.0.bn1",
+      "layer4.0.bn2",
+      "layer4.0.shortcut.1",
+      "layer4.1.bn1",
+      "layer4.1.bn2"
+    ],
+    "bn_layer_count": 20,
+    "bn_banks": [
+      "E4M3",
+      "E2M3",
+      "E2M1"
+    ],
+    "fp32_eval": "raw_FP32_masters_bypass_G_and_quantization_E4M3_BN_no_recalibration",
+    "weight_preprocess": "tanh(W)/maxabs(tanh(W))*meanabs(W).detach;zero_guard",
+    "block_size": 32,
+    "scale_exponent_offset": 6,
+    "scale_offset_overflow": "hard_error_no_clamp_no_wrap",
+    "activation_bits": 32,
+    "master_bits": 32,
+    "parameter_count": 11290632
+  },
+  "elapsed_seconds": 4.080460899975151,
+  "training": [
+    {
+      "precision": "E4M3",
+      "loss_kind": "ce",
+      "loss_sum": 177.16558837890625,
+      "correct": 0,
+      "num_examples": 32
+    },
+    {
+      "precision": "E2M3",
+      "loss_kind": "soft_ce_teacher_E4M3",
+      "loss_sum": 166.001220703125,
+      "correct": 0,
+      "num_examples": 32
+    },
+    {
+      "precision": "E2M1",
+      "loss_kind": "soft_ce_teacher_E2M3",
+      "loss_sum": 165.90672302246094,
+      "correct": 0,
+      "num_examples": 32
+    }
+  ],
+  "evaluation": [
+    {
+      "epoch": 0,
+      "split": "val",
+      "precision": "E4M3",
+      "loss": 5.2980451583862305,
+      "loss_kind": "ce",
+      "accuracy_pct": 3.125,
+      "num_examples": 32
+    },
+    {
+      "epoch": 0,
+      "split": "val",
+      "precision": "E2M3",
+      "loss": 5.2976298332214355,
+      "loss_kind": "ce",
+      "accuracy_pct": 3.125,
+      "num_examples": 32
+    },
+    {
+      "epoch": 0,
+      "split": "val",
+      "precision": "E2M1",
+      "loss": 5.298268795013428,
+      "loss_kind": "ce",
+      "accuracy_pct": 3.125,
+      "num_examples": 32
+    },
+    {
+      "epoch": 0,
+      "split": "val",
+      "precision": "FP32",
+      "loss": 5.299158096313477,
+      "loss_kind": "ce",
+      "accuracy_pct": 3.125,
+      "num_examples": 32
+    }
+  ],
+  "checks": {
+    "gradient_tensors": 142,
+    "gradient_l2_norm": 7.8925909996032715,
+    "source_audit": {
+      "passes": 3,
+      "training_order": [
+        "E4M3",
+        "E2M3",
+        "E2M1"
+      ],
+      "high_encodings": 19,
+      "exponent_derivations": 19,
+      "mantissa_derivations": 19,
+      "scale_exponent_offset": 6,
+      "scale_factor": 64,
+      "no_direct_lower_quantizer": true,
+      "source_cache_cleared": true
+    },
+    "optimizer_steps": 1
+  },
+  "changed_parameter_tensors": 142,
+  "bn_banks_updated_once": true,
+  "evaluation_state_unchanged": true,
+  "fp32_no_training_pass": true,
+  "memory": {
+    "peak_cuda_allocated_mib": 2075.1591796875,
+    "peak_cuda_reserved_mib": 2284.0
+  },
+  "accuracy_threshold_for_PASS": null
+}

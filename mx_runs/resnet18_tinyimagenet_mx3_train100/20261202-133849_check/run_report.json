@@ -1,0 +1,1128 @@
+{
+  "schema_version": 1,
+  "experiment_id": "resnet18_tinyimagenet_mx3_scale64_train100_v1",
+  "kind": "check",
+  "status": "check_passed",
+  "started_utc": "2026-12-02T12:38:49+00:00",
+  "last_completed_epoch": 0,
+  "config": {
+    "experiment_id": "resnet18_tinyimagenet_mx3_scale64_train100_v1",
+    "model": "Mammoth_neurips2020_ResNet18_small_image_stem",
+    "num_classes": 200,
+    "image_size": 64,
+    "dataset": "TinyImageNet200_official_train_and_labeled_val",
+    "training_regime": "offline_all_200_classes_from_scratch",
+    "epochs": 100,
+    "seed": 20261009,
+    "batch_size": 32,
+    "optimizer": "SGD",
+    "learning_rate": 0.03,
+    "momentum": 0.0,
+    "weight_decay": 0.0,
+    "nesterov": false,
+    "scheduler": null,
+    "train_precisions": [
+      "E4M3",
+      "E2M3",
+      "E2M1"
+    ],
+    "eval_precisions": [
+      "E4M3",
+      "E2M3",
+      "E2M1",
+      "FP32"
+    ],
+    "mx_block_size": 32,
+    "exponent_scale_factor": 64,
+    "exponent_scale_code_offset": 6,
+    "mantissa_scale_policy": "same_as_E2M3",
+    "weight_preprocess": "tanh(W)/max(abs(tanh(W)))*mean(abs(W)).detach(); zero_guard",
+    "mx_layers": "all_residual_and_shortcut_convolutions",
+    "fp32_exceptions": [
+      "stem_convolution",
+      "final_classifier"
+    ],
+    "activation_dtype": "float32",
+    "master_dtype": "float32",
+    "distillation": "recursive_detached_teacher_E4M3_to_E2M3_to_E2M1",
+    "temperature": 1.0,
+    "loss_weights": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "loss_reduction": "sum_of_three_batch_means_no_division_by_three",
+    "optimizer_steps_per_minibatch": 1,
+    "bn_policy": "three_trainable_banks_one_per_MX_precision",
+    "fp32_eval_policy": "G_of_raw_masters_without_MX; isolated_E4_affine_copy; train_only_BN_recalibration; preserve_MX_state_and_RNG",
+    "fp32_training_loss": false,
+    "amp": false,
+    "tf32": false,
+    "cudnn_benchmark": true,
+    "deterministic_algorithms": false,
+    "paper_joint_epochs": 100,
+    "replay": false,
+    "fp32_calibration": {
+      "per_class": 50,
+      "seed": 20261009,
+      "augment": false,
+      "batch_size": 32,
+      "method": "reset_running_stats_sample_weighted_batch_moments",
+      "each_epoch": true
+    }
+  },
+  "device": "cuda:0",
+  "runtime": {
+    "workers": null,
+    "cpu_threads": 4
+  },
+  "interpretation": {
+    "pilot_only": false,
+    "continual_learning_test": false,
+    "fp32": "G(W), no MX quantization; isolated copy with E4M3 affine parameters and train-only BN calibration; no FP32 training loss.",
+    "primary_comparison": "All four precisions at epoch 100; best-E4 checkpoint is secondary.",
+    "timing": "FP32 software emulation; not native MX energy or latency.",
+    "resume": "Epoch boundary; complete model, optimizer and RNG; GPU bitwise equivalence not guaranteed with cuDNN benchmark enabled."
+  },
+  "model": {
+    "architecture": "Mammoth_neurips2020_ResNet18_small_image_nf64",
+    "source_url": "https://github.com/aimagelab/mammoth/blob/neurips2020/backbone/ResNet18.py",
+    "num_classes": 200,
+    "stem": "3x3_stride1_padding1_no_maxpool",
+    "stage_blocks": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "stage_widths": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "mx_layers": [
+      {
+        "name": "layer1.0.conv1",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer1.0.conv2",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer1.1.conv1",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer1.1.conv2",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "weights": 36864,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer2.0.conv1",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ],
+        "weights": 73728,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer2.0.conv2",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "weights": 147456,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer2.0.shortcut.0",
+        "shape": [
+          128,
+          64,
+          1,
+          1
+        ],
+        "weights": 8192,
+        "kernel_size": [
+          1,
+          1
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer2.1.conv1",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "weights": 147456,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer2.1.conv2",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "weights": 147456,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer3.0.conv1",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ],
+        "weights": 294912,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer3.0.conv2",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "weights": 589824,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer3.0.shortcut.0",
+        "shape": [
+          256,
+          128,
+          1,
+          1
+        ],
+        "weights": 32768,
+        "kernel_size": [
+          1,
+          1
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer3.1.conv1",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "weights": 589824,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer3.1.conv2",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "weights": 589824,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer4.0.conv1",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ],
+        "weights": 1179648,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer4.0.conv2",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ],
+        "weights": 2359296,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer4.0.shortcut.0",
+        "shape": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "weights": 131072,
+        "kernel_size": [
+          1,
+          1
+        ],
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "layer4.1.conv1",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ],
+        "weights": 2359296,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "layer4.1.conv2",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ],
+        "weights": 2359296,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ]
+      }
+    ],
+    "mx_layer_count": 19,
+    "mx_weight_count": 11157504,
+    "raw_fp32_layers": [
+      "conv1",
+      "linear"
+    ],
+    "bn_layers": [
+      "bn1",
+      "layer1.0.bn1",
+      "layer1.0.bn2",
+      "layer1.1.bn1",
+      "layer1.1.bn2",
+      "layer2.0.bn1",
+      "layer2.0.bn2",
+      "layer2.0.shortcut.1",
+      "layer2.1.bn1",
+      "layer2.1.bn2",
+      "layer3.0.bn1",
+      "layer3.0.bn2",
+      "layer3.0.shortcut.1",
+      "layer3.1.bn1",
+      "layer3.1.bn2",
+      "layer4.0.bn1",
+      "layer4.0.bn2",
+      "layer4.0.shortcut.1",
+      "layer4.1.bn1",
+      "layer4.1.bn2"
+    ],
+    "bn_layer_count": 20,
+    "bn_banks": [
+      "E4M3",
+      "E2M3",
+      "E2M1"
+    ],
+    "fp32_eval": "G(W)_without_MX_with_isolated_posthoc_BN_calibration_E4M3_affine",
+    "weight_preprocess": "tanh(W)/maxabs(tanh(W))*meanabs(W).detach;zero_guard",
+    "block_size": 32,
+    "scale_exponent_offset": 6,
+    "scale_offset_overflow": "hard_error_no_clamp_no_wrap",
+    "activation_bits": 32,
+    "master_bits": 32,
+    "parameter_count": 11290632,
+    "base_model_fp32_route": "raw_FP32_masters_bypass_G_and_quantization_E4M3_BN_no_recalibration",
+    "fp32_eval_runner": "mxpilot.full_eval.evaluate_epoch"
+  },
+  "checks": {
+    "status": "PASS",
+    "input": "synthetic_random_images_not_research_data",
+    "batch_size": 32,
+    "model": {
+      "architecture": "Mammoth_neurips2020_ResNet18_small_image_nf64",
+      "source_url": "https://github.com/aimagelab/mammoth/blob/neurips2020/backbone/ResNet18.py",
+      "num_classes": 200,
+      "stem": "3x3_stride1_padding1_no_maxpool",
+      "stage_blocks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "stage_widths": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "mx_layers": [
+        {
+          "name": "layer1.0.conv1",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "weights": 36864,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer1.0.conv2",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "weights": 36864,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer1.1.conv1",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "weights": 36864,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer1.1.conv2",
+          "shape": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "weights": 36864,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer2.0.conv1",
+          "shape": [
+            128,
+            64,
+            3,
+            3
+          ],
+          "weights": 73728,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ]
+        },
+        {
+          "name": "layer2.0.conv2",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "weights": 147456,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer2.0.shortcut.0",
+          "shape": [
+            128,
+            64,
+            1,
+            1
+          ],
+          "weights": 8192,
+          "kernel_size": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ]
+        },
+        {
+          "name": "layer2.1.conv1",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "weights": 147456,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer2.1.conv2",
+          "shape": [
+            128,
+            128,
+            3,
+            3
+          ],
+          "weights": 147456,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer3.0.conv1",
+          "shape": [
+            256,
+            128,
+            3,
+            3
+          ],
+          "weights": 294912,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ]
+        },
+        {
+          "name": "layer3.0.conv2",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "weights": 589824,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer3.0.shortcut.0",
+          "shape": [
+            256,
+            128,
+            1,
+            1
+          ],
+          "weights": 32768,
+          "kernel_size": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ]
+        },
+        {
+          "name": "layer3.1.conv1",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "weights": 589824,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer3.1.conv2",
+          "shape": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "weights": 589824,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer4.0.conv1",
+          "shape": [
+            512,
+            256,
+            3,
+            3
+          ],
+          "weights": 1179648,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ]
+        },
+        {
+          "name": "layer4.0.conv2",
+          "shape": [
+            512,
+            512,
+            3,
+            3
+          ],
+          "weights": 2359296,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer4.0.shortcut.0",
+          "shape": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "weights": 131072,
+          "kernel_size": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ]
+        },
+        {
+          "name": "layer4.1.conv1",
+          "shape": [
+            512,
+            512,
+            3,
+            3
+          ],
+          "weights": 2359296,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "layer4.1.conv2",
+          "shape": [
+            512,
+            512,
+            3,
+            3
+          ],
+          "weights": 2359296,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ]
+        }
+      ],
+      "mx_layer_count": 19,
+      "mx_weight_count": 11157504,
+      "raw_fp32_layers": [
+        "conv1",
+        "linear"
+      ],
+      "bn_layers": [
+        "bn1",
+        "layer1.0.bn1",
+        "layer1.0.bn2",
+        "layer1.1.bn1",
+        "layer1.1.bn2",
+        "layer2.0.bn1",
+        "layer2.0.bn2",
+        "layer2.0.shortcut.1",
+        "layer2.1.bn1",
+        "layer2.1.bn2",
+        "layer3.0.bn1",
+        "layer3.0.bn2",
+        "layer3.0.shortcut.1",
+        "layer3.1.bn1",
+        "layer3.1.bn2",
+        "layer4.0.bn1",
+        "layer4.0.bn2",
+        "layer4.0.shortcut.1",
+        "layer4.1.bn1",
+        "layer4.1.bn2"
+      ],
+      "bn_layer_count": 20,
+      "bn_banks": [
+        "E4M3",
+        "E2M3",
+        "E2M1"
+      ],
+      "fp32_eval": "G(W)_without_MX_with_isolated_posthoc_BN_calibration_E4M3_affine",
+      "weight_preprocess": "tanh(W)/maxabs(tanh(W))*meanabs(W).detach;zero_guard",
+      "block_size": 32,
+      "scale_exponent_offset": 6,
+      "scale_offset_overflow": "hard_error_no_clamp_no_wrap",
+      "activation_bits": 32,
+      "master_bits": 32,
+      "parameter_count": 11290632,
+      "base_model_fp32_route": "raw_FP32_masters_bypass_G_and_quantization_E4M3_BN_no_recalibration",
+      "fp32_eval_runner": "mxpilot.full_eval.evaluate_epoch"
+    },
+    "elapsed_seconds": 4.163617999991402,
+    "training": [
+      {
+        "precision": "E4M3",
+        "loss_kind": "ce",
+        "loss_sum": 177.16558837890625,
+        "correct": 0,
+        "num_examples": 32
+      },
+      {
+        "precision": "E2M3",
+        "loss_kind": "soft_ce_teacher_E4M3",
+        "loss_sum": 166.00123596191406,
+        "correct": 0,
+        "num_examples": 32
+      },
+      {
+        "precision": "E2M1",
+        "loss_kind": "soft_ce_teacher_E2M3",
+        "loss_sum": 165.90672302246094,
+        "correct": 0,
+        "num_examples": 32
+      }
+    ],
+    "evaluation": [
+      {
+        "epoch": 0,
+        "split": "val",
+        "precision": "E4M3",
+        "loss": 5.298047065734863,
+        "loss_kind": "ce",
+        "accuracy_pct": 3.125,
+        "num_examples": 32
+      },
+      {
+        "epoch": 0,
+        "split": "val",
+        "precision": "E2M3",
+        "loss": 5.297624588012695,
+        "loss_kind": "ce",
+        "accuracy_pct": 3.125,
+        "num_examples": 32
+      },
+      {
+        "epoch": 0,
+        "split": "val",
+        "precision": "E2M1",
+        "loss": 5.298276901245117,
+        "loss_kind": "ce",
+        "accuracy_pct": 3.125,
+        "num_examples": 32
+      },
+      {
+        "epoch": 0,
+        "split": "val",
+        "precision": "FP32",
+        "loss": 4.471400260925293,
+        "loss_kind": "ce",
+        "accuracy_pct": 18.75,
+        "num_examples": 32
+      }
+    ],
+    "checks": {
+      "gradient_tensors": 142,
+      "gradient_l2_norm": 7.892406463623047,
+      "source_audit": {
+        "passes": 3,
+        "training_order": [
+          "E4M3",
+          "E2M3",
+          "E2M1"
+        ],
+        "high_encodings": 19,
+        "exponent_derivations": 19,
+        "mantissa_derivations": 19,
+        "scale_exponent_offset": 6,
+        "scale_factor": 64,
+        "no_direct_lower_quantizer": true,
+        "source_cache_cleared": true
+      },
+      "optimizer_steps": 1
+    },
+    "changed_parameter_tensors": 142,
+    "bn_banks_updated_once": true,
+    "evaluation_state_unchanged": true,
+    "fp32_evaluation_audit": {
+      "epoch": 0,
+      "fp32_policy": "G(W)_FP32_with_separate_calibrated_BN",
+      "fp32_eval_label": "G(W)+BN_calibration",
+      "calibration_factory_inside_rng_guard": true,
+      "gradient_updates": 0,
+      "fp32_bn_loaded_into_training_model": false,
+      "calibration": {
+        "num_examples": 32,
+        "num_batches": 1,
+        "seconds": 0.026682700030505657,
+        "changed_buffers": [
+          "bn1.banks.E4M3.running_mean",
+          "bn1.banks.E4M3.running_var",
+          "layer1.0.bn1.banks.E4M3.running_mean",
+          "layer1.0.bn1.banks.E4M3.running_var",
+          "layer1.0.bn2.banks.E4M3.running_mean",
+          "layer1.0.bn2.banks.E4M3.running_var",
+          "layer1.1.bn1.banks.E4M3.running_mean",
+          "layer1.1.bn1.banks.E4M3.running_var",
+          "layer1.1.bn2.banks.E4M3.running_mean",
+          "layer1.1.bn2.banks.E4M3.running_var",
+          "layer2.0.bn1.banks.E4M3.running_mean",
+          "layer2.0.bn1.banks.E4M3.running_var",
+          "layer2.0.bn2.banks.E4M3.running_mean",
+          "layer2.0.bn2.banks.E4M3.running_var",
+          "layer2.0.shortcut.1.banks.E4M3.running_mean",
+          "layer2.0.shortcut.1.banks.E4M3.running_var",
+          "layer2.1.bn1.banks.E4M3.running_mean",
+          "layer2.1.bn1.banks.E4M3.running_var",
+          "layer2.1.bn2.banks.E4M3.running_mean",
+          "layer2.1.bn2.banks.E4M3.running_var",
+          "layer3.0.bn1.banks.E4M3.running_mean",
+          "layer3.0.bn1.banks.E4M3.running_var",
+          "layer3.0.bn2.banks.E4M3.running_mean",
+          "layer3.0.bn2.banks.E4M3.running_var",
+          "layer3.0.shortcut.1.banks.E4M3.running_mean",
+          "layer3.0.shortcut.1.banks.E4M3.running_var",
+          "layer3.1.bn1.banks.E4M3.running_mean",
+          "layer3.1.bn1.banks.E4M3.running_var",
+          "layer3.1.bn2.banks.E4M3.running_mean",
+          "layer3.1.bn2.banks.E4M3.running_var",
+          "layer4.0.bn1.banks.E4M3.running_mean",
+          "layer4.0.bn1.banks.E4M3.running_var",
+          "layer4.0.bn2.banks.E4M3.running_mean",
+          "layer4.0.bn2.banks.E4M3.running_var",
+          "layer4.0.shortcut.1.banks.E4M3.running_mean",
+          "layer4.0.shortcut.1.banks.E4M3.running_var",
+          "layer4.1.bn1.banks.E4M3.running_mean",
+          "layer4.1.bn1.banks.E4M3.running_var",
+          "layer4.1.bn2.banks.E4M3.running_mean",
+          "layer4.1.bn2.banks.E4M3.running_var"
+        ],
+        "allowed_buffers": [
+          "bn1.banks.E4M3.num_batches_tracked",
+          "bn1.banks.E4M3.running_mean",
+          "bn1.banks.E4M3.running_var",
+          "layer1.0.bn1.banks.E4M3.num_batches_tracked",
+          "layer1.0.bn1.banks.E4M3.running_mean",
+          "layer1.0.bn1.banks.E4M3.running_var",
+          "layer1.0.bn2.banks.E4M3.num_batches_tracked",
+          "layer1.0.bn2.banks.E4M3.running_mean",
+          "layer1.0.bn2.banks.E4M3.running_var",
+          "layer1.1.bn1.banks.E4M3.num_batches_tracked",
+          "layer1.1.bn1.banks.E4M3.running_mean",
+          "layer1.1.bn1.banks.E4M3.running_var",
+          "layer1.1.bn2.banks.E4M3.num_batches_tracked",
+          "layer1.1.bn2.banks.E4M3.running_mean",
+          "layer1.1.bn2.banks.E4M3.running_var",
+          "layer2.0.bn1.banks.E4M3.num_batches_tracked",
+          "layer2.0.bn1.banks.E4M3.running_mean",
+          "layer2.0.bn1.banks.E4M3.running_var",
+          "layer2.0.bn2.banks.E4M3.num_batches_tracked",
+          "layer2.0.bn2.banks.E4M3.running_mean",
+          "layer2.0.bn2.banks.E4M3.running_var",
+          "layer2.0.shortcut.1.banks.E4M3.num_batches_tracked",
+          "layer2.0.shortcut.1.banks.E4M3.running_mean",
+          "layer2.0.shortcut.1.banks.E4M3.running_var",
+          "layer2.1.bn1.banks.E4M3.num_batches_tracked",
+          "layer2.1.bn1.banks.E4M3.running_mean",
+          "layer2.1.bn1.banks.E4M3.running_var",
+          "layer2.1.bn2.banks.E4M3.num_batches_tracked",
+          "layer2.1.bn2.banks.E4M3.running_mean",
+          "layer2.1.bn2.banks.E4M3.running_var",
+          "layer3.0.bn1.banks.E4M3.num_batches_tracked",
+          "layer3.0.bn1.banks.E4M3.running_mean",
+          "layer3.0.bn1.banks.E4M3.running_var",
+          "layer3.0.bn2.banks.E4M3.num_batches_tracked",
+          "layer3.0.bn2.banks.E4M3.running_mean",
+          "layer3.0.bn2.banks.E4M3.running_var",
+          "layer3.0.shortcut.1.banks.E4M3.num_batches_tracked",
+          "layer3.0.shortcut.1.banks.E4M3.running_mean",
+          "layer3.0.shortcut.1.banks.E4M3.running_var",
+          "layer3.1.bn1.banks.E4M3.num_batches_tracked",
+          "layer3.1.bn1.banks.E4M3.running_mean",
+          "layer3.1.bn1.banks.E4M3.running_var",
+          "layer3.1.bn2.banks.E4M3.num_batches_tracked",
+          "layer3.1.bn2.banks.E4M3.running_mean",
+          "layer3.1.bn2.banks.E4M3.running_var",
+          "layer4.0.bn1.banks.E4M3.num_batches_tracked",
+          "layer4.0.bn1.banks.E4M3.running_mean",
+          "layer4.0.bn1.banks.E4M3.running_var",
+          "layer4.0.bn2.banks.E4M3.num_batches_tracked",
+          "layer4.0.bn2.banks.E4M3.running_mean",
+          "layer4.0.bn2.banks.E4M3.running_var",
+          "layer4.0.shortcut.1.banks.E4M3.num_batches_tracked",
+          "layer4.0.shortcut.1.banks.E4M3.running_mean",
+          "layer4.0.shortcut.1.banks.E4M3.running_var",
+          "layer4.1.bn1.banks.E4M3.num_batches_tracked",
+          "layer4.1.bn1.banks.E4M3.running_mean",
+          "layer4.1.bn1.banks.E4M3.running_var",
+          "layer4.1.bn2.banks.E4M3.num_batches_tracked",
+          "layer4.1.bn2.banks.E4M3.running_mean",
+          "layer4.1.bn2.banks.E4M3.running_var"
+        ],
+        "parameters_and_other_banks_unchanged": true,
+        "method": "reset stats; sample-weighted mean of minibatch means and unbiased variances",
+        "parent_modules_eval": true,
+        "affine_parameters_updated": false,
+        "gradient_updates": 0
+      },
+      "calibration_seconds": 0.026682700030505657,
+      "fp32_bn_bank_count": 20,
+      "fp32_bn_state_digest": "b6929cfa961eebd1de481d30fd9c81bc11de9520d289d517ec3656329acbf4cc",
+      "validation_seconds": 0.3017558000283316,
+      "training_model_state_unchanged": true,
+      "training_gradients_unchanged": true,
+      "training_mode_restored": true,
+      "loader_generators_restored": true,
+      "rng_restored": true,
+      "total_seconds": 0.4744709999067709
+    },
+    "fp32_no_training_pass": true,
+    "memory": {
+      "peak_cuda_allocated_mib": 2074.6591796875,
+      "peak_cuda_reserved_mib": 2284.0
+    },
+    "accuracy_threshold_for_PASS": null
+  },
+  "finished_utc": "2026-12-02T12:38:55+00:00"
+}

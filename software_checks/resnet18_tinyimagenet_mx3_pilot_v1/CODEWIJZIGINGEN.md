@@ -38,3 +38,15 @@ Compacte inferentie-exports uit de vorige CNN-8-bundel worden niet automatisch
 naar ResNet overgezet: de uitvoer van deze pilot bestaat uit volledige
 trainingscheckpoints en accuracymetingen. De exacte source/derived codeketen
 blijft tijdens de training en evaluatie behouden en wordt getest.
+
+## CUDA-startcorrectie — 30 november 2026
+
+`run_train.py` gebruikt nu `resolve_device()` vóór de overige runtime-instellingen.
+Bij automatische CUDA-selectie of `--device cuda` wordt de huidige GPU-index
+ingevuld vóór `torch.cuda.set_device()`. Een expliciete keuze zoals `cuda:0`
+blijft behouden. Zo wordt de gemelde fout bij een CUDA-apparaat zonder index
+verholpen. CPU-selectie blijft beschikbaar.
+
+De vaste configuratie, codecs, modelopbouw, losses en evaluatie zijn ongewijzigd.
+`tests/test_device_selection.py` bevat zeven gerichte regressietests; de CUDA-
+API wordt daarbij gemockt, zonder daadwerkelijke GPU-uitvoering.

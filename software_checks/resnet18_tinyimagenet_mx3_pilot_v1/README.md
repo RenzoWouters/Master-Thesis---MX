@@ -31,6 +31,14 @@ Na `CHECK PASS`:
 & ".\.venv-train\Scripts\python.exe" ".\software_checks\resnet18_tinyimagenet_mx3_pilot_v1\run_train.py" run --download
 ```
 
+**CUDA-startcorrectie (30 november 2026):** deze pakketversie zet automatische
+GPU-selectie en `--device cuda` om naar een expliciet apparaatnummer voordat
+PyTorch het apparaat selecteert. De fout `Expected a torch.device with a
+specified index or an integer, but got:cuda` is daarmee verholpen. Gebruik je
+nog de oorspronkelijke pakketversie, voeg dan `--device cuda:0` toe aan zowel
+het `check`-commando als het `run`-commando. De correctie verandert geen
+trainingsinstellingen. De aanvullende controle staat in `VALIDATIE.md`.
+
 `--download` haalt de officiële Tiny ImageNet-ZIP op als de data ontbreken.
 Standaard wordt `data\tiny-imagenet-200` gebruikt. Bestaande data worden gecontroleerd
 en behouden. Staat de dataset elders, voeg dan `--data-root "VOLLEDIG_PAD"` toe.

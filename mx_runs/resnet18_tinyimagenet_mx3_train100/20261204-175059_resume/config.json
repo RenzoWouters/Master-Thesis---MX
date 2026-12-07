@@ -1,0 +1,66 @@
+{
+  "experiment_id": "resnet18_tinyimagenet_mx3_scale64_train100_v1",
+  "model": "Mammoth_neurips2020_ResNet18_small_image_stem",
+  "num_classes": 200,
+  "image_size": 64,
+  "dataset": "TinyImageNet200_official_train_and_labeled_val",
+  "training_regime": "offline_all_200_classes_from_scratch",
+  "epochs": 100,
+  "seed": 20261009,
+  "batch_size": 32,
+  "optimizer": "SGD",
+  "learning_rate": 0.03,
+  "momentum": 0.0,
+  "weight_decay": 0.0,
+  "nesterov": false,
+  "scheduler": null,
+  "train_precisions": [
+    "E4M3",
+    "E2M3",
+    "E2M1"
+  ],
+  "eval_precisions": [
+    "E4M3",
+    "E2M3",
+    "E2M1",
+    "FP32"
+  ],
+  "mx_block_size": 32,
+  "exponent_scale_factor": 64,
+  "exponent_scale_code_offset": 6,
+  "mantissa_scale_policy": "same_as_E2M3",
+  "weight_preprocess": "tanh(W)/max(abs(tanh(W)))*mean(abs(W)).detach(); zero_guard",
+  "mx_layers": "all_residual_and_shortcut_convolutions",
+  "fp32_exceptions": [
+    "stem_convolution",
+    "final_classifier"
+  ],
+  "activation_dtype": "float32",
+  "master_dtype": "float32",
+  "distillation": "recursive_detached_teacher_E4M3_to_E2M3_to_E2M1",
+  "temperature": 1.0,
+  "loss_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "loss_reduction": "sum_of_three_batch_means_no_division_by_three",
+  "optimizer_steps_per_minibatch": 1,
+  "bn_policy": "three_trainable_banks_one_per_MX_precision",
+  "fp32_eval_policy": "G_of_raw_masters_without_MX; isolated_E4_affine_copy; train_only_BN_recalibration; preserve_MX_state_and_RNG",
+  "fp32_training_loss": false,
+  "amp": false,
+  "tf32": false,
+  "cudnn_benchmark": true,
+  "deterministic_algorithms": false,
+  "paper_joint_epochs": 100,
+  "replay": false,
+  "fp32_calibration": {
+    "per_class": 50,
+    "seed": 20261009,
+    "augment": false,
+    "batch_size": 32,
+    "method": "reset_running_stats_sample_weighted_batch_moments",
+    "each_epoch": true
+  }
+}

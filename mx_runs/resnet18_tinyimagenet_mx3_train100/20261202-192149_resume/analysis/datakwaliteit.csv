@@ -1,0 +1,5 @@
+Controle,Resultaat,Toelichting
+Aaneengesloten complete epochs,OK,1..20
+Metingen en voorbeelddekking,OK,3 train × 100.000; 4 val × 10.000 per epoch
+Klassehistogrammen versus accuracy,OK,200 klassen; support 50; alle accuracies gecontroleerd
+Runstatus/onderbreking,AANDACHT,Runstatus 'running' is geen geregistreerde eindstatus; controleer of de run nog actief is.

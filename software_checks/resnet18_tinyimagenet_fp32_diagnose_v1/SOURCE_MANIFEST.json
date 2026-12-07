@@ -1,0 +1,14 @@
+{
+  "source_archive_name": "feedback_bundle(20261201-161815).zip",
+  "source_archive_sha256": "670b173a56857e949be0d1aba7410dd7ddf8c436cc75563eedb44b8b9f8a0561",
+  "source_run": "20261130-185705_run",
+  "source_snapshot": "source/mxpilot copied byte-for-byte; source hash contract in reference/pilot_code_hashes.json",
+  "new_diagnostic_files": [
+    "diagnostic_core.py",
+    "run_diagnose.py",
+    "tests/test_diagnostic.py",
+    "FP32_diagnose_analyse.ipynb"
+  ],
+  "contains_user_checkpoint": false,
+  "contains_new_scientific_results": false
+}
