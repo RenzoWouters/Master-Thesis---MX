@@ -1,0 +1,406 @@
+{
+  "architecture": "Mammoth_neurips2020_ResNet18_small_image_nf64",
+  "source_url": "https://github.com/aimagelab/mammoth/blob/neurips2020/backbone/ResNet18.py",
+  "num_classes": 200,
+  "stem": "3x3_stride1_padding1_no_maxpool",
+  "stage_blocks": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "stage_widths": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "mx_layers": [
+    {
+      "name": "layer1.0.conv1",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "weights": 36864,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer1.0.conv2",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "weights": 36864,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer1.1.conv1",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "weights": 36864,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer1.1.conv2",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "weights": 36864,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer2.0.conv1",
+      "shape": [
+        128,
+        64,
+        3,
+        3
+      ],
+      "weights": 73728,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "layer2.0.conv2",
+      "shape": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "weights": 147456,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer2.0.shortcut.0",
+      "shape": [
+        128,
+        64,
+        1,
+        1
+      ],
+      "weights": 8192,
+      "kernel_size": [
+        1,
+        1
+      ],
+      "stride": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "layer2.1.conv1",
+      "shape": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "weights": 147456,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer2.1.conv2",
+      "shape": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "weights": 147456,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer3.0.conv1",
+      "shape": [
+        256,
+        128,
+        3,
+        3
+      ],
+      "weights": 294912,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "layer3.0.conv2",
+      "shape": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "weights": 589824,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer3.0.shortcut.0",
+      "shape": [
+        256,
+        128,
+        1,
+        1
+      ],
+      "weights": 32768,
+      "kernel_size": [
+        1,
+        1
+      ],
+      "stride": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "layer3.1.conv1",
+      "shape": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "weights": 589824,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer3.1.conv2",
+      "shape": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "weights": 589824,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer4.0.conv1",
+      "shape": [
+        512,
+        256,
+        3,
+        3
+      ],
+      "weights": 1179648,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "layer4.0.conv2",
+      "shape": [
+        512,
+        512,
+        3,
+        3
+      ],
+      "weights": 2359296,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer4.0.shortcut.0",
+      "shape": [
+        512,
+        256,
+        1,
+        1
+      ],
+      "weights": 131072,
+      "kernel_size": [
+        1,
+        1
+      ],
+      "stride": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "layer4.1.conv1",
+      "shape": [
+        512,
+        512,
+        3,
+        3
+      ],
+      "weights": 2359296,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "layer4.1.conv2",
+      "shape": [
+        512,
+        512,
+        3,
+        3
+      ],
+      "weights": 2359296,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ]
+    }
+  ],
+  "mx_layer_count": 19,
+  "mx_weight_count": 11157504,
+  "raw_fp32_layers": [
+    "conv1",
+    "linear"
+  ],
+  "bn_layers": [
+    "bn1",
+    "layer1.0.bn1",
+    "layer1.0.bn2",
+    "layer1.1.bn1",
+    "layer1.1.bn2",
+    "layer2.0.bn1",
+    "layer2.0.bn2",
+    "layer2.0.shortcut.1",
+    "layer2.1.bn1",
+    "layer2.1.bn2",
+    "layer3.0.bn1",
+    "layer3.0.bn2",
+    "layer3.0.shortcut.1",
+    "layer3.1.bn1",
+    "layer3.1.bn2",
+    "layer4.0.bn1",
+    "layer4.0.bn2",
+    "layer4.0.shortcut.1",
+    "layer4.1.bn1",
+    "layer4.1.bn2"
+  ],
+  "bn_layer_count": 20,
+  "bn_banks": [
+    "E4M3",
+    "E2M3",
+    "E2M1"
+  ],
+  "fp32_eval": "G(W)_without_MX_with_isolated_posthoc_BN_calibration_E4M3_affine",
+  "weight_preprocess": "tanh(W)/maxabs(tanh(W))*meanabs(W).detach;zero_guard",
+  "block_size": 32,
+  "scale_exponent_offset": 6,
+  "scale_offset_overflow": "hard_error_no_clamp_no_wrap",
+  "activation_bits": 32,
+  "master_bits": 32,
+  "parameter_count": 11290632,
+  "base_model_fp32_route": "raw_FP32_masters_bypass_G_and_quantization_E4M3_BN_no_recalibration",
+  "fp32_eval_runner": "mxpilot.full_eval.evaluate_epoch"
+}

@@ -1,0 +1,7 @@
+# Voeg toe aan de .gitignore in de projectroot. Herschrijft geen eerdere Git-historiek.
+/mx_runs/
+/data/
+**/feedback_bundle.zip
+**/checkpoints/
+**/__pycache__/
+*.pyc

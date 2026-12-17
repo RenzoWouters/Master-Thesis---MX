@@ -1,0 +1,24 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\renzo\\master-thesis-mx\\.venv-train\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "numpy": "2.5.2",
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "device": "cuda:0",
+  "float32_matmul_precision": "highest",
+  "cudnn_benchmark": true,
+  "cudnn_deterministic": false,
+  "cuda_matmul_allow_tf32": false,
+  "cudnn_allow_tf32": false,
+  "torch_num_threads": 4,
+  "deterministic_algorithms": false,
+  "gpu_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_total_memory_mib": 8150.5625,
+  "gpu_compute_capability": [
+    12,
+    0
+  ]
+}

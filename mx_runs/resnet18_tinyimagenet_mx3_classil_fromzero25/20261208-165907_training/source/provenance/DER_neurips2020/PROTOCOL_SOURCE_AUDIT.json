@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/aimagelab/mammoth",
+  "tag": "neurips2020",
+  "commit": "cb9a36d788d6ad051c9eee0da358b25421d909f5",
+  "source_kind": "exact unmodified bytes from immutable raw GitHub commit URLs",
+  "files": [
+    {
+      "local_file": "training.py",
+      "repository_path": "utils/training.py",
+      "url": "https://raw.githubusercontent.com/aimagelab/mammoth/cb9a36d788d6ad051c9eee0da358b25421d909f5/utils/training.py",
+      "sha256": "caa5ab3bc43f00533dd0b8bd5fc875831f9ea2793f1f6e5eccba2f0850fd373e",
+      "bytes": 6497,
+      "modified": false
+    },
+    {
+      "local_file": "sgd.py",
+      "repository_path": "models/sgd.py",
+      "url": "https://raw.githubusercontent.com/aimagelab/mammoth/cb9a36d788d6ad051c9eee0da358b25421d909f5/models/sgd.py",
+      "sha256": "916096bed0729b07e641819dd1f4182616294c606d154d38b9331d7b0066845e",
+      "bytes": 1078,
+      "modified": false
+    },
+    {
+      "local_file": "continual_model.py",
+      "repository_path": "models/utils/continual_model.py",
+      "url": "https://raw.githubusercontent.com/aimagelab/mammoth/cb9a36d788d6ad051c9eee0da358b25421d909f5/models/utils/continual_model.py",
+      "sha256": "572affb4ab475d07b73ba72b4dca978160dc72fee267d8bcaff670fb8c2c934f",
+      "bytes": 1629,
+      "modified": false
+    },
+    {
+      "local_file": "metrics.py",
+      "repository_path": "utils/metrics.py",
+      "url": "https://raw.githubusercontent.com/aimagelab/mammoth/cb9a36d788d6ad051c9eee0da358b25421d909f5/utils/metrics.py",
+      "sha256": "259c64501235402eba89e1da9568eae60fef2e3afc9c29daf2b57783428a7473",
+      "bytes": 985,
+      "modified": false
+    },
+    {
+      "local_file": "continual_dataset.py",
+      "repository_path": "datasets/utils/continual_dataset.py",
+      "url": "https://raw.githubusercontent.com/aimagelab/mammoth/cb9a36d788d6ad051c9eee0da358b25421d909f5/datasets/utils/continual_dataset.py",
+      "sha256": "29e4e4d19cd3e6d3cf42aead8c4a3f55a84e54408963a94b9d456ff686364e96",
+      "bytes": 4803,
+      "modified": false
+    }
+  ],
+  "verified_protocol": {
+    "dataset": "seq-tinyimg",
+    "method": "sgd",
+    "learning_rate": 0.03,
+    "batch_size": 32,
+    "epochs_per_task": 100,
+    "optimizer": "torch.optim.SGD with only lr explicitly provided",
+    "momentum": 0.0,
+    "weight_decay": 0.0,
+    "nesterov": false,
+    "scheduler": null,
+    "optimizer_reset_between_tasks": false,
+    "num_tasks": 10,
+    "classes_per_task": 20,
+    "fixed_output_count": 200,
+    "cross_entropy_outputs": "all 200",
+    "class_il_argmax_outputs": "all 200, no masking",
+    "task_il_masking": "only the separately computed task-il metric",
+    "original_main_evaluation_frequency": "after each completed task; extra forward-transfer evaluations also exist",
+    "forgetting": "mean over previous tasks of column maximum in the available results matrix, including the current final accuracy, minus current accuracy; the original results matrix also contains one prelearning forward-transfer observation for each task after the first",
+    "forgetting_observation_matrix_detail": "Before training each task t>0, training.py evaluates that new task with last=True and appends its accuracy to results[t-1]. metrics.py takes the column maximum over this matrix, so these prelearning observations can contribute to the original forgetting maximum. The initial random-model results are separate and do not enter this forgetting matrix.",
+    "new_experiment_forgetting_scope": "Only post-training task-end accuracies on already learned tasks are available. The maximum uses these observations including the current one; prelearning forward-transfer observations are intentionally absent. This is a declared narrower observation matrix, not an exact reproduction of the original forgetting implementation.",
+    "backward_transfer": "mean over previous tasks of current accuracy minus accuracy at end of their own task"
+  },
+  "additional_local_sources": [
+    "best_args.py",
+    "seq_tinyimagenet.py",
+    "main.py"
+  ],
+  "comparison_limits": [
+    "New experiment retains custom MX training and distillation, unlike original single-precision SGD.",
+    "New experiment evaluates after every epoch with isolated FP32 BN calibration.",
+    "New experiment reports forgetting from learned-task post-training task ends only; original training.py also inserts prelearning forward-transfer observations into the matrix used by metrics.py. The formulas have the same maximum-minus-current structure but the available observation matrices differ.",
+    "Class mapping verified against official mirror; historical 2020 archive byte identity not proven.",
+    "Raw JPEG data route differs at pixel level from processed mirror; not an exact paper reproduction."
+  ]
+}

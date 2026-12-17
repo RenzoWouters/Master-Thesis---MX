@@ -1,0 +1,70 @@
+{
+  "baseline": "resnet18_tinyimagenet_mx3_classil_noreplay_v1",
+  "new_experiment": "resnet18_tinyimagenet_mx3_classil_fromzero25_v1",
+  "unchanged_numerical_and_data_files": [
+    {
+      "path": "diagnostic_core.py",
+      "sha256": "db5024535f48f56d1e00b127a5a84825eb26978510848e2324122c40162e1c66",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/model.py",
+      "sha256": "bdd0f61c585fbc1fde331fedb51e6f6c0badc10b429dab1c74076ffc7792690d",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/quantization.py",
+      "sha256": "add8079de350bf696714b039e3ae15debe1cae582f2a24c2451b4d9540a2708d",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/engine.py",
+      "sha256": "b1e6766b8031ea40e43d587dfd0f0680b736ec73c0ff1fcf4e369be5c0042282",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/full_eval.py",
+      "sha256": "a2530ef6e85a29eac788141ca1955a03de9c53160d5849e25b79a74fa2048171",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/data.py",
+      "sha256": "57b34a8e045d75d5908595ce76e123a911be0e2fa3537271ce868629e134491b",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/cl_data.py",
+      "sha256": "dec42d401503e2f381456919180c4e7ce4e7e632a1b16bd450e035790c5f64f8",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/codecs/__init__.py",
+      "sha256": "712febda1fda4e364afef7f068561091f980f423eea1c716d4dec88dacc7b02a",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/codecs/mx_e2m1.py",
+      "sha256": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/codecs/mx_e4m3.py",
+      "sha256": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+      "byte_identical": true
+    },
+    {
+      "path": "mxpilot/codecs/mx_format.py",
+      "sha256": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+      "byte_identical": true
+    }
+  ],
+  "changes": {
+    "initialization": "new model, optimizer and BN banks; seed unchanged; no prior checkpoint or history",
+    "run_train.py": "start 1..25, next aligned25, separate run root, explicit fresh-start metadata",
+    "mxpilot/cl_checkpoint.py": "new schema, aligned25 block endpoints, archive epoch25 and task ends",
+    "config_classil.json": "new experiment identity; initial and regular blocks25; numerical settings unchanged"
+  },
+  "new_schema": "resnet18-tinyimagenet-mx3-classil-fromzero25-v1",
+  "old_research_data_modified": false,
+  "research_training_executed_here": false
+}

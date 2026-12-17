@@ -1,0 +1,81 @@
+20:27:28 Resultaatmap: C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_classil_noreplay\20261207-202728_training
+20:27:28 Datasetmetadata controleren; vaste Mammoth-volgorde en 200 uitgangen.
+20:27:39 Taak 1/10: labels 0–19; 10.000 train, 1000 val, 1.000 FP32-kalibratiebeelden.
+20:27:39 Dit blok: globale epochs 1–5. SGD lr=0.03; MX3/distillatie ongewijzigd.
+20:27:39 Taak 1, epoch 1/100 (globaal 1/1000).
+20:27:45 Epoch 1: batch 1/313; E4M3: 0.00% / E2M3: 0.00% / E2M1: 0.00%; verstreken 0.1 min; resterend train circa 31.9 min
+20:27:45 Epoch 1: batch 2/313; E4M3: 1.56% / E2M3: 3.12% / E2M1: 1.56%; verstreken 0.1 min; resterend train circa 16.6 min
+20:27:46 Epoch 1: batch 3/313; E4M3: 4.17% / E2M3: 5.21% / E2M1: 4.17%; verstreken 0.1 min; resterend train circa 11.5 min
+20:27:59 Epoch 1: batch 50/313; E4M3: 13.00% / E2M3: 11.31% / E2M1: 11.12%; verstreken 0.3 min; resterend train circa 1.8 min
+20:28:15 Epoch 1: batch 100/313; E4M3: 17.47% / E2M3: 15.28% / E2M1: 15.50%; verstreken 0.6 min; resterend train circa 1.3 min
+20:28:30 Epoch 1: batch 150/313; E4M3: 20.50% / E2M3: 18.42% / E2M1: 18.67%; verstreken 0.9 min; resterend train circa 0.9 min
+20:28:45 Epoch 1: batch 200/313; E4M3: 22.75% / E2M3: 21.08% / E2M1: 21.20%; verstreken 1.1 min; resterend train circa 0.6 min
+20:29:01 Epoch 1: batch 250/313; E4M3: 24.32% / E2M3: 22.82% / E2M1: 22.90%; verstreken 1.4 min; resterend train circa 0.3 min
+20:29:17 Epoch 1: batch 300/313; E4M3: 25.99% / E2M3: 24.24% / E2M1: 24.40%; verstreken 1.6 min; resterend train circa 0.1 min
+20:29:22 Epoch 1: batch 313/313; E4M3: 26.16% / E2M3: 24.38% / E2M1: 24.52%; verstreken 1.7 min; resterend train circa 0.0 min
+20:29:26 BN-kalibratie: 32/1000 trainingsbeelden.
+20:29:31 Epoch 1: validatiebatch 1/32, vier precisies.
+20:29:37 Epoch 1: validatiebatch 32/32, vier precisies.
+20:29:38 Epoch opgeslagen. Val over 20 geleerde klassen: E4M3=27.70%; E2M3=24.70%; E2M1=26.40%; FP32=29.00%
+20:29:38 Taak 1, epoch 2/100 (globaal 2/1000).
+20:29:42 Epoch 2: batch 1/313; E4M3: 25.00% / E2M3: 21.88% / E2M1: 21.88%; verstreken 0.1 min; resterend train circa 20.4 min
+20:29:42 Epoch 2: batch 2/313; E4M3: 26.56% / E2M3: 26.56% / E2M1: 26.56%; verstreken 0.1 min; resterend train circa 11.0 min
+20:29:42 Epoch 2: batch 3/313; E4M3: 34.38% / E2M3: 35.42% / E2M1: 35.42%; verstreken 0.1 min; resterend train circa 7.8 min
+20:29:57 Epoch 2: batch 50/313; E4M3: 35.94% / E2M3: 34.69% / E2M1: 34.81%; verstreken 0.3 min; resterend train circa 1.6 min
+20:30:12 Epoch 2: batch 100/313; E4M3: 36.66% / E2M3: 35.75% / E2M1: 35.88%; verstreken 0.6 min; resterend train circa 1.2 min
+20:30:27 Epoch 2: batch 150/313; E4M3: 38.88% / E2M3: 37.90% / E2M1: 38.12%; verstreken 0.8 min; resterend train circa 0.9 min
+20:30:42 Epoch 2: batch 200/313; E4M3: 40.00% / E2M3: 38.92% / E2M1: 39.14%; verstreken 1.1 min; resterend train circa 0.6 min
+20:30:58 Epoch 2: batch 250/313; E4M3: 40.39% / E2M3: 39.19% / E2M1: 39.35%; verstreken 1.3 min; resterend train circa 0.3 min
+20:31:13 Epoch 2: batch 300/313; E4M3: 40.96% / E2M3: 39.67% / E2M1: 39.85%; verstreken 1.6 min; resterend train circa 0.1 min
+20:31:17 Epoch 2: batch 313/313; E4M3: 41.11% / E2M3: 39.90% / E2M1: 40.02%; verstreken 1.7 min; resterend train circa 0.0 min
+20:31:21 BN-kalibratie: 32/1000 trainingsbeelden.
+20:31:26 Epoch 2: validatiebatch 1/32, vier precisies.
+20:31:33 Epoch 2: validatiebatch 32/32, vier precisies.
+20:31:33 Epoch opgeslagen. Val over 20 geleerde klassen: E4M3=28.80%; E2M3=29.10%; E2M1=28.70%; FP32=42.60%
+20:31:33 Taak 1, epoch 3/100 (globaal 3/1000).
+20:31:37 Epoch 3: batch 1/313; E4M3: 37.50% / E2M3: 37.50% / E2M1: 31.25%; verstreken 0.1 min; resterend train circa 20.1 min
+20:31:38 Epoch 3: batch 2/313; E4M3: 39.06% / E2M3: 40.62% / E2M1: 35.94%; verstreken 0.1 min; resterend train circa 10.8 min
+20:31:38 Epoch 3: batch 3/313; E4M3: 41.67% / E2M3: 41.67% / E2M1: 38.54%; verstreken 0.1 min; resterend train circa 7.7 min
+20:31:52 Epoch 3: batch 50/313; E4M3: 46.44% / E2M3: 44.81% / E2M1: 44.56%; verstreken 0.3 min; resterend train circa 1.7 min
+20:32:08 Epoch 3: batch 100/313; E4M3: 47.28% / E2M3: 45.25% / E2M1: 45.03%; verstreken 0.6 min; resterend train circa 1.2 min
+20:32:23 Epoch 3: batch 150/313; E4M3: 47.56% / E2M3: 45.38% / E2M1: 45.44%; verstreken 0.8 min; resterend train circa 0.9 min
+20:32:38 Epoch 3: batch 200/313; E4M3: 48.09% / E2M3: 46.28% / E2M1: 46.42%; verstreken 1.1 min; resterend train circa 0.6 min
+20:32:53 Epoch 3: batch 250/313; E4M3: 48.35% / E2M3: 46.40% / E2M1: 46.56%; verstreken 1.3 min; resterend train circa 0.3 min
+20:33:09 Epoch 3: batch 300/313; E4M3: 48.71% / E2M3: 46.93% / E2M1: 47.05%; verstreken 1.6 min; resterend train circa 0.1 min
+20:33:12 Epoch 3: batch 313/313; E4M3: 48.79% / E2M3: 47.05% / E2M1: 47.14%; verstreken 1.7 min; resterend train circa 0.0 min
+20:33:17 BN-kalibratie: 32/1000 trainingsbeelden.
+20:33:21 Epoch 3: validatiebatch 1/32, vier precisies.
+20:33:28 Epoch 3: validatiebatch 32/32, vier precisies.
+20:33:29 Epoch opgeslagen. Val over 20 geleerde klassen: E4M3=46.00%; E2M3=45.60%; E2M1=44.90%; FP32=48.20%
+20:33:29 Taak 1, epoch 4/100 (globaal 4/1000).
+20:33:32 Epoch 4: batch 1/313; E4M3: 40.62% / E2M3: 40.62% / E2M1: 40.62%; verstreken 0.1 min; resterend train circa 19.6 min
+20:33:33 Epoch 4: batch 2/313; E4M3: 40.62% / E2M3: 39.06% / E2M1: 39.06%; verstreken 0.1 min; resterend train circa 10.6 min
+20:33:33 Epoch 4: batch 3/313; E4M3: 45.83% / E2M3: 44.79% / E2M1: 43.75%; verstreken 0.1 min; resterend train circa 7.6 min
+20:33:47 Epoch 4: batch 50/313; E4M3: 52.06% / E2M3: 50.56% / E2M1: 50.56%; verstreken 0.3 min; resterend train circa 1.6 min
+20:34:03 Epoch 4: batch 100/313; E4M3: 52.78% / E2M3: 50.66% / E2M1: 50.62%; verstreken 0.6 min; resterend train circa 1.2 min
+20:34:18 Epoch 4: batch 150/313; E4M3: 53.98% / E2M3: 51.79% / E2M1: 51.65%; verstreken 0.8 min; resterend train circa 0.9 min
+20:34:33 Epoch 4: batch 200/313; E4M3: 53.88% / E2M3: 51.53% / E2M1: 51.41%; verstreken 1.1 min; resterend train circa 0.6 min
+20:34:48 Epoch 4: batch 250/313; E4M3: 54.24% / E2M3: 52.02% / E2M1: 52.04%; verstreken 1.3 min; resterend train circa 0.3 min
+20:35:04 Epoch 4: batch 300/313; E4M3: 54.39% / E2M3: 52.44% / E2M1: 52.41%; verstreken 1.6 min; resterend train circa 0.1 min
+20:35:07 Epoch 4: batch 313/313; E4M3: 54.31% / E2M3: 52.45% / E2M1: 52.44%; verstreken 1.6 min; resterend train circa 0.0 min
+20:35:12 BN-kalibratie: 32/1000 trainingsbeelden.
+20:35:17 Epoch 4: validatiebatch 1/32, vier precisies.
+20:35:23 Epoch 4: validatiebatch 32/32, vier precisies.
+20:35:24 Epoch opgeslagen. Val over 20 geleerde klassen: E4M3=44.00%; E2M3=43.90%; E2M1=43.80%; FP32=52.30%
+20:35:24 Taak 1, epoch 5/100 (globaal 5/1000).
+20:35:28 Epoch 5: batch 1/313; E4M3: 50.00% / E2M3: 56.25% / E2M1: 56.25%; verstreken 0.1 min; resterend train circa 19.9 min
+20:35:28 Epoch 5: batch 2/313; E4M3: 57.81% / E2M3: 59.38% / E2M1: 57.81%; verstreken 0.1 min; resterend train circa 10.7 min
+20:35:28 Epoch 5: batch 3/313; E4M3: 62.50% / E2M3: 61.46% / E2M1: 61.46%; verstreken 0.1 min; resterend train circa 7.6 min
+20:35:42 Epoch 5: batch 50/313; E4M3: 59.81% / E2M3: 58.88% / E2M1: 58.50%; verstreken 0.3 min; resterend train circa 1.6 min
+20:35:57 Epoch 5: batch 100/313; E4M3: 59.72% / E2M3: 58.28% / E2M1: 58.06%; verstreken 0.6 min; resterend train circa 1.2 min
+20:36:13 Epoch 5: batch 150/313; E4M3: 59.96% / E2M3: 58.27% / E2M1: 58.15%; verstreken 0.8 min; resterend train circa 0.9 min
+20:36:28 Epoch 5: batch 200/313; E4M3: 59.25% / E2M3: 57.62% / E2M1: 57.66%; verstreken 1.1 min; resterend train circa 0.6 min
+20:36:43 Epoch 5: batch 250/313; E4M3: 58.91% / E2M3: 57.24% / E2M1: 57.34%; verstreken 1.3 min; resterend train circa 0.3 min
+20:36:58 Epoch 5: batch 300/313; E4M3: 58.72% / E2M3: 57.24% / E2M1: 57.39%; verstreken 1.6 min; resterend train circa 0.1 min
+20:37:02 Epoch 5: batch 313/313; E4M3: 58.73% / E2M3: 57.15% / E2M1: 57.25%; verstreken 1.6 min; resterend train circa 0.0 min
+20:37:07 BN-kalibratie: 32/1000 trainingsbeelden.
+20:37:12 Epoch 5: validatiebatch 1/32, vier precisies.
+20:37:18 Epoch 5: validatiebatch 32/32, vier precisies.
+20:37:19 Epoch opgeslagen. Val over 20 geleerde klassen: E4M3=51.60%; E2M3=52.20%; E2M1=52.20%; FP32=57.30%
+20:37:19 BLOK KLAAR: 5/1000 epochs. Zie VOLGENDE_STAP.txt en de notebook in deze runmap.
+20:37:20 Feedbackbundel: C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_classil_noreplay\20261207-202728_training\feedback_bundle.zip

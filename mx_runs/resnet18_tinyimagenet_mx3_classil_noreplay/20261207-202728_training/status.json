@@ -1,0 +1,16 @@
+{
+  "run_id": "20261207-202728_training",
+  "status": "pilot_complete",
+  "updated_utc": "2026-12-07T19:37:19+00:00",
+  "completed_global_epochs": 5,
+  "current_task": 1,
+  "epoch_in_task": 5,
+  "next_task": 1,
+  "next_epoch_in_task": 6,
+  "target_tasks": 10,
+  "target_epochs_per_task": 100,
+  "planned_stop_global_epoch": 5,
+  "error": null,
+  "class_il_output_policy": "fixed_200_logits_CE_and_argmax_unmasked",
+  "fp32_label": "G(W) + eigen BN-kalibratie op alleen huidige taak"
+}

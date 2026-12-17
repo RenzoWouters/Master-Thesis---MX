@@ -1,0 +1,81 @@
+{
+  "experiment_id": "resnet18_tinyimagenet_mx3_scale64_train100_v1",
+  "prepared_date": "2026-12-01",
+  "project_sources": [
+    {
+      "role": "validated_resnet18_tinyimagenet_pilot",
+      "package": "resnet18_tinyimagenet_mx3_pilot_v1",
+      "feedback_filename": "feedback_bundle(20261201-161815).zip",
+      "feedback_sha256": "670b173a56857e949be0d1aba7410dd7ddf8c436cc75563eedb44b8b9f8a0561"
+    },
+    {
+      "role": "validated_fp32_diagnosis",
+      "package": "resnet18_tinyimagenet_fp32_diagnose_v1",
+      "feedback_filename": "feedback_bundle(20261201-163833).zip",
+      "feedback_sha256": "a31a8362e63a5a5af77b3d6a8bc5099c5e3f46997a504855640c8a42f2755d4e"
+    }
+  ],
+  "unchanged_modules": [
+    {
+      "path": "mxpilot/codecs/__init__.py",
+      "sha256": "712febda1fda4e364afef7f068561091f980f423eea1c716d4dec88dacc7b02a",
+      "byte_identical_to_pilot": true
+    },
+    {
+      "path": "mxpilot/codecs/mx_e2m1.py",
+      "sha256": "6695357a2891a45e345d5e8fcdb4f9301ce93408fe55cfd33ec56b738e24f27b",
+      "byte_identical_to_pilot": true
+    },
+    {
+      "path": "mxpilot/codecs/mx_e4m3.py",
+      "sha256": "0452b9c2b322493dea97de2807b064cedf2fb9575692f48e3bca0aa11535b72a",
+      "byte_identical_to_pilot": true
+    },
+    {
+      "path": "mxpilot/codecs/mx_format.py",
+      "sha256": "252876a4d0f0a127369bf633953a8498ddc4d2639b844c64a8851ccd51b0bc1c",
+      "byte_identical_to_pilot": true
+    },
+    {
+      "path": "mxpilot/data.py",
+      "sha256": "57b34a8e045d75d5908595ce76e123a911be0e2fa3537271ce868629e134491b",
+      "byte_identical_to_pilot": true
+    },
+    {
+      "path": "mxpilot/model.py",
+      "sha256": "bdd0f61c585fbc1fde331fedb51e6f6c0badc10b429dab1c74076ffc7792690d",
+      "byte_identical_to_pilot": true
+    },
+    {
+      "path": "mxpilot/quantization.py",
+      "sha256": "add8079de350bf696714b039e3ae15debe1cae582f2a24c2451b4d9540a2708d",
+      "byte_identical_to_pilot": true
+    }
+  ],
+  "unchanged_engine_functions": {
+    "soft_cross_entropy": true,
+    "gradient_report": true,
+    "train_step": true,
+    "train_epoch": true
+  },
+  "diagnostic_core": {
+    "sha256": "db5024535f48f56d1e00b127a5a84825eb26978510848e2324122c40162e1c66",
+    "byte_identical_to_fp32_diagnosis": true
+  },
+  "dataset_check": {
+    "index_digest": "248466c1bd2809254a66ff7c4c68a146e7d85b1d8b2191cc51fff5fa52dcd009",
+    "train_examples": 100000,
+    "val_examples": 10000,
+    "image_contents_hashed": false
+  },
+  "calibration_selection_check": {
+    "selection_digest": "0c4f02965062c224159c7c74f2e8ecaec49671ead3a20da2edd041539a03189c",
+    "num_examples": 10000,
+    "per_class": 50,
+    "same_indices_paths_labels_order_as_successful_diagnosis": true,
+    "digest_schema_changed_from_diagnosis": true
+  },
+  "upstream_provenance_manifest": "provenance/SOURCE_MANIFEST.json",
+  "config_canonical_sha256": "5cc895590976ae87b8d687fcc60d232fcb9793b38b78035d1401a34d3fcb0c1e",
+  "research_training_performed_during_preparation": false
+}

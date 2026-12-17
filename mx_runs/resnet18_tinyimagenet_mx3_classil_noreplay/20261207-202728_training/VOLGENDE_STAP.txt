@@ -1,0 +1,3 @@
+Opgeslagen: 5/1.000 epochs. De computer mag nu worden uitgezet.
+Hervatten: hetzelfde model en alle MX BN-banken blijven behouden.
+& ".\.venv-train\Scripts\python.exe" "C:\Users\renzo\master-thesis-mx\software_checks\resnet18_tinyimagenet_mx3_classil_noreplay_v1\run_train.py" resume --run-dir "C:\Users\renzo\master-thesis-mx\mx_runs\resnet18_tinyimagenet_mx3_classil_noreplay\20261207-202728_training" --data-root "C:\Users\renzo\master-thesis-mx\data\tiny-imagenet-200" --device cuda:0 --workers 2 --cpu-threads 4 --epochs-per-run 5

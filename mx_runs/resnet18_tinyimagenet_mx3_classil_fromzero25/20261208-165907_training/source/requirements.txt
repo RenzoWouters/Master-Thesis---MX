@@ -1,0 +1,7 @@
+# Existing .venv-train is preferred. Do not replace an installed CUDA wheel.
+# Local testing used torch 2.10.0+cpu / torchvision 0.25.0+cpu.
+# User's recorded environment: torch 2.10.0+cu128 / torchvision 0.25.0+cu128.
+torch==2.10.0
+torchvision==0.25.0
+numpy>=2.0,<3
+Pillow>=12,<14
